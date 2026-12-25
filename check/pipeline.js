@@ -39,17 +39,14 @@ async function synthesize({ client, text, code, plant, onStep }) {
   return { translation, audio: await client.speak(spoken, code) };
 }
 
-export async function runCheck({ client, announcement, code, plant = false, audio = null, onStep = () => {} }) {
-  const { text, expected } = validate(announcement, code);
-  const made = audio ? { translation: null, audio } : await synthesize({ client, text, code, plant, onStep });
+// Every clip, first attempt or repair, goes through the same independent check.
+async function listen({ client, text, expected, code, translation, audio, onStep }) {
   onStep('Listening with Saaras and Dictate');
-  const [saaras, dictated] = await Promise.all([
-    client.transcribe(made.audio, code), client.dictate(made.audio, code),
-  ]);
+  const [saaras, dictated] = await Promise.all([client.transcribe(audio, code), client.dictate(audio, code)]);
   onStep('Comparing numbers and meaning');
   const [readings, meaning] = await Promise.all([
     readAll(client, [
-      ...(made.translation === null ? [] : [['Translation', made.translation]]),
+      ...(translation === null ? [] : [['Translation', translation]]),
       ['Saaras', saaras], ['Dictate raw', dictated.raw], ['Dictate finished', dictated.finished],
     ]),
     client.sameMeaning(text, saaras),
@@ -57,9 +54,29 @@ export async function runCheck({ client, announcement, code, plant = false, audi
   const scripted = readings.find(reading => reading.label === 'Translation')?.numbers;
   const order = scripted && sameNumbers(scripted, expected) ? scripted : expected;
   const verdict = judge({ expected, order, readings, degraded: dictated.degraded, meaning });
-  return { expected, order, readings, meaning, verdict, audio: made.audio };
+  return { expected, order, readings, meaning, verdict, audio };
 }
 
+// Speech models can misread digits. Say them as words, then require the same evidence again.
+async function repair(context, held) {
+  const { client, code, translation, onStep } = context;
+  onStep('Held. Rewriting numbers as words');
+  const script = await client.spellNumbers(translation);
+  if (!script) return held;
+  const result = await listen({ ...context, audio: await client.speak(script, code) });
+  return result.verdict.pass ? { ...result, script, firstReasons: held.verdict.reasons } : held;
+}
+
+export async function runCheck({ client, announcement, code, plant = false, audio = null, onStep = () => {} }) {
+  const { text, expected } = validate(announcement, code);
+  const made = audio ? { translation: null, audio } : await synthesize({ client, text, code, plant, onStep });
+  const context = { client, text, expected, code, onStep, translation: made.translation };
+  const result = await listen({ ...context, audio: made.audio });
+  // A planted fault must stay visible, and an uploaded recording cannot be spoken again.
+  return result.verdict.pass || plant || audio ? result : repair(context, result);
+}
+
+// Replays stored measurements. A swap keeps the intended translation and uses the other clip's speech.
 const STORED = [['Translation', 'translation'], ['Saaras', 'saaras'], ['Dictate raw', 'raw'], ['Dictate finished', 'finished']];
 
 // Replays stored measurements. A swap keeps the intended translation and uses the other clip's speech.

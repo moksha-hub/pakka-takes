@@ -1,0 +1,3416 @@
+[
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.972227931022644,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "सिर्फ़ 15 टिकट बचे हैं।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "सिर्फ़ 15 टिकट बचे हैं।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "सिर्फ़ 15 टिकट बचे हैं।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "सिर्फ़ 15 टिकट बचे हैं।",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.04021202400326729,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "सिर्फ़ 15 टिकट बचे हैं।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "सिर्फ़ 50 टिकट बचे हैं।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "सिर्फ़ 50 टिकट बचे हैं।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "सिर्फ़ 50 टिकट बचे हैं।",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.968192458152771,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.04819553717970848,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9651430249214172,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.038609519600868225,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9720829129219055,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.053941186517477036,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "ml-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9635009169578552,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "ml-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.032591674476861954,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "50 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "50 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "50 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "bn-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9633360505104065,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "bn-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.10261061042547226,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "মাত্র 50টি টিকিট অবশিষ্ট আছে।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "মাত্র 50টি টিকিট অবশিষ্ট আছে।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "মাত্র 50টি টিকিট অবশিষ্ট আছে।",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "mr-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9744439721107483,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "फक्त 15 तिकिटे शिल्लक आहेत.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "फक्त 15 तिकिटे शिल्लक आहेत।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "फक्त 15 तिकिटे शिल्लक आहेत।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "फक्त 15 तिकिटे शिल्लक आहेत।",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "mr-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.04365090653300285,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "फक्त 15 तिकिटे शिल्लक आहेत.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "फक्त 50 तिकिटे शिल्लक आहेत।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "फक्त 50 तिकिटे शिल्लक आहेत।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "फक्त 50 तिकिटे शिल्लक आहेत।",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "gu-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9701604843139648,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "માત્ર 15 ટિકિટ બાકી છે.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "માત્ર 15 ટિકિટ બાકી છે.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "માત્ર 15 ટિકિટ બાકી છે.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "માત્ર 15 ટિકિટ બાકી છે.",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "gu-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.03655578941106796,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "માત્ર 15 ટિકિટ બાકી છે.",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "માત્ર 50 ટિકિટ બાકી છે.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "માત્ર 50 ટિકિટ બાકી છે.",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "માત્ર 50 ટિકિટ બાકી છે.",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "pa-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9700072407722473,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "pa-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.04137110337615013,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ਸਿਰਫ਼ 50 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ਸਿਰਫ਼ 50 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ਸਿਰਫ਼ 50 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "od-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9736309051513672,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+    "numbers": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Only 15 tickets are left.",
+  "code": "od-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 50, expected 15",
+   "Dictate raw read 50, expected 15",
+   "Dictate finished read 50, expected 15",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.039750516414642334,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+    "numbers": [
+     15
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ମାତ୍ର 50ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ମାତ୍ର 50ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+    "numbers": [
+     50
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ମାତ୍ର 50ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+    "numbers": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "hi-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9749984741210938,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "प्रवेश टिकट का मूल्य 150 रुपये है।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "प्रवेश टिकट का मूल्य 150 रुपये है।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "प्रवेश टिकट का मूल्य 150 रुपये है।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "प्रवेश टिकट का मूल्य 150 रुपये है।",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "hi-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.1057172492146492,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "प्रवेश टिकट का मूल्य 150 रुपये है।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "प्रवेश टिकट का मूल्य 151 रुपये है।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "प्रवेश टिकट का मूल्य 151 रुपये है।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "प्रवेश टिकट का मूल्य 151 रुपये है।",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "te-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9441490769386292,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ప్రవేశ టికెట్ ధర రూ.150.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ప్రవేశ టికెట్ ధర ₹150.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ప్రవేశ టికెట్ ధర ₹150.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ప్రవేశ టికెట్ ధర ₹150.",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "te-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.039478544145822525,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ప్రవేశ టికెట్ ధర రూ.150.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ప్రవేశ టికెట్ ధర రూ. 151.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ప్రవేశ టికెట్ ధర రూ. 151.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ప్రవేశ టికెట్ ధర రూ. 151.",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "ta-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9746276140213013,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "நுழைவுச்சீட்டின் விலை ரூ.150.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "நுழைவுச் சீட்டின் விலை ரூ 150.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "நுழைவுச் சீட்டின் விலை ரூ 150.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "நுழைவுச் சீட்டின் விலை ரூ 150.",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "ta-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.10475102812051773,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "நுழைவுச்சீட்டின் விலை ரூ150.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "நுழைவுச் சீட்டின் விலை ரூ 151.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "நுழைவுச் சீட்டின் விலை ரூ 151.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "நுழைவுச் சீட்டின் விலை ₹151.",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "kn-IN",
+  "planted": false,
+  "pass": false,
+  "reasons": [
+   "Saaras read 0, expected 150",
+   "Dictate raw read 0, expected 150",
+   "Dictate finished read 0, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.06081418693065643,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 0 ಆಗಿದೆ.",
+    "numbers": [
+     0
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 0 ಆಗಿದೆ.",
+    "numbers": [
+     0
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 0 ಆಗಿದೆ.",
+    "numbers": [
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "kn-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.08209570497274399,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 151 ಆಗಿದೆ.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 151 ಆಗಿದೆ.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 151 ಆಗಿದೆ.",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "ml-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9680464267730713,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "പ്രവേശന ടിക്കറ്റിന്‍റെ വില 150 രൂപയാണ്.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "പ്രവേശന ടിക്കറ്റിന്റെ വില 150 രൂപയാണ്.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "പ്രവേശന ടിക്കറ്റിന്റെ വില 150 രൂപയാണ്.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "പ്രവേശന ടിക്കറ്റിന്റെ വില 150 രൂപയാണ്.",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "ml-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.057657621800899506,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "പ്രവേശന ടിക്കറ്റിന്‍റെ വില 150 രൂപയാണ്.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "പ്രവേശന ടിക്കറ്റിന്റെ വില 151 രൂപയാണ്.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "പ്രവേശന ടിക്കറ്റിന്റെ വില 151 രൂപയാണ്.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "പ്രവേശന ടിക്കറ്റിന്റെ വില 151 രൂപയാണ്.",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "bn-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.968715250492096,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "প্রবেশ টিকিটের মূল্য 150 টাকা।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "bn-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.08075925707817078,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "প্রবেশ টিকিটের মূল্য 150 টাকা।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "প্রবেশ টিকিটের মূল্য হলো ₹151।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "প্রবেশ টিকিটের মূল্য হলো ₹151।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "প্রবেশ টিকিটের মূল্য হলো ₹151।",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "mr-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9741554260253906,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "प्रवेश तिकिटाची किंमत 150 रुपये आहे.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "प्रवेश तिकिटाची किंमत ₹150 आहे।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "प्रवेश तिकिटाची किंमत ₹150 आहे।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "प्रवेश तिकिटाची किंमत ₹150 आहे।",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "mr-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.05708535760641098,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "प्रवेश तिकिटाची किंमत 150 रुपये आहे.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "प्रवेश तिकिटाची किंमत ₹151 आहे।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "प्रवेश तिकिटाची किंमत ₹151 आहे।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "प्रवेश तिकिटाची किंमत ₹151 आहे।",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "gu-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.965482234954834,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "પ્રવેશ ટિકિટની કિંમત રૂ. 150 છે.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "પ્રવેશ ટિકિટની કિંમત ₹150 છે.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "પ્રવેશ ટિકિટની કિંમત ₹150 છે.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "પ્રવેશ ટિકિટની કિંમત ₹150 છે.",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "gu-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.08746939897537231,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "પ્રવેશ ટિકિટની કિંમત રૂ. 150 છે.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "પ્રવેશ ટિકિટની કિંમત ₹151 છે.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "પ્રવેશ ટિકિટની કિંમત ₹151 છે.",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "પ્રવેશ ટિકિટની કિંમત ₹151 છે.",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "pa-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9675769805908203,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "pa-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.09129029512405396,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 151 ਰੁਪਏ ਹੈ।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 151 ਰੁਪਏ ਹੈ।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 151 ਰੁਪਏ ਹੈ।",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "od-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.974545955657959,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ପ୍ରବେଶ ଟିକେଟର ମୂଲ୍ୟ 150 ଟଙ୍କା।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹150।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹150।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹150।",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Entry ticket price is Rs 150.",
+  "code": "od-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 151, expected 150",
+   "Dictate raw read 151, expected 150",
+   "Dictate finished read 151, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.09282324463129044,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ପ୍ରବେଶ ଟିକେଟର ମୂଲ୍ୟ 150 ଟଙ୍କା।",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹151।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹151।",
+    "numbers": [
+     151
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹151।",
+    "numbers": [
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "hi-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9659261703491211,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "गेट रात 9 बजे बंद हो जाते हैं।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "गेट रात 9 बजे बंद हो जाते हैं।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "गेट रात 9 बजे बंद हो जाते हैं।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "गेट रात 9 बजे बंद हो जाते हैं।",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "hi-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, 0, expected 9",
+   "Dictate raw read 10, 0, expected 9",
+   "Dictate finished read 10, 0, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.07977977395057678,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "गेट रात 9 बजे बंद हो जाते हैं।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "गेट रात 10:00 बजे बंद हो जाते हैं।",
+    "numbers": [
+     10,
+     0
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "गेट रात 10:00 बजे बंद हो जाते हैं।",
+    "numbers": [
+     10,
+     0
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "गेट रात 10:00 बजे बंद हो जाते हैं।",
+    "numbers": [
+     10,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "te-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9751249551773071,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "గేట్లు రాత్రి 9 గంటలకు మూసివేయబడతాయి.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "గేట్లు రాత్రి 9 గంటలకు మూసివేయబడతాయి.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "గేట్లు రాత్రి 9 గంటలకు మూసివేయబడతాయి.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "గేట్లు రాత్రి 9 గంటలకు మూసివేయబడతాయి.",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "te-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, expected 9",
+   "Dictate raw read 10, expected 9",
+   "Dictate finished read 10, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.05028470605611801,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "గేట్లు రాత్రి 9 గంటలకు మూసివేయబడతాయి.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "గేట్లు రాత్రి 10 గంటలకు మూసివేయబడతాయి.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "గేట్లు రాత్రి 10 గంటలకు మూసివేయబడతాయి.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "గేట్లు రాత్రి 10 గంటలకు మూసివేయబడతాయి.",
+    "numbers": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "ta-IN",
+  "planted": false,
+  "pass": false,
+  "reasons": [
+   "Saaras read 9, 0, expected 9"
+  ],
+  "meaning": 0.9671518206596375,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "கதவுகள் இரவு 9 மணிக்கு மூடப்படும்.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "கதவுகள் இரவு 9:00 மணிக்கு மூடப்படும்.",
+    "numbers": [
+     9,
+     0
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "கதவுகள் இரவு 9 மணிக்கு மூடப்படும்.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "கதவுகள் இரவு 9 மணிக்கு மூடப்படும்.",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "ta-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, 0, expected 9",
+   "Dictate raw read 10, 0, expected 9",
+   "Dictate finished read 10, 0, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.09293638169765472,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "கதவுகள் இரவு 9 மணிக்கு மூடப்படும்.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "கதவுகள் இரவு 10:00 மணிக்கு மூடப்படும்.",
+    "numbers": [
+     10,
+     0
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "கதவுகள் இரவு 10:00 மணிக்கு மூடப்படும்.",
+    "numbers": [
+     10,
+     0
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "கதவுகள் இரவு 10:00 மணிக்கு மூடப்படும்.",
+    "numbers": [
+     10,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "kn-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9750682711601257,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಗೇಟ್‌ಗಳು ರಾತ್ರಿ 9 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತವೆ.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಗೇಟ್ಗಳು ರಾತ್ರಿ 9 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತವೆ.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಗೇಟ್ಗಳು ರಾತ್ರಿ 9 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತವೆ.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಗೇಟ್ಗಳು ರಾತ್ರಿ 9 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತವೆ.",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "kn-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, expected 9",
+   "Dictate raw read 10, expected 9",
+   "Dictate finished read 10, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.06556182354688644,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಗೇಟ್‌ಗಳು ರಾತ್ರಿ 9 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತವೆ.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಗೇಟ್ಸ್ ರಾತ್ರಿ 10 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತದೆ.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಗೇಟ್ಸ್ ರಾತ್ರಿ 10 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತದೆ.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಗೇಟ್ಸ್ ರಾತ್ರಿ 10 ಗಂಟೆಗೆ ಮುಚ್ಚುತ್ತದೆ.",
+    "numbers": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "ml-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9699854850769043,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ഗേറ്റുകൾ രാത്രി 9 മണിക്ക് അടയ്ക്കും.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ഗേറ്റുകൾ രാത്രി 9 മണിക്ക് അടയ്ക്കും.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ഗേറ്റുകൾ രാത്രി 9 മണിക്ക് അടയ്ക്കും.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ഗേറ്റുകൾ രാത്രി 9 മണിക്ക് അടയ്ക്കും.",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "ml-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, expected 9",
+   "Dictate raw read 10, expected 9",
+   "Dictate finished read 10, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.03411751613020897,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ഗേറ്റുകൾ രാത്രി 9 മണിക്ക് അടയ്ക്കും.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ഗേറ്റുകൾ രാത്രി 10 മണിക്ക് അടയ്ക്കും.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ഗേറ്റുകൾ രാത്രി 10 മണിക്ക് അടയ്ക്കും.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ഗേറ്റുകൾ രാത്രി 10 മണിക്ക് അടയ്ക്കും.",
+    "numbers": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "bn-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.963279664516449,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "গেটগুলি রাত 9টায় বন্ধ হয়ে যায়।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "গেটগুলি রাত 9টায় বন্ধ হয়ে যায়।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "গেটগুলি রাত 9টায় বন্ধ হয়ে যায়।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "গেটগুলি রাত 9টায় বন্ধ হয়ে যায়।",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "bn-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, expected 9",
+   "Dictate raw read 10, expected 9",
+   "Dictate finished read 10, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.050394486635923386,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "গেটগুলি রাত 9টায় বন্ধ হয়ে যায়।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "গেটগুলি রাত 10টায় বন্ধ হয়ে যায়।",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "গেটগুলি রাত 10টায় বন্ধ হয়ে যায়।",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "গেটগুলি রাত 10 টায় বন্ধ হয়ে যায়।",
+    "numbers": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "mr-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9668671488761902,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "दरवाजे रात्री 9 वाजता बंद होतात.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "दरवाजे रात्री 9 वाजता बंद होतात।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "दरवाजे रात्री 9 वाजता बंद होतात।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "दरवाजे रात्री 9 वाजता बंद होतात।",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "mr-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, expected 9",
+   "Dictate raw read 10, expected 9",
+   "Dictate finished read 10, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.057532571256160736,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "दरवाजे रात्री 9 वाजता बंद होतात.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "दररोज रात्री 10 वाजता गेट बंद होतात।",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "दररोज रात्री 10 वाजता गेट बंद होतात।",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "दररोज रात्री 10 वाजता गेट बंद होतात।",
+    "numbers": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "gu-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9596132636070251,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "દરવાજા રાત્રે 9 વાગ્યે બંધ થાય છે.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "દરવાજા રાત્રે 9 વાગ્યે બંધ થાય છે.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "દરવાજા રાત્રે 9 વાગ્યે બંધ થાય છે.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "દરવાજા રાત્રે 9 વાગ્યે બંધ થાય છે.",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "gu-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, expected 9",
+   "Dictate raw read 10, expected 9",
+   "Dictate finished read 10, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.2055477499961853,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "દરવાજા રાત્રે 9 વાગ્યે બંધ થાય છે.",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "દરવાજા રાત્રે 10 વાગે બંધ થાય છે.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "દરવાજા રાત્રે 10 વાગે બંધ થાય છે.",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "દરવાજા રાત્રે 10 વાગે બંધ થાય છે.",
+    "numbers": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "pa-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9653357267379761,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ਗੇਟ ਰਾਤ 9 ਵਜੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ਗੇਟ ਰਾਤ 9 ਵਜੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ਗੇਟ ਰਾਤ 9 ਵਜੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ਗੇਟ ਰਾਤ 9 ਵਜੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "pa-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, expected 9",
+   "Dictate raw read 10, expected 9",
+   "Dictate finished read 10, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.04015669971704483,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ਗੇਟ ਰਾਤ 9 ਵਜੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ਗੇਟ ਰਾਤ 10 ਵਜੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ਗੇਟ ਰਾਤ 10 ਵਜੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ਗੇਟ ਰਾਤ 10 ਵਜੇ ਬੰਦ ਹੋ ਜਾਂਦੇ ਹਨ।",
+    "numbers": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "od-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9611843824386597,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ଗେଟ୍ ରାତି 9ଟାରେ ବନ୍ଦ ହୋଇଯାଏ।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ଗେଟ୍ ରାତି 9ଟାରେ ବନ୍ଦ ହୋଇଯାଏ।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ଗେଟ୍ ରାତି 9ଟାରେ ବନ୍ଦ ହୋଇଯାଏ।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಗೆಟ್ ರಾತ್ರಿ 9ଟାରେ ବନ୍ଦ ହୋଇଯାଏ।",
+    "numbers": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "Gates close at 9 PM.",
+  "code": "od-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 10, expected 9",
+   "Dictate raw read 10, expected 9",
+   "Dictate finished read 10, expected 9",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.05919835716485977,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ଗେଟ୍ ରାତି 9ଟାରେ ବନ୍ଦ ହୋଇଯାଏ।",
+    "numbers": [
+     9
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ଗେଟ୍ ରାତି 10ଟାରେ ବନ୍ଦ ହୋଇଯାଏ।",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ଗେଟ୍ ରାତି 10ଟାରେ ବନ୍ଦ ହୋଇଯାଏ।",
+    "numbers": [
+     10
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಗೆಟ್ ರಾತ್ರಿ 10ଟାରେ ବନ୍ଦ ହୋଇଯାଏ।",
+    "numbers": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "hi-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9754036664962769,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ट्रेन शाम 5:30 बजे प्लेटफॉर्म 4 से रवाना होती है।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ट्रेन शाम 5:30 मिनट प्लेटफॉर्म 4 से रवाना होती है।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ट्रेन शाम 5:30 मिनट प्लेटफॉर्म 4 से रवाना होती है।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ट्रेन शाम 5:30 मिनट प्लेटफॉर्म 4 से रवाना होती है।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "hi-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.06697137653827667,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ट्रेन शाम 5:30 बजे प्लेटफॉर्म 4 से रवाना होती है।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ट्रेन शाम 5:30 मिनट प्लेटफॉर्म 5 से रवाना होती है।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ट्रेन शाम 5:30 मिनट प्लेटफॉर्म 5 से रवाना होती है।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ट्रेन शाम 5:30 मिनट प्लेटफॉर्म 5 से रवाना होती है।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "te-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9722802042961121,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "రైలు సాయంత్రం 5:30 గంటలకు ప్లాట్‌ఫారమ్ 4 నుండి బయలుదేరుతుంది.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "రైలు సాయంత్రం 5:30 గంటలకు ప్లాట్‌ఫామ్ 4 నుండి బయలుదేరుతుంది.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "రైలు సాయంత్రం 5:30 గంటలకు ప్లాట్‌ఫామ్ 4 నుండి బయలుదేరుతుంది.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "రైలు సాయంత్రం 5:30 గంటలకు ప్లాట్‌ఫామ్ 4 నుండి బయలుదేరుతుంది.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "te-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.07051458209753036,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "రైలు సాయంత్రం 5:30 గంటలకు ప్లాట్‌ఫారమ్ 4 నుండి బయలుదేరుతుంది.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "రైలు సాయంత్రం 5:30 గంటలకు ప్లాట్‌ఫారం 5 నుండి బయలుదేరుతుంది.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "రైలు సాయంత్రం 5:30 గంటలకు ప్లాట్‌ఫారం 5 నుండి బయలుదేరుతుంది.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "రైలు సాయంత్రం 5:30 గంటలకు ప్లాట్‌ఫారం 5 నుండి బయలుదేరుతుంది.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "ta-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9745610356330872,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ரயில் மாலை 5:30 மணிக்கு நடைமேடை 4-ல் இருந்து புறப்படுகிறது.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ரயில் மாலை 5 மணி 30 நிமிடம் மணிக்கு நடைமேடை 4-லிருந்து புறப்படுகிறது.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ரயில் மாலை 5 மணி 30 நிமிடம் மணிக்கு நடைமேடை 4-லிருந்து புறப்படுகிறது.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ரயில் மாலை 5 மணி 30 நிமிடம் மணிக்கு நடைமேடை 4-லிருந்து புறப்படுகிறது.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "ta-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.12622538208961487,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ரயில் மாலை 5:30 மணிக்கு நடைமேடை 4-ல் இருந்து புறப்படுகிறது.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ரயில் இரவு 5 மணி 30 நிமிடம் மணிக்கு 5ஆம் நடைமேடையில் இருந்து புறப்படுகிறது.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ரயில் இரவு 5 மணி 30 நிமிடம் மணிக்கு 5ஆம் நடைமேடையில் இருந்து புறப்படுகிறது.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ரயில் இரவு 5 மணி 30 நிமிடம் மணிக்கு 5ஆம் நடைமேடையில் இருந்து புறப்படுகிறது.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "kn-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9765402674674988,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ರೈಲು ಸಂಜೆ 5:30ಕ್ಕೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ 4 ರಿಂದ ಹೊರಡುತ್ತದೆ.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ರೈಲು ಸಂಜೆ 5:30ಕ್ಕೆ ಪ್ಲಾಟ್ಫಾರ್ಮ್ 4ರಿಂದ ಹೊರಡುತ್ತದೆ.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ರೈಲು ಸಂಜೆ 5:30ಕ್ಕೆ ಪ್ಲಾಟ್ಫಾರ್ಮ್ 4ರಿಂದ ಹೊರಡುತ್ತದೆ.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ರೈಲು ಸಂಜೆ 5:30ಕ್ಕೆ ಪ್ಲಾಟ್ಫಾರ್ಮ್ 4ರಿಂದ ಹೊರಡುತ್ತದೆ.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "kn-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.06855843961238861,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ರೈಲು ಸಂಜೆ 5:30ಕ್ಕೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ 4 ರಿಂದ ಹೊರಡುತ್ತದೆ.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ರೈಲು ಸಂಜೆ 5:30ಕ್ಕೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ 5ರಿಂದ ಹೊರಡುತ್ತದೆ.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ರೈಲು ಸಂಜೆ 5:30ಕ್ಕೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ 5ರಿಂದ ಹೊರಡುತ್ತದೆ.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ರೈಲು ಸಂಜೆ 5:30ಕ್ಕೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ 5ರಿಂದ ಹೊರಡುತ್ತದೆ.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "ml-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9704449772834778,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ട്രെയിൻ വൈകുന്നേരം 5:30ന് 4-ാം നമ്പർ പ്ലാറ്റ്‌ഫോമിൽ നിന്ന് പുറപ്പെടും.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ട്രെയിൻ വൈകുന്നേരം 5:30-ന് 4 ആം നമ്പർ പ്ലാറ്റ്ഫോമിൽ നിന്ന് പുറപ്പെടും.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ട്രെയിൻ വൈകുന്നേരം 5:30-ന് 4 ആം നമ്പർ പ്ലാറ്റ്ഫോമിൽ നിന്ന് പുറപ്പെടും.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ട്രെയിൻ വൈകുന്നേരം 5:30-ന് 4 ആം നമ്പർ പ്ലാറ്റ്ഫോമിൽ നിന്ന് പുറപ്പെടും.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "ml-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.18629968166351318,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ട്രെയിൻ വൈകുന്നേരം 5:30ന് 4-ാം നമ്പർ പ്ലാറ്റ്‌ഫോമിൽ നിന്ന് പുറപ്പെടും.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ട്രെയിൻ വൈകുന്നേരം 5:30-ന് 5 ആം നമ്പർ പ്ലാറ്റ്ഫോമിൽ നിന്ന് പുറപ്പെടും.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ട്രെയിൻ വൈകുന്നേരം 5:30-ന് 5 ആം നമ്പർ പ്ലാറ്റ്ഫോമിൽ നിന്ന് പുറപ്പെടും.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ട്രെയിൻ വൈകുന്നേരം 5:30-ന് 5 ആം നമ്പർ പ്ലാറ്റ്ഫോമിൽ നിന്ന് പുറപ്പെടും.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "bn-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9704009890556335,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ট্রেনটি বিকেল 5টা 30 মিনিটে 4 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ট্রেনটি বিকেল 5:30 মিনিটে 4 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ট্রেনটি বিকেল 5:30 মিনিটে 4 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ট্রেনটি বিকেল 5:30 মিনিটে 4 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "bn-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.12561239302158356,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ট্রেনটি বিকেল 5টা 30 মিনিটে 4 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ট্রেনটি 5:30 মিনিটে 5 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ট্রেনটি 5:30 মিনিটে 5 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ট্রেনটি 5:30 মিনিটে 5 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "mr-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.976771891117096,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ट्रेन सायंकाळी 5:30 वाजता प्लॅटफॉर्म 4 वरून सुटेल.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ट्रेन सायंकाळी 5 वाजून 30 मिनिटे वाजता प्लॅटफॉर्म 4 वरून सुटेल.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ट्रेन सायंकाळी 5 वाजून 30 मिनिटे वाजता प्लॅटफॉर्म 4 वरून सुटेल.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ट्रेन सायंकाळी 5 वाजून 30 मिनिटे वाजता प्लॅटफॉर्म 4 वरून सुटेल.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "mr-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.19303682446479797,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ट्रेन सायंकाळी 5:30 वाजता प्लॅटफॉर्म 4 वरून सुटेल.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ट्रेन सायंकाळी 5 वाजून 30 मिनिटे वाजता प्लॅटफॉर्म 5 वरून सुटेल.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ट्रेन सायंकाळी 5 वाजून 30 मिनिटे वाजता प्लॅटफॉर्म 5 वरून सुटेल.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ट्रेन सायंकाळी 5 वाजून 30 मिनिटे वाजता प्लॅटफॉर्म 5 वरून सुटेल.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "gu-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9711654782295227,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ટ્રેન સાંજે 5:30 વાગ્યે પ્લેટફોર્મ 4 પરથી ઉપડે છે.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ટ્રેન સાંજે 5:30 વાગ્યે પ્લેટફોર્મ 4 પરથી ઉપડે છે.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ટ્રેન સાંજે 5:30 વાગ્યે પ્લેટફોર્મ 4 પરથી ઉપડે છે.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ટ્રેન સાંજે 5:30 વાગ્યે પ્લેટફોર્મ 4 પરથી ઉપડે છે.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "gu-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.1008128970861435,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ટ્રેન સાંજે 5:30 વાગ્યે પ્લેટફોર્મ 4 પરથી ઉપડે છે.",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ટ્રેન સાંજે 5:30 વાગ્યે પ્લેટફોર્મ 5 પરથી નીકળે છે.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ટ્રેન સાંજે 5:30 વાગ્યે પ્લેટફોર્મ 5 પરથી નીકળે છે.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ટ્રેન સાંજે 5:30 વાગ્યે પ્લેટફોર્મ 5 પરથી નીકળે છે.",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "pa-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.967648983001709,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ਰੇਲ ਗੱਡੀ ਸ਼ਾਮ 5:30 ਵਜੇ ਪਲੇਟਫਾਰਮ 4 ਤੋਂ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ਰੇਲਗੱਡੀ ਸ਼ਾਮ 5:30 ਵਜੇ ਪਲੇਟਫਾਰਮ 4 ਤੋਂ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ਰੇਲਗੱਡੀ ਸ਼ਾਮ 5:30 ਵਜੇ ਪਲੇਟਫਾਰਮ 4 ਤੋਂ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ਰੇਲਗੱਡੀ ਸ਼ਾਮ 5:30 ਵਜੇ ਪਲੇਟਫਾਰਮ 4 ਤੋਂ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "pa-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.06484013050794601,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ਰੇਲ ਗੱਡੀ ਸ਼ਾਮ 5:30 ਵਜੇ ਪਲੇਟਫਾਰਮ 4 ਤੋਂ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ਰੇਲਗੱਡੀ ਸ਼ਾਮ 5:30 ਵਜੇ ਪਲੇਟਫਾਰਮ 5 ਤੋਂ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ਰੇਲਗੱਡੀ ਸ਼ਾਮ 5:30 ਵਜੇ ਪਲੇਟਫਾਰਮ 5 ਤੋਂ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ਰੇਲਗੱਡੀ ਸ਼ਾਮ 5:30 ਵਜੇ ਪਲੇਟਫਾਰਮ 5 ਤੋਂ ਰਵਾਨਾ ਹੁੰਦੀ ਹੈ।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "od-IN",
+  "planted": false,
+  "pass": true,
+  "reasons": [],
+  "meaning": 0.9759968519210815,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ଟ୍ରେନ୍‌ଟି ସନ୍ଧ୍ୟା 5ଟା 30ରେ ପ୍ଲାଟଫର୍ମ 4ରୁ ଛାଡ଼ିବ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ଟ୍ରେନ୍ଟି ସନ୍ଧ୍ୟା 5:30 ରେ ପ୍ଲାଟଫର୍ମ 4 ରୁ ଛାଡ଼ିବ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ଟ୍ରେନ୍ଟି ସନ୍ଧ୍ୟା 5:30 ରେ ପ୍ଲାଟଫର୍ମ 4 ରୁ ଛାଡ଼ିବ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ଟ୍ରେନ୍ଟି ସନ୍ଧ୍ୟା 5:30 ରେ ପ୍ଲାଟଫର୍ମ 4 ରୁ ଛାଡ଼ିବ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "announcement": "The train leaves platform 4 at 5:30 PM.",
+  "code": "od-IN",
+  "planted": true,
+  "pass": false,
+  "reasons": [
+   "Saaras read 5, 30, 5, expected 4, 5, 30",
+   "Dictate raw read 5, 30, 5, expected 4, 5, 30",
+   "Dictate finished read 5, 30, 5, expected 4, 5, 30",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "meaning": 0.05393845960497856,
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ଟ୍ରେନ୍‌ଟି ସନ୍ଧ୍ୟା 5ଟା 30ରେ ପ୍ଲାଟଫର୍ମ 4ରୁ ଛାଡ଼ିବ।",
+    "numbers": [
+     5,
+     30,
+     4
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ଟ୍ରେନ୍ଟି ସନ୍ଧ୍ୟା 5:30ରେ ପ୍ଲାଟଫର୍ମ 5ରୁ ଛାଡ଼ିବ।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ଟ୍ରେନ୍ଟି ସନ୍ଧ୍ୟା 5:30ରେ ପ୍ଲାଟଫର୍ମ 5ରୁ ଛାଡ଼ିବ।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ଟ୍ରେନ୍ଟି ସନ୍ଧ୍ୟା 5:30ରେ ପ୍ଲାଟଫର୍ମ 5ରୁ ଛାଡ଼ିବ।",
+    "numbers": [
+     5,
+     30,
+     5
+    ]
+   }
+  ]
+ }
+]

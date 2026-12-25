@@ -53,6 +53,7 @@ function verdictBox(result, heading) {
     node('strong', verdict.pass ? 'PASS · safe to play' : 'HOLD · do not play'),
     node('p', `Expected ${expected.join(', ')}.`),
     node('p', meaning === undefined ? '' : `Sarvam Prism: ${Math.round(meaning * 100)}% same meaning.`),
+    node('p', result.firstReasons ? `First clip held: ${result.firstReasons.join('; ')}. This clip speaks the numbers as words.` : ''),
     reasons,
   );
   box.hidden = false;
@@ -86,7 +87,7 @@ function tableRow({ code, result, error }) {
   row.append(
     node('td', LANGUAGES[code]),
     node('td', error ? 'NOT CHECKED' : pass ? 'PASS' : 'HOLD'),
-    node('td', error ?? result.verdict.reasons.join('; ')),
+    node('td', error ?? (result.firstReasons ? 'Passed after numbers were written as words' : result.verdict.reasons.join('; '))),
     audio,
   );
   return row;

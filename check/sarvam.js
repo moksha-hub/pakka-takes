@@ -1,10 +1,15 @@
 // Minimal browser client for the Sarvam APIs used by the checker.
+import { numbersIn } from './numbers.js';
 const BASE = 'https://api.sarvam.ai/';
 const TIMEOUT_MS = 60000;
 const SAMPLE_RATE = 16000;
 const READER_PROMPT = 'List every number stated in this sentence, in any Indian language or English. '
   + 'Convert number words to digits. Reply with only a JSON array of numbers, such as [15]. '
   + 'Reply [] if no number is stated. Never infer a number.';
+
+const SPELL_PROMPT = 'Rewrite the sentence with every number written out in words, in the same language and script. '
+  + 'Change nothing else. Reply with only the sentence.';
+const MAX_SPOKEN_CHARS = 400;
 
 const STATUS_MESSAGES = {
   401: 'Your Sarvam key was rejected.',
@@ -104,6 +109,14 @@ export function createClient({ key, fetch = globalThis.fetch.bind(globalThis) })
         questions: { same: { type: 'noul', instructions: MEANING_QUESTION } },
       });
       return field(data.answers?.same?.noul, 'number', 'systemone');
+    },
+    async spellNumbers(text) {
+      const data = await post('v1/chat/completions', {
+        model: 'sarvam-105b', temperature: 0, reasoning_effort: null, max_tokens: 300,
+        messages: [{ role: 'system', content: SPELL_PROMPT }, { role: 'user', content: text }],
+      });
+      const words = String(data.choices?.[0]?.message?.content ?? '').trim();
+      return words && words.length <= MAX_SPOKEN_CHARS && !numbersIn(words).length ? words : null;
     },
     async readNumbers(text) {
       const data = await post('v1/chat/completions', {

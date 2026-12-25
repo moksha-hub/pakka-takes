@@ -1,0 +1,260 @@
+[
+ {
+  "amount": 120,
+  "pass": true,
+  "repaired": true,
+  "firstReasons": [
+   "Saaras read 100, expected 120",
+   "Dictate raw read 100, expected 120",
+   "Dictate finished read 100, expected 120",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿಗಳು.",
+  "reasons": [],
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 120 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     120
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 120 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     120
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 120 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     120
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 120 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     120
+    ]
+   }
+  ]
+ },
+ {
+  "amount": 150,
+  "pass": true,
+  "repaired": true,
+  "firstReasons": [
+   "Saaras read 100, expected 150",
+   "Dictate raw read 100, expected 150",
+   "Dictate finished read 100, expected 150",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+  "reasons": [],
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     150
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     150
+    ]
+   }
+  ]
+ },
+ {
+  "amount": 250,
+  "pass": true,
+  "repaired": true,
+  "firstReasons": [
+   "Saaras read 200, expected 250",
+   "Dictate raw read 200, expected 250",
+   "Dictate finished read 200, expected 250",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+  "reasons": [],
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 250 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     250
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 250 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     250
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 250 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     250
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 250 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     250
+    ]
+   }
+  ]
+ },
+ {
+  "amount": 350,
+  "pass": true,
+  "repaired": true,
+  "firstReasons": [
+   "Saaras read 300, expected 350",
+   "Dictate raw read 300, expected 350",
+   "Dictate finished read 300, expected 350",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ಮುನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+  "reasons": [],
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 350 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     350
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 350 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     350
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 350 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     350
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 350 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     350
+    ]
+   }
+  ]
+ },
+ {
+  "amount": 450,
+  "pass": true,
+  "repaired": true,
+  "firstReasons": [
+   "Saaras read 400, expected 450",
+   "Dictate raw read 400, expected 450",
+   "Dictate finished read 400, expected 450",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನಾನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+  "reasons": [],
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 450 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     450
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 450 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     450
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 450 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     450
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 450 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     450
+    ]
+   }
+  ]
+ },
+ {
+  "amount": 750,
+  "pass": true,
+  "repaired": true,
+  "firstReasons": [
+   "Saaras read 700, expected 750",
+   "Dictate raw read 700, expected 750",
+   "Dictate finished read 700, expected 750",
+   "Sarvam Prism says the meaning changed"
+  ],
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ಏಳುನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+  "reasons": [],
+  "readings": [
+   {
+    "label": "Translation",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 750 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     750
+    ]
+   },
+   {
+    "label": "Saaras",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 750 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     750
+    ]
+   },
+   {
+    "label": "Dictate raw",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 750 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     750
+    ]
+   },
+   {
+    "label": "Dictate finished",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 750 ರೂಪಾಯಿಗಳು.",
+    "numbers": [
+     750
+    ]
+   }
+  ]
+ }
+]

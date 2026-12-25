@@ -77,3 +77,11 @@ test('marks key and credit failures as fatal', async () => {
   await assert.rejects(clientFor(fakeFetch({}, 403)).translate('1', 'hi-IN'), { fatal: true });
   await assert.rejects(clientFor(fakeFetch({}, 429)).translate('1', 'hi-IN'), { fatal: false });
 });
+
+test('asks 105B to write numbers as words and rejects a reply that keeps digits', async () => {
+  const reply = content => fakeFetch({ choices: [{ message: { content } }] });
+  assert.equal(await clientFor(reply(' fifteen seats ')).spellNumbers('15 seats'), 'fifteen seats');
+  assert.equal(await clientFor(reply('15 seats')).spellNumbers('15 seats'), null);
+  assert.equal(await clientFor(reply('')).spellNumbers('15 seats'), null);
+  assert.equal(await clientFor(reply('x'.repeat(500))).spellNumbers('15 seats'), null);
+});

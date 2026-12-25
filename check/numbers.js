@@ -32,8 +32,11 @@ function toAsciiDigits(text) {
 
 const parse = token => Number(token.replaceAll(',', ''));
 
+// Recognizers write "9" as "9:00" on some runs. Both mean the same hour.
+const WHOLE_HOUR = /(\d):00(?!\d)/g;
+
 export function numbersIn(text) {
-  return (toAsciiDigits(text).match(NUMBER) ?? []).map(parse);
+  return (toAsciiDigits(text).replace(WHOLE_HOUR, '$1').match(NUMBER) ?? []).map(parse);
 }
 
 export function hasScaleWord(text) {

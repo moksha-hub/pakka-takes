@@ -58,3 +58,7 @@ test('holds when spoken numbers change places', () => {
   const reordered = judge({ expected: [5, 500], order: [500, 5], readings: [reading([500, 5])], degraded: false });
   assert.equal(reordered.pass, true);
 });
+test('reads a whole hour written as a clock time as one number', () => {
+  assert.deepEqual(numbersIn('Gates close at 9:00'), [9]);
+  assert.deepEqual(numbersIn('5:30 and 12:05, ratio 3:001'), [5, 30, 12, 5, 3, 1]);
+});

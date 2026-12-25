@@ -6,6 +6,8 @@
 
 Sarvam Translate writes it, Bulbul speaks it, Saaras and Dictate listen back, Sarvam 105B reads any number words, and Sarvam Prism (on Token Factory) checks that the meaning survived. With your own API key it runs live from your browser; the key is not saved and goes only to api.sarvam.ai. Without a key it replays a recorded 15-ticket run. A PASS covers numbers written as digits, not units, pronunciation or translation quality.
 
+**It caught a real failure.** In Kannada, `Rs 150` came back from speech as `Rs 100`, and the same happened for 120, 250, 350, 450 and 750. The checker held those clips, rewrote the numbers as words, and all six passed on the second attempt. [Evidence and limits](KANNADA.md).
+
 **All ten languages at once.** One click checks every language, shows which ones to hold, and offers a CSV report. On live runs, only clips that passed can be downloaded.
 
 **Start from a printed notice.** `python check/notice.py notice.pdf --send` reads a PDF or photo with Sarvam Document AI, lists the lines that contain numbers and prints a link that opens each one in the checker. It runs on your computer with `SARVAM_API_KEY` set, because Document AI does not accept calls from web pages. Compare each line with the document before using it.

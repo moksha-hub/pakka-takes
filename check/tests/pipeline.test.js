@@ -11,6 +11,7 @@ function fakeClient(heard, extra = {}) {
     transcribe: async () => heard,
     dictate: async () => ({ raw: heard, finished: heard, degraded: false }),
     readNumbers: async () => null,
+    spellNumbers: async () => null,
     sameMeaning: async () => 0.97,
     ...extra,
   };
@@ -96,4 +97,37 @@ test('holds when numbers match but Prism says the meaning changed', async () => 
   assert.equal(result.meaning, 0.1);
   assert.equal(result.verdict.pass, false);
   assert.match(result.verdict.reasons[0], /meaning/);
+});
+const sequence = heard => {
+  let clip = -1;
+  const client = fakeClient('', { translate: async () => 'Only 15 left', spellNumbers: async () => 'Only fifteen left' });
+  const speak = client.speak;
+  return Object.assign(client, {
+    speak: async text => { clip += 1; return speak(text); },
+    transcribe: async () => heard[clip],
+    dictate: async () => ({ raw: heard[clip], finished: heard[clip], degraded: false }),
+  });
+};
+
+test('repairs a held clip by speaking the numbers as words', async () => {
+  const client = sequence(['10', '15']);
+  const result = await runCheck({ client, ...input });
+  assert.deepEqual(client.spoken, ['Only 15 left', 'Only fifteen left']);
+  assert.equal(result.verdict.pass, true);
+  assert.equal(result.script, 'Only fifteen left');
+  assert.match(result.firstReasons[0], /read 10, expected 15/);
+});
+
+test('keeps the original hold when the repair also fails', async () => {
+  const result = await runCheck({ client: sequence(['10', '12']), ...input });
+  assert.equal(result.verdict.pass, false);
+  assert.equal(result.firstReasons, undefined);
+  assert.match(result.verdict.reasons[0], /read 10/);
+});
+
+test('never repairs a planted fault', async () => {
+  const client = sequence(['50', '15']);
+  const result = await runCheck({ client, ...input, plant: true });
+  assert.equal(client.spoken.length, 1);
+  assert.equal(result.verdict.pass, false);
 });

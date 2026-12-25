@@ -39,11 +39,14 @@ def fake_sarvam(route, heard):
         return route.fulfill(status=204, headers=cors)
     if heard is None:
         return route.fulfill(status=403, headers=cors, json={})
+    if callable(heard):
+        heard = heard(path)
     body = {
         "translate": {"translated_text": "केवल 15 टिकट बचे हैं।"},
         "text-to-speech": {"audios": [silent_wav()]},
         "speech-to-text": {"transcript": heard},
         "v2/dictate": {"transcript": heard, "text": heard, "degraded": None},
+        "v1/chat/completions": {"choices": [{"message": {"content": "spelled out"}}]},
         "v2/systemone": {"answers": {"same": {"type": "noul", "noul": 0.97}}},
     }[path]
     return route.fulfill(status=200, headers=cors, body=json.dumps(body), content_type="application/json")
@@ -114,6 +117,20 @@ def check(browser, url):
     expect(page.locator(verdict)).to_contain_text("PASS")
     assert page.evaluate("document.documentElement.scrollWidth") <= 375, "page scrolls sideways on mobile"
     page.screenshot(path=str(ROOT / "private" / "check-mobile.png"), full_page=True)
+    assert not errors, errors
+
+    spelled = []
+
+    def misheard_until_spelled(path):
+        if path == "v1/chat/completions":
+            spelled.append(path)
+        return "15" if spelled else "10"
+
+    page, errors, _ = open_page(browser, url, heard=misheard_until_spelled)
+    page.fill("#key", "test-key")
+    page.click("#run")
+    expect(page.locator(verdict)).to_contain_text("PASS")
+    expect(page.locator("#verdict")).to_contain_text("First clip held")
     assert not errors, errors
 
     page, _, _ = open_page(browser, url, heard=None)

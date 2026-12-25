@@ -12,6 +12,8 @@
 <h1>Does the audio say the right number?</h1>
 <p>Fifteen tickets must not play as fifty. Type an announcement, pick a language, and Sarvam speaks it, listens back and tells you whether to play it or hold it.</p>
 
+<p><b>Found with this tool:</b> in Kannada, Rs 150 came back from speech as Rs 100. Writing the number as words fixed it, and the checker now does that automatically. <a href="https://github.com/moksha-hub/pakka-takes/blob/main/KANNADA.md">See the evidence</a>.</p>
+
 <form id="form">
   <label for="announcement">Announcement in English, numbers in digits</label>
   <textarea id="announcement" maxlength="200" rows="2" required>Only 15 tickets are left.</textarea>
@@ -46,6 +48,7 @@
 
 <details><summary>How it decides</summary>
 <p>Sarvam Translate writes the announcement in your language and Bulbul speaks it. Saaras and Dictate each listen to the same clip. Live runs also ask Sarvam Prism whether the meaning survived. Numbers written as digits are read in code. Number words go to Sarvam 105B, which never sees the expected value. The clip passes only if every reading has exactly the numbers you typed, speech keeps the order of the translated script, and Sarvam Prism rates the Saaras transcript at least 50% likely to mean what you typed.</p>
+<p>If a generated clip is held, Sarvam 105B rewrites the numbers as words and Bulbul speaks it once more. The new clip must pass the same checks. Planted faults and uploaded recordings are never repaired.</p>
 <p>A pass covers numbers written as digits. It ignores units, currency, AM or PM, and number words mixed in with digits. It says nothing about pronunciation, tone or translation quality, and the readings can share a mistake. Listen to anything important.</p></details>
 </main>
 <script type="module" src="ui.js"></script>

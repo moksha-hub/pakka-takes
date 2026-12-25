@@ -1,0 +1,272 @@
+[
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 150,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 0 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 150,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ 9 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 150,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 9 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "chaitra_kn_conversation",
+  "amount": 150,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 9 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "chaitra_kn_conversation",
+  "amount": 150,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 9 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "chaitra_kn_conversation",
+  "amount": 150,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 9 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "prajwal_kn_narration",
+  "amount": 150,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 0 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "prajwal_kn_narration",
+  "amount": 150,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 0 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "prajwal_kn_narration",
+  "amount": 150,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ 9 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "sahana_kn_customer",
+  "amount": 150,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 0 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "sahana_kn_customer",
+  "amount": 150,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 100 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "sahana_kn_customer",
+  "amount": 150,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ 0 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "manjunath_kn_ivr",
+  "amount": 150,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ₹1 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "manjunath_kn_ivr",
+  "amount": 150,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ 9 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "manjunath_kn_ivr",
+  "amount": 150,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 0 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v3",
+  "speaker": "shubh",
+  "amount": 150,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವೂನೂ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v3",
+  "speaker": "shubh",
+  "amount": 150,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವೂನೂ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v3",
+  "speaker": "shubh",
+  "amount": 150,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 150 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ₹1 ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 15,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 15 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 15 ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 15,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 15 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ₹15 ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 15,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 15 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 15 ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 50,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 50 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ₹50 ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 50,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 50 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ₹50 ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 50,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 50 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ₹50 ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 250,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 250 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ಇನ್ನೂ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 250,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 250 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ಇನ್ನೂ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 250,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 250 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ಇನ್ನೂ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 1500,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 1500 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 1500 ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 1500,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 1500 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 1,500 ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "model": "bulbul:v4-flash",
+  "speaker": "darshan_kn_customer",
+  "amount": 1500,
+  "take": 3,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 1500 ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ. 1500 ಆಗಿದೆ.",
+  "correct": true
+ }
+]

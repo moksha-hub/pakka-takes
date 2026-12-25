@@ -1,0 +1,386 @@
+[
+ {
+  "amount": 100,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 100,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 100,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 100,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 105,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 105,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 105,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 105,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 120,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 120 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 120,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 120 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 120,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 120 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 120,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 120 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 125,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 125,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 125,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 125,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 150,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 150,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 150,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 150,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 199,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 199,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 199,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 199,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 250,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 250 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 250,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 250 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 200 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 250,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 250 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 250,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 250 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 350,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 350 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 350,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 350 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 300 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 350,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 350 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 300 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 350,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 350 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 450,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 450 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 450,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 450 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 450,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 450 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 400 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 450,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 450 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 750,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 750 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 750,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 750 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 750,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 750 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 750,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 750 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": false
+ },
+ {
+  "amount": 999,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 999 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 999 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 999,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 999 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 999 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 999,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 999 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 999 ರೂಪಾಯಿಯಾಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 999,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 999 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 999 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 2500,
+  "preprocessing": false,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2,500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 2500,
+  "preprocessing": false,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2,500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 2500,
+  "preprocessing": true,
+  "take": 1,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ },
+ {
+  "amount": 2500,
+  "preprocessing": true,
+  "take": 2,
+  "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+  "correct": true
+ }
+]

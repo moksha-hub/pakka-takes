@@ -27,7 +27,8 @@ export function toCsv(rows, announcement) {
   const body = rows.map(({ language, result, error }) => {
     if (error) return [language, 'NOT CHECKED', error, announcement];
     const { pass, reasons } = result.verdict;
-    return [language, pass ? 'PASS' : 'HOLD', reasons.join('; '), announcement];
+    const details = result.firstReasons ? 'Passed after numbers were written as words' : reasons.join('; ');
+    return [language, pass ? 'PASS' : 'HOLD', details, announcement];
   });
   return [header, ...body].map(row => row.map(cell).join(',')).join('\r\n');
 }
