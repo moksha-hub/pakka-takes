@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Word order study · Pakka Takes</title>
+<link rel="stylesheet" href="lab.css">
+<nav><a href="index.html">◖◗ Pakka Takes</a><a href="listen.html">Try your own audio →</a></nav>
+<main><small>Study 02 / 48 fresh Hindi recordings</small>
+<h1>Where should the number go?</h1>
+<p>We moved eight numbers through three ticket announcements. Start and middle use the same words. The ending uses a longer sentence, so its result could also reflect the extra context.</p>
+<div class="columns"><label>Test<select id="test"><option value="all">Four stress channels</option><option value="noise10">+10 dB noise</option><option value="noise4">+4 dB noise</option><option value="echo">90 ms echo</option><option value="bursts">Burst noise</option><option value="clean">Clean</option><option value="phone">8 kHz round trip</option><option value="audit_clean">Saaras · Clean</option><option value="audit_echo">Saaras · Echo</option></select></label>
+<label>Delivery<select id="style"><option value="all">Both instructions</option><option value="plain">Plain</option><option value="whisper">Whisper</option></select></label></div>
+<article id="summary" aria-live="polite"></article>
+<div class="scroll"><table><thead><tr><th>Pair</th><th>Start</th><th>Middle</th><th>End</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p>Both numbers must match. Green means every comparison passed. Orange means at least one miss. Stress channels include two noise levels, echo and bursts. All tests use IndicConformer unless marked Saaras.</p>
+<h2>Inspect clean and echo readings</h2>
+<label>Number<select id="number"></select></label>
+<div id="scripts"></div>
+<p>— means the parser found no unique supported number. These are machine readings of synthetic clips. One voice and one generation per line limit what we can conclude.</p>
+<a href="position.json" download>Download all 48 measurements</a> · <a href="https://github.com/moksha-hub/pakka-takes/blob/main/POSITION.md">Method and limitations</a>
+</main><script src="position.js"></script></html>

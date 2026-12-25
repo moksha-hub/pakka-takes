@@ -6,7 +6,18 @@
 
 Built for the Sarvam Year-End Hackathon, Beta Testers track, 25 December 2026. The speech comes from Sarvam’s latest TTS model. This experiment extends an earlier Hindi recognition and channel simulator with expressive minimal pairs, repeated generations, a second recognizer and an interactive order reversal. No account or API calls needed to explore.
 
-## What changed?
+## Try your own recordings
+
+[Open the listening room](https://moksha-hub.github.io/pakka-takes/listen.html) and choose two short recordings of the same sentence with different quantities. Hand the device to a listener. The browser randomizes six trials, withholds the expected numbers and lets you export results. Audio stays in browser memory. The export includes expected and heard numbers, so use non-sensitive examples. This is a small listening exercise, not a controlled study.
+
+## Follow-up · Where should the number go?
+
+[Explore the 48-clip study](https://moksha-hub.github.io/pakka-takes/position.html) · [Protocol and analysis](POSITION.md)
+
+Across four stress channels, moving the number inward with the same Hindi words raised IndicConformer pair recovery from 19/32 to 26/32. The motivating 7/60 contrast remained at 6/8. Saaras scored 8/8 on every phrasing on clean and echo audio. Investigate the playback pipeline before attributing errors to synthesis.
+
+
+## Study 1 · What changed?
 
 64 distinct WAVs. One voice (shubh_hi_ads), four Hindi sentence frames, two numbers per frame, four instructions (plain, whisper, shout, happy), two generations each. A pair passes only when both quantities match. We pick each side separately using clean and downsampled audio. The remaining tests never choose the take.
 
@@ -34,7 +45,7 @@ Python 3.11, standard library only for the published scores. Run from the projec
     python verify.py
     python -m http.server 8000 --bind 127.0.0.1 --directory site
 
-For local browsing first copy index.html, app.js and results.json into a new site directory, then open http://127.0.0.1:8000. Never serve the private directory.
+For local browsing first copy the HTML, JS, CSS and root JSON files into a new site directory, then open http://127.0.0.1:8000. Never serve the private directory.
 
 ### Optional fresh study
 
@@ -46,4 +57,5 @@ These steps consume API credits. Use an empty working copy per run and a voice a
 The first command sends 1,536 Unicode characters to Sarvam TTS. The second sends up to 128 audio files for transcription and overwrites results.json. The local counter is a workload limit, not a billing guarantee. Generated audio is stochastic. Original audio, request IDs and transcripts stay private. The included measurements support rescoring but do not permit independent listening.
 
 All clips are mono 16 kHz WAV. Seeds are shared within frames. The local greedy decoder and Saaras use the same narrow Hindi parser. Null means no unique supported number. A correct token cannot certify an entire sentence or emotion. No listeners, real calls or independent speaker samples. Channel tests share recordings. Results describe this pipeline only.
+
 

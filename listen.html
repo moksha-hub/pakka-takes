@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; media-src blob:; form-action 'none'; base-uri 'none'">
+<title>Listening room · Pakka Takes</title>
+<link rel="stylesheet" href="lab.css">
+<nav><a href="index.html">◖◗ Pakka Takes</a><a href="position.html">Word order study →</a></nav>
+<main>
+<small>Listening room / Local audio</small><h1>Did the number survive?</h1>
+<section id="setup">
+<p>Choose two recordings of the same sentence with different numbers. Pass the device to a listener. They’ll hear each clip clean, with echo and in noise, in random order. Answers stay hidden until the end.</p>
+<form id="files">
+<div class="columns">
+<fieldset><legend>Recording A</legend><label>Audio file<input required type="file" accept="audio/*" id="a"></label><label>Expected number<input required id="na" inputmode="numeric" pattern="[0-9]{1,9}" placeholder="20"></label></fieldset>
+<fieldset><legend>Recording B</legend><label>Audio file<input required type="file" accept="audio/*" id="b"></label><label>Expected number<input required id="nb" inputmode="numeric" pattern="[0-9]{1,9}" placeholder="30"></label></fieldset>
+</div>
+<p>Use short, consented speech clips, up to 15 seconds and 5 MB each. WAV recommended. Audio is processed in this tab. No uploads or API key.</p>
+<button>Prepare six trials →</button></form>
+</section>
+<section id="test" hidden>
+<p id="counter"></p><p>Start at low volume. Play the full clip and enter the number you hear. You can replay it.</p>
+<audio controls id="audio" preload="auto"></audio>
+<form id="answer"><label>Number heard<input id="heard" required autocomplete="off" inputmode="numeric" pattern="[0-9]{1,9}" placeholder="Enter digits"></label>
+<button id="save" disabled>Next →</button> <button type="button" id="skip" disabled>Unclear</button></form>
+</section>
+<section id="report" hidden><h2 id="score"></h2><div class="scroll"><table><thead><tr><th>Trial</th><th>Channel</th><th>Expected</th><th>Heard</th></tr></thead><tbody id="body"></tbody></table></div>
+<p>One listener and repeated clips make this a diagnostic exercise. The export contains answers and conditions only.</p><button id="download">Export JSON</button></section>
+<p id="error" role="alert"></p>
+<button id="reset" hidden>Clear and restart</button>
+<details><summary>Signal processing</summary><p>Audio is mixed to mono at 16 kHz. Echo adds a copy delayed 90 ms at 46% amplitude. Noise adds seeded Gaussian noise at +4 dB signal-to-noise ratio. The same noise sequence starts each clip. We limit peaks before playback. Browser decoding and noise draws differ from the Python benchmark.</p></details>
+</main><script src="listen.js"></script></html>
