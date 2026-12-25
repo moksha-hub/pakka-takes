@@ -1,5 +1,6 @@
 // Announcement -> translation -> speech -> independent readings -> pass or hold.
 import { numbersIn, sameNumbers, hasScaleWord, plantWrongNumber, judge } from './numbers.js';
+import { createReader } from './reader.js';
 
 const MAX_CHARS = 200;
 
@@ -18,16 +19,7 @@ function validate(announcement, code) {
   return { text, expected };
 }
 
-// Digits are read in code. Only number words need Sarvam 105B, once per distinct text.
-async function readAll(client, entries) {
-  const asked = new Map();
-  const read = text => {
-    if (!text.trim()) return null;
-    const digits = numbersIn(text);
-    if (digits.length && !hasScaleWord(text)) return digits;
-    if (!asked.has(text)) asked.set(text, client.readNumbers(text));
-    return asked.get(text);
-  };
+async function readAll(read, entries) {
   return Promise.all(entries.map(async ([label, text]) => ({ label, text, numbers: await read(text) })));
 }
 
@@ -45,7 +37,7 @@ async function listen({ client, text, expected, code, translation, audio, onStep
   const [saaras, dictated] = await Promise.all([client.transcribe(audio, code), client.dictate(audio, code)]);
   onStep('Comparing numbers and meaning');
   const [readings, meaning] = await Promise.all([
-    readAll(client, [
+    readAll(createReader(client, expected.length), [
       ...(translation === null ? [] : [['Translation', translation]]),
       ['Saaras', saaras], ['Dictate raw', dictated.raw], ['Dictate finished', dictated.finished],
     ]),
@@ -63,7 +55,12 @@ async function repair(context, held) {
   onStep('Held. Rewriting numbers as words');
   const script = await client.spellNumbers(translation);
   if (!script) return held;
-  const result = await listen({ ...context, audio: await client.speak(script, code) });
+  // If the translation itself garbled a number, check the script that is actually spoken instead.
+  const written = held.readings.find(reading => reading.label === 'Translation')?.numbers;
+  const sound = written && sameNumbers(written, context.expected);
+  const result = await listen({
+    ...context, translation: sound ? translation : script, audio: await client.speak(script, code),
+  });
   return result.verdict.pass ? { ...result, script, firstReasons: held.verdict.reasons } : held;
 }
 

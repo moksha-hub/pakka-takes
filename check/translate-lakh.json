@@ -1,0 +1,242 @@
+[
+ {
+  "code": "hi-IN",
+  "amount": "1,50,000",
+  "output": "पहला पुरस्कार 1,50,000 रुपये है।",
+  "intact": true
+ },
+ {
+  "code": "hi-IN",
+  "amount": "2,50,000",
+  "output": "पहला पुरस्कार 2,50,000 रुपये है।",
+  "intact": true
+ },
+ {
+  "code": "hi-IN",
+  "amount": "12,00,000",
+  "output": "पहला पुरस्कार 12,00,000 रुपये है।",
+  "intact": true
+ },
+ {
+  "code": "hi-IN",
+  "amount": "75,000",
+  "output": "पहला पुरस्कार 75,000 रुपये है।",
+  "intact": true
+ },
+ {
+  "code": "te-IN",
+  "amount": "1,50,000",
+  "output": "మొదటి బహుమతి 1,50,000 రూపాయలు.",
+  "intact": true
+ },
+ {
+  "code": "te-IN",
+  "amount": "2,50,000",
+  "output": "మొదటి బహుమతి 2,50,000 రూపాయలు.",
+  "intact": true
+ },
+ {
+  "code": "te-IN",
+  "amount": "12,00,000",
+  "output": "మొదటి బహుమతి 12,00,000 రూపాయలు.",
+  "intact": true
+ },
+ {
+  "code": "te-IN",
+  "amount": "75,000",
+  "output": "మొదటి బహుమతి 75,000 రూపాయలు.",
+  "intact": true
+ },
+ {
+  "code": "ta-IN",
+  "amount": "1,50,000",
+  "output": "முதல் பரிசு 1,50,000 ரூபாய்.",
+  "intact": true
+ },
+ {
+  "code": "ta-IN",
+  "amount": "2,50,000",
+  "output": "முதல் பரிசு 2,50,000 ரூபாய்.",
+  "intact": true
+ },
+ {
+  "code": "ta-IN",
+  "amount": "12,00,000",
+  "output": "முதல் பரிசு 12,00,000 ரூபாய்.",
+  "intact": true
+ },
+ {
+  "code": "ta-IN",
+  "amount": "75,000",
+  "output": "முதல் பரிசு 75,000 ரூபாய்.",
+  "intact": true
+ },
+ {
+  "code": "kn-IN",
+  "amount": "1,50,000",
+  "output": "ಮೊದಲನೇ ಬಹುಮಾನವು 1,50,000 ರೂಪಾಯಿಗಳು.",
+  "intact": true
+ },
+ {
+  "code": "kn-IN",
+  "amount": "2,50,000",
+  "output": "ಮೊದಲ ಬಹುಮಾನವು 2,50,000 ರೂಪಾಯಿಗಳಾಗಿದೆ.",
+  "intact": true
+ },
+ {
+  "code": "kn-IN",
+  "amount": "12,00,000",
+  "output": "ಮೊದಲನೇ ಬಹುಮಾನವು 12,00,000 ರೂಪಾಯಿಗಳು.",
+  "intact": true
+ },
+ {
+  "code": "kn-IN",
+  "amount": "75,000",
+  "output": "ಮೊದಲ ಬಹುಮಾನವು 75,000 ರೂಪಾಯಿಗಳು.",
+  "intact": true
+ },
+ {
+  "code": "ml-IN",
+  "amount": "1,50,000",
+  "output": "ഒന്നാം സമ്മാനം 1,50,000 രൂപയാണ്.",
+  "intact": true
+ },
+ {
+  "code": "ml-IN",
+  "amount": "2,50,000",
+  "output": "2,50,000 രൂപയാണ് ഒന്നാം സമ്മാനം.",
+  "intact": true
+ },
+ {
+  "code": "ml-IN",
+  "amount": "12,00,000",
+  "output": "ഒന്നാം സമ്മാനം 12,00,000 രൂപയാണ്.",
+  "intact": true
+ },
+ {
+  "code": "ml-IN",
+  "amount": "75,000",
+  "output": "75,000 രൂപയാണ് ഒന്നാം സമ്മാനം.",
+  "intact": true
+ },
+ {
+  "code": "bn-IN",
+  "amount": "1,50,000",
+  "output": "প্রথম পুরস্কার হল 1,50, 000 টাকা।",
+  "intact": false
+ },
+ {
+  "code": "bn-IN",
+  "amount": "2,50,000",
+  "output": "প্রথম পুরস্কারটি হল 2,50, 000 টাকা।",
+  "intact": false
+ },
+ {
+  "code": "bn-IN",
+  "amount": "12,00,000",
+  "output": "প্রথম পুরস্কারটি হল 12,00,000 টাকা।",
+  "intact": true
+ },
+ {
+  "code": "bn-IN",
+  "amount": "75,000",
+  "output": "প্রথম পুরস্কারটি হল 75,000 টাকা।",
+  "intact": true
+ },
+ {
+  "code": "mr-IN",
+  "amount": "1,50,000",
+  "output": "पहिले पारितोषिक 1,50,000 रुपये आहे.",
+  "intact": true
+ },
+ {
+  "code": "mr-IN",
+  "amount": "2,50,000",
+  "output": "पहिले पारितोषिक 2,50,000 रुपये आहे.",
+  "intact": true
+ },
+ {
+  "code": "mr-IN",
+  "amount": "12,00,000",
+  "output": "पहिले बक्षीस 12,00,000 रुपये आहे.",
+  "intact": true
+ },
+ {
+  "code": "mr-IN",
+  "amount": "75,000",
+  "output": "पहिले पारितोषिक 75,000 रुपये आहे.",
+  "intact": true
+ },
+ {
+  "code": "gu-IN",
+  "amount": "1,50,000",
+  "output": "પ્રથમ ઇનામ 1,50,000 રૂપિયા છે.",
+  "intact": true
+ },
+ {
+  "code": "gu-IN",
+  "amount": "2,50,000",
+  "output": "પ્રથમ ઇનામ 2,50,000 રૂપિયા છે.",
+  "intact": true
+ },
+ {
+  "code": "gu-IN",
+  "amount": "12,00,000",
+  "output": "પ્રથમ ઇનામ 12,00,000 રૂપિયા છે.",
+  "intact": true
+ },
+ {
+  "code": "gu-IN",
+  "amount": "75,000",
+  "output": "પ્રથમ ઇનામ 75,000 રૂપિયા છે.",
+  "intact": true
+ },
+ {
+  "code": "pa-IN",
+  "amount": "1,50,000",
+  "output": "ਪਹਿਲਾ ਇਨਾਮ 1,50,000 ਰੁਪਏ ਹੈ।",
+  "intact": true
+ },
+ {
+  "code": "pa-IN",
+  "amount": "2,50,000",
+  "output": "ਪਹਿਲਾ ਇਨਾਮ 2,50,000 ਰੁਪਏ ਹੈ।",
+  "intact": true
+ },
+ {
+  "code": "pa-IN",
+  "amount": "12,00,000",
+  "output": "ਪਹਿਲਾ ਇਨਾਮ 12,00,000 ਰੁਪਏ ਹੈ।",
+  "intact": true
+ },
+ {
+  "code": "pa-IN",
+  "amount": "75,000",
+  "output": "ਪਹਿਲਾ ਇਨਾਮ 75,000 ਰੁਪਏ ਹੈ।",
+  "intact": true
+ },
+ {
+  "code": "od-IN",
+  "amount": "1,50,000",
+  "output": "ପ୍ରଥମ ପୁରସ୍କାର 1,50,000 ଟଙ୍କା।",
+  "intact": true
+ },
+ {
+  "code": "od-IN",
+  "amount": "2,50,000",
+  "output": "ପ୍ରଥମ ପୁରସ୍କାର 2,50,000 ଟଙ୍କା।",
+  "intact": true
+ },
+ {
+  "code": "od-IN",
+  "amount": "12,00,000",
+  "output": "ପ୍ରଥମ ପୁରସ୍କାର 12,00,000 ଟଙ୍କା ।",
+  "intact": true
+ },
+ {
+  "code": "od-IN",
+  "amount": "75,000",
+  "output": "ପ୍ରଥମ ପୁରସ୍କାର 75,000 ଟଙ୍କା।",
+  "intact": true
+ }
+]

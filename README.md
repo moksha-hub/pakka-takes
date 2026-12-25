@@ -8,6 +8,8 @@ Sarvam Translate writes it, Bulbul speaks it, Saaras and Dictate listen back, Sa
 
 **It caught a real failure.** In Kannada, `Rs 150` came back from speech as `Rs 100`, and the same happened for 120, 250, 350, 450 and 750. The checker held those clips, rewrote the numbers as words, and all six passed on the second attempt. [Evidence and limits](KANNADA.md).
 
+**Stress-tested.** 240 clips compare Sarvam's latest TTS model with Bulbul v4 Flash across eight kinds of number, emotion tags, phone-quality audio and fast speech. It found a Kannada pattern that drops the tens and a Bengali lakh translation bug. [Results and limits](STRESS.md). Voice options in the checker let you try another model ID and delivery tag with your own key.
+
 **All ten languages at once.** One click checks every language, shows which ones to hold, and offers a CSV report. On live runs, only clips that passed can be downloaded.
 
 **Start from a printed notice.** `python check/notice.py notice.pdf --send` reads a PDF or photo with Sarvam Document AI, lists the lines that contain numbers and prints a link that opens each one in the checker. It runs on your computer with `SARVAM_API_KEY` set, because Document AI does not accept calls from web pages. Compare each line with the document before using it.

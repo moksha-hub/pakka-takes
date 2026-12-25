@@ -102,6 +102,18 @@ def check(browser, url):
     expect(page.locator("#rows a")).to_have_count(10)
     assert not errors, errors
 
+    page, errors, _ = open_page(browser, url)
+    sent = []
+    page.on("request", lambda r: r.method == "POST" and r.url.endswith("text-to-speech") and sent.append(r.post_data_json))
+    page.fill("#key", "test-key")
+    page.click("text=Voice options")
+    page.fill("#model", "some-model")
+    page.select_option("#delivery", "whisper")
+    page.click("#run")
+    expect(page.locator(verdict)).to_contain_text("PASS")
+    assert sent[-1]["model"] == "some-model" and sent[-1]["text"].startswith("<whisper>"), sent
+    assert not errors, errors
+
     page, errors, calls = open_page(browser, url, heard="50")
     page.fill("#key", "test-key")
     page.click("#run")

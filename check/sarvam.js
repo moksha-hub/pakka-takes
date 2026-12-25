@@ -1,10 +1,14 @@
 // Minimal browser client for the Sarvam APIs used by the checker.
 import { numbersIn } from './numbers.js';
 const BASE = 'https://api.sarvam.ai/';
-const TIMEOUT_MS = 60000;
+const TIMEOUT_MS = 120000;
+const PUBLIC_TTS_MODEL = 'bulbul:v4-flash';
+// A voice that other TTS models accept too.
+const SHARED_VOICE = 'shubh_hi_ads';
 const SAMPLE_RATE = 16000;
 const READER_PROMPT = 'List every number stated in this sentence, in any Indian language or English. '
   + 'Convert number words to digits. Reply with only a JSON array of numbers, such as [15]. '
+  + 'A compound amount such as one lakh fifty thousand is one number, [150000]. '
   + 'Reply [] if no number is stated. Never infer a number.';
 
 const SPELL_PROMPT = 'Rewrite the sentence with every number written out in words, in the same language and script. '
@@ -50,7 +54,7 @@ function audioForm(blob, fields) {
   return form;
 }
 
-export function createClient({ key, fetch = globalThis.fetch.bind(globalThis) }) {
+export function createClient({ key, model = '', delivery = '', fetch = globalThis.fetch.bind(globalThis) }) {
   async function post(endpoint, body) {
     const isForm = body instanceof FormData;
     const headers = { 'api-subscription-key': key, ...(isForm ? {} : { 'Content-Type': 'application/json' }) };
@@ -82,7 +86,10 @@ export function createClient({ key, fetch = globalThis.fetch.bind(globalThis) })
     },
     async speak(text, language) {
       const data = await post('text-to-speech', {
-        text, language_code: language, model: 'bulbul:v4-flash', speaker: SPEAKERS[language],
+        // Delivery tags only work on a model chosen by the user.
+        text: model && delivery ? `<${delivery}>${text}` : text,
+        language_code: language, model: model || PUBLIC_TTS_MODEL,
+        speaker: model ? SHARED_VOICE : SPEAKERS[language],
         speech_sample_rate: SAMPLE_RATE, output_audio_codec: 'wav',
       });
       const binary = atob(field(data.audios?.[0], 'string', 'text-to-speech'));

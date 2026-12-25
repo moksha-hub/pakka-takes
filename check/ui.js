@@ -23,16 +23,17 @@ function readForm() {
   if (!key && announcement.trim() !== DEMO_ANNOUNCEMENT) {
     throw new Error(`Add an API key to check your own text. Without one, only "${DEMO_ANNOUNCEMENT}" is recorded.`);
   }
-  return { key, recording, announcement, code: el('lang').value, plant: el('plant').checked && !recording };
+  const voice = { model: el('model').value.trim(), delivery: el('delivery').value };
+  return { key, recording, announcement, voice, code: el('lang').value, plant: el('plant').checked && !recording };
 }
 
 // Returns a function that checks one language, live with a key or from the recorded run without.
-async function checker({ key, recording, announcement, plant }) {
+async function checker({ key, recording, announcement, plant, voice }) {
   if (!key) {
     const rows = await recordedRows();
     return async code => replayCheck(rows, code, plant);
   }
-  const client = createClient({ key });
+  const client = createClient({ key, ...voice });
   return code => runCheck({
     client, announcement, code, plant, audio: recording, onStep: step => status(`${LANGUAGES[code]}: ${step}…`),
   });

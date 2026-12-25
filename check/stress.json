@@ -1,0 +1,9995 @@
+[
+ {
+  "id": "conditions_fast_c0_hi-IN_flash",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "प्रवेश टिकट की कीमत 150 रुपये है।",
+   "seconds": 2.18
+  }
+ },
+ {
+  "id": "conditions_fast_c0_hi-IN_latest",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "प्रवेश टिकट की कीमत 150 रुपये है।",
+   "seconds": 2.01
+  }
+ },
+ {
+  "id": "conditions_fast_c0_kn-IN_flash",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 100, expected 150",
+    "Dictate raw read 100, expected 150",
+    "Dictate finished read 100, expected 150"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+   "seconds": 1.82
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.15
+  }
+ },
+ {
+  "id": "conditions_fast_c0_kn-IN_latest",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 100, expected 150",
+    "Dictate raw read 100, expected 150",
+    "Dictate finished read 100, expected 150"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+   "seconds": 1.88
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.12
+  }
+ },
+ {
+  "id": "conditions_fast_c0_ta-IN_flash",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "நொரெல்லோ சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "நொரெல்லோ சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "நொரெல்லோ சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+   "seconds": 2.35
+  }
+ },
+ {
+  "id": "conditions_fast_c0_ta-IN_latest",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+   "seconds": 2.58
+  }
+ },
+ {
+  "id": "conditions_fast_c0_te-IN_flash",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ప్రవేశ టికెట్ ధర 150 రూపాయలు.",
+   "seconds": 2.05
+  }
+ },
+ {
+  "id": "conditions_fast_c0_te-IN_latest",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ప్రవేశ టికెట్ ధర 150 రూపాయలు.",
+   "seconds": 1.66
+  }
+ },
+ {
+  "id": "conditions_fast_n15_hi-IN_flash",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.29
+  }
+ },
+ {
+  "id": "conditions_fast_n15_hi-IN_latest",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.25
+  }
+ },
+ {
+  "id": "conditions_fast_n15_kn-IN_flash",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 1.88
+  }
+ },
+ {
+  "id": "conditions_fast_n15_kn-IN_latest",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 1.9
+  }
+ },
+ {
+  "id": "conditions_fast_n15_ta-IN_flash",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 2.01
+  }
+ },
+ {
+  "id": "conditions_fast_n15_ta-IN_latest",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 1.98
+  }
+ },
+ {
+  "id": "conditions_fast_n15_te-IN_flash",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 2.14
+  }
+ },
+ {
+  "id": "conditions_fast_n15_te-IN_latest",
+  "group": "conditions",
+  "variant": "fast",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "pace": 1.5,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 2.65
+  }
+ },
+ {
+  "id": "conditions_phone_c0_hi-IN_flash",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "प्रवेश टिकट की कीमत 150 रुपये है।",
+   "seconds": 2.94
+  }
+ },
+ {
+  "id": "conditions_phone_c0_hi-IN_latest",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "प्रवेश टिकट की कीमत 150 रुपये है।",
+   "seconds": 3.63
+  }
+ },
+ {
+  "id": "conditions_phone_c0_kn-IN_flash",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 100, expected 150",
+    "Dictate raw read 100, expected 150",
+    "Dictate finished read 100, expected 150"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.57
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.88
+  }
+ },
+ {
+  "id": "conditions_phone_c0_kn-IN_latest",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 100, expected 150",
+    "Dictate raw read 100, expected 150",
+    "Dictate finished read 100, expected 150"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.84
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.99
+  }
+ },
+ {
+  "id": "conditions_phone_c0_ta-IN_flash",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+   "seconds": 3.4
+  }
+ },
+ {
+  "id": "conditions_phone_c0_ta-IN_latest",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+   "seconds": 3.01
+  }
+ },
+ {
+  "id": "conditions_phone_c0_te-IN_flash",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ప్రవేశ టికెట్ ధర 150 రూపాయలు.",
+   "seconds": 2.87
+  }
+ },
+ {
+  "id": "conditions_phone_c0_te-IN_latest",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ప్రవేశ టికెట్ ధర 150 రూపాయలు.",
+   "seconds": 2.06
+  }
+ },
+ {
+  "id": "conditions_phone_n15_hi-IN_flash",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.87
+  }
+ },
+ {
+  "id": "conditions_phone_n15_hi-IN_latest",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.89
+  }
+ },
+ {
+  "id": "conditions_phone_n15_kn-IN_flash",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 2.58
+  }
+ },
+ {
+  "id": "conditions_phone_n15_kn-IN_latest",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 2.68
+  }
+ },
+ {
+  "id": "conditions_phone_n15_ta-IN_flash",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 2.48
+  }
+ },
+ {
+  "id": "conditions_phone_n15_ta-IN_latest",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 2.89
+  }
+ },
+ {
+  "id": "conditions_phone_n15_te-IN_flash",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 2.96
+  }
+ },
+ {
+  "id": "conditions_phone_n15_te-IN_latest",
+  "group": "conditions",
+  "variant": "phone",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "rate": 8000,
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 2.89
+  }
+ },
+ {
+  "id": "delivery_angry_n15_hi-IN_latest",
+  "group": "delivery",
+  "variant": "angry",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<angry>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.37
+  }
+ },
+ {
+  "id": "delivery_angry_n15_kn-IN_latest",
+  "group": "delivery",
+  "variant": "angry",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<angry>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 2.83
+  }
+ },
+ {
+  "id": "delivery_angry_n15_ta-IN_latest",
+  "group": "delivery",
+  "variant": "angry",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<angry>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 2.82
+  }
+ },
+ {
+  "id": "delivery_angry_n15_te-IN_latest",
+  "group": "delivery",
+  "variant": "angry",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<angry>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 2.55
+  }
+ },
+ {
+  "id": "delivery_angry_n50_hi-IN_latest",
+  "group": "delivery",
+  "variant": "angry",
+  "announcement": "Only 50 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<angry>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "सिर्फ 50 टिकट बचे हैं।",
+   "seconds": 2.01
+  }
+ },
+ {
+  "id": "delivery_angry_n50_kn-IN_latest",
+  "group": "delivery",
+  "variant": "angry",
+  "announcement": "Only 50 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<angry>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 50 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 2.48
+  }
+ },
+ {
+  "id": "delivery_angry_n50_ta-IN_latest",
+  "group": "delivery",
+  "variant": "angry",
+  "announcement": "Only 50 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<angry>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 2.38
+  }
+ },
+ {
+  "id": "delivery_angry_n50_te-IN_latest",
+  "group": "delivery",
+  "variant": "angry",
+  "announcement": "Only 50 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<angry>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 3.03
+  }
+ },
+ {
+  "id": "delivery_happy_n15_hi-IN_latest",
+  "group": "delivery",
+  "variant": "happy",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<happy>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.74
+  }
+ },
+ {
+  "id": "delivery_happy_n15_kn-IN_latest",
+  "group": "delivery",
+  "variant": "happy",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<happy>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 3.37
+  }
+ },
+ {
+  "id": "delivery_happy_n15_ta-IN_latest",
+  "group": "delivery",
+  "variant": "happy",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<happy>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 3.22
+  }
+ },
+ {
+  "id": "delivery_happy_n15_te-IN_latest",
+  "group": "delivery",
+  "variant": "happy",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<happy>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 2.9
+  }
+ },
+ {
+  "id": "delivery_happy_n50_hi-IN_latest",
+  "group": "delivery",
+  "variant": "happy",
+  "announcement": "Only 50 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<happy>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "सिर्फ 50 टिकट बचे हैं।",
+   "seconds": 2.04
+  }
+ },
+ {
+  "id": "delivery_happy_n50_kn-IN_latest",
+  "group": "delivery",
+  "variant": "happy",
+  "announcement": "Only 50 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<happy>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 50 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 3.55
+  }
+ },
+ {
+  "id": "delivery_happy_n50_ta-IN_latest",
+  "group": "delivery",
+  "variant": "happy",
+  "announcement": "Only 50 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<happy>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 3
+  }
+ },
+ {
+  "id": "delivery_happy_n50_te-IN_latest",
+  "group": "delivery",
+  "variant": "happy",
+  "announcement": "Only 50 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<happy>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 50 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 50 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 50 టికెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 3.24
+  }
+ },
+ {
+  "id": "delivery_plain_n15_hi-IN_latest",
+  "group": "delivery",
+  "variant": "plain",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.93
+  }
+ },
+ {
+  "id": "delivery_plain_n15_kn-IN_latest",
+  "group": "delivery",
+  "variant": "plain",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 3.01
+  }
+ },
+ {
+  "id": "delivery_plain_n15_ta-IN_latest",
+  "group": "delivery",
+  "variant": "plain",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 2.42
+  }
+ },
+ {
+  "id": "delivery_plain_n15_te-IN_latest",
+  "group": "delivery",
+  "variant": "plain",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 3.23
+  }
+ },
+ {
+  "id": "delivery_plain_n50_hi-IN_latest",
+  "group": "delivery",
+  "variant": "plain",
+  "announcement": "Only 50 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "सिर्फ 50 टिकट बचे हैं।",
+   "seconds": 2.38
+  }
+ },
+ {
+  "id": "delivery_plain_n50_kn-IN_latest",
+  "group": "delivery",
+  "variant": "plain",
+  "announcement": "Only 50 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 50 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 3.56
+  }
+ },
+ {
+  "id": "delivery_plain_n50_ta-IN_latest",
+  "group": "delivery",
+  "variant": "plain",
+  "announcement": "Only 50 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 2.89
+  }
+ },
+ {
+  "id": "delivery_plain_n50_te-IN_latest",
+  "group": "delivery",
+  "variant": "plain",
+  "announcement": "Only 50 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 2.85
+  }
+ },
+ {
+  "id": "delivery_sad_n15_hi-IN_latest",
+  "group": "delivery",
+  "variant": "sad",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<sad>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.98
+  }
+ },
+ {
+  "id": "delivery_sad_n15_kn-IN_latest",
+  "group": "delivery",
+  "variant": "sad",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<sad>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 2.46
+  }
+ },
+ {
+  "id": "delivery_sad_n15_ta-IN_latest",
+  "group": "delivery",
+  "variant": "sad",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<sad>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 2.63
+  }
+ },
+ {
+  "id": "delivery_sad_n15_te-IN_latest",
+  "group": "delivery",
+  "variant": "sad",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<sad>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 4.11
+  }
+ },
+ {
+  "id": "delivery_sad_n50_hi-IN_latest",
+  "group": "delivery",
+  "variant": "sad",
+  "announcement": "Only 50 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<sad>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "सिर्फ 50 टिकट बचे हैं।",
+   "seconds": 2.09
+  }
+ },
+ {
+  "id": "delivery_sad_n50_kn-IN_latest",
+  "group": "delivery",
+  "variant": "sad",
+  "announcement": "Only 50 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<sad>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 50 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 3.72
+  }
+ },
+ {
+  "id": "delivery_sad_n50_ta-IN_latest",
+  "group": "delivery",
+  "variant": "sad",
+  "announcement": "Only 50 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<sad>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 3.34
+  }
+ },
+ {
+  "id": "delivery_sad_n50_te-IN_latest",
+  "group": "delivery",
+  "variant": "sad",
+  "announcement": "Only 50 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<sad>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 3.76
+  }
+ },
+ {
+  "id": "delivery_shout_n15_hi-IN_latest",
+  "group": "delivery",
+  "variant": "shout",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<shout>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 1.58
+  }
+ },
+ {
+  "id": "delivery_shout_n15_kn-IN_latest",
+  "group": "delivery",
+  "variant": "shout",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<shout>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 3.26
+  }
+ },
+ {
+  "id": "delivery_shout_n15_ta-IN_latest",
+  "group": "delivery",
+  "variant": "shout",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<shout>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 3.11
+  }
+ },
+ {
+  "id": "delivery_shout_n15_te-IN_latest",
+  "group": "delivery",
+  "variant": "shout",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<shout>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 4.29
+  }
+ },
+ {
+  "id": "delivery_shout_n50_hi-IN_latest",
+  "group": "delivery",
+  "variant": "shout",
+  "announcement": "Only 50 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<shout>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "सिर्फ 50 टिकट बचे हैं।",
+   "seconds": 2.54
+  }
+ },
+ {
+  "id": "delivery_shout_n50_kn-IN_latest",
+  "group": "delivery",
+  "variant": "shout",
+  "announcement": "Only 50 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<shout>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 50 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 4.14
+  }
+ },
+ {
+  "id": "delivery_shout_n50_ta-IN_latest",
+  "group": "delivery",
+  "variant": "shout",
+  "announcement": "Only 50 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<shout>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 3.59
+  }
+ },
+ {
+  "id": "delivery_shout_n50_te-IN_latest",
+  "group": "delivery",
+  "variant": "shout",
+  "announcement": "Only 50 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<shout>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 4.56
+  }
+ },
+ {
+  "id": "delivery_whisper_n15_hi-IN_latest",
+  "group": "delivery",
+  "variant": "whisper",
+  "announcement": "Only 15 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<whisper>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ 15 टिकट बचे हैं।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "सिर्फ़ 15 टिकट बचे हैं।",
+   "seconds": 2.16
+  }
+ },
+ {
+  "id": "delivery_whisper_n15_kn-IN_latest",
+  "group": "delivery",
+  "variant": "whisper",
+  "announcement": "Only 15 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<whisper>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 2.79
+  }
+ },
+ {
+  "id": "delivery_whisper_n15_ta-IN_latest",
+  "group": "delivery",
+  "variant": "whisper",
+  "announcement": "Only 15 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<whisper>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 3.07
+  }
+ },
+ {
+  "id": "delivery_whisper_n15_te-IN_latest",
+  "group": "delivery",
+  "variant": "whisper",
+  "announcement": "Only 15 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<whisper>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 3.94
+  }
+ },
+ {
+  "id": "delivery_whisper_n50_hi-IN_latest",
+  "group": "delivery",
+  "variant": "whisper",
+  "announcement": "Only 50 tickets are left.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "<whisper>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "सिर्फ़ 50 टिकट बचे हैं।",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "सिर्फ 50 टिकट बचे हैं।",
+   "seconds": 2.07
+  }
+ },
+ {
+  "id": "delivery_whisper_n50_kn-IN_latest",
+  "group": "delivery",
+  "variant": "whisper",
+  "announcement": "Only 50 tickets are left.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "<whisper>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "ಕೇವಲ 50 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+   "seconds": 2.89
+  }
+ },
+ {
+  "id": "delivery_whisper_n50_ta-IN_latest",
+  "group": "delivery",
+  "variant": "whisper",
+  "announcement": "Only 50 tickets are left.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "<whisper>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+   "seconds": 4.43
+  }
+ },
+ {
+  "id": "delivery_whisper_n50_te-IN_latest",
+  "group": "delivery",
+  "variant": "whisper",
+  "announcement": "Only 50 tickets are left.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "<whisper>",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+     "numbers": [
+      50
+     ]
+    }
+   ],
+   "script": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+   "seconds": 4.9
+  }
+ },
+ {
+  "id": "numbers_code_c6_bn-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "bn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "আপনার পিকআপ কোড হলো 4821।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "আপনার পিকআপ কোড হলো 4821।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "আপনার পিকআপ কোড হলো 4821।",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "আপনার পিকআপ কোড হল 4821।",
+   "seconds": 3.97
+  }
+ },
+ {
+  "id": "numbers_code_c6_bn-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "bn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "আপনার পিকআপ কোড হল 4821।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "আপনার পিকআপ কোড হল 4821।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "আপনার পিকআপ কোড হল 4821।",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "আপনার পিকআপ কোড হল 4821।",
+   "seconds": 3.74
+  }
+ },
+ {
+  "id": "numbers_code_c6_gu-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "gu-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "તમારો પિકઅપ કોડ 4821 છે.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "તમારો પિકઅપ કોડ 4821 છે.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "તમારો પિકઅપ કોડ 4821 છે.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "તમારો પિકઅપ કોડ 4821 છે.",
+   "seconds": 4.58
+  }
+ },
+ {
+  "id": "numbers_code_c6_gu-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "gu-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "તમારો પિકઅપ કોડ 4821 છે.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "તમારો પિકઅપ કોડ 4821 છે.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "તમારો પિકઅપ કોડ 4821 છે.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "તમારો પિકઅપ કોડ 4821 છે.",
+   "seconds": 4.33
+  }
+ },
+ {
+  "id": "numbers_code_c6_hi-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "आपका पिकअप कोड 4821 है।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "आपका पिकअप कोड 4821 है।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "आपका पिकअप कोड 4821 है।",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "आपका पिकअप कोड 4821 है।",
+   "seconds": 3.91
+  }
+ },
+ {
+  "id": "numbers_code_c6_hi-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "आपका पिकअप कोड 4821 है।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "आपका पिकअप कोड 4821 है।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "आपका पिकअप कोड 4821 है।",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "आपका पिकअप कोड 4821 है।",
+   "seconds": 3.27
+  }
+ },
+ {
+  "id": "numbers_code_c6_kn-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4821 ಆಗಿದೆ.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4821 ಆಗಿದೆ.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4821 ಆಗಿದೆ.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4821 ಆಗಿದೆ.",
+   "seconds": 4.7
+  }
+ },
+ {
+  "id": "numbers_code_c6_kn-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4821 ಆಗಿದೆ.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4821 ಆಗಿದೆ.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4821 ಆಗಿದೆ.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4821 ಆಗಿದೆ.",
+   "seconds": 4.8
+  }
+ },
+ {
+  "id": "numbers_code_c6_ml-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "ml-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 4821 ആണ്.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 4821 ആണ്.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 4821 ആണ്.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "നിങ്ങളുടെ പിക്ക്അപ്പ് കോഡ് 4821 ആണ്.",
+   "seconds": 4.36
+  }
+ },
+ {
+  "id": "numbers_code_c6_ml-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "ml-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 4821 ആണ്.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 4821 ആണ്.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 4821 ആണ്.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "നിങ്ങളുടെ പിക്ക്അപ്പ് കോഡ് 4821 ആണ്.",
+   "seconds": 4.22
+  }
+ },
+ {
+  "id": "numbers_code_c6_mr-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "mr-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "तुमचा पिकअप कोड 4821 आहे.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "तुमचा पिकअप कोड 4821 आहे.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "तुमचा पिकअप कोड 4821 आहे.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "तुमचा पिकअप कोड 4821 आहे.",
+   "seconds": 4.19
+  }
+ },
+ {
+  "id": "numbers_code_c6_mr-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "mr-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "तुमचा पिकअप कोड 4821 आहे.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "तुमचा पिकअप कोड 4821 आहे.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "तुमचा पिकअप कोड 4821 आहे.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "तुमचा पिकअप कोड 4821 आहे.",
+   "seconds": 3.44
+  }
+ },
+ {
+  "id": "numbers_code_c6_od-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "od-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 4821।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 4821।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 4821।",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 4821।",
+   "seconds": 4.33
+  }
+ },
+ {
+  "id": "numbers_code_c6_od-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "od-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ଼୍ ହେଉଛି 4821।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ଼୍ ହେଉଛି 4821।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ଼୍ ହେଉଛି 4821।",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 4821।",
+   "seconds": 5.18
+  }
+ },
+ {
+  "id": "numbers_code_c6_pa-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "pa-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4821 ਹੈ।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4821 ਹੈ।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4821 ਹੈ।",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4821 ਹੈ।",
+   "seconds": 3.28
+  }
+ },
+ {
+  "id": "numbers_code_c6_pa-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "pa-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4821 ਹੈ।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4821 ਹੈ।",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4821 ਹੈ।",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4821 ਹੈ।",
+   "seconds": 3.98
+  }
+ },
+ {
+  "id": "numbers_code_c6_ta-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "உங்களுடைய பிக்கப் குறியீடு 4821.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "உங்களுடைய பிக்கப் குறியீடு 4821.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "உங்களுடைய பிக்கப் குறியீடு 4821.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "உங்களுடைய பிக்கப் குறியீடு 4821.",
+   "seconds": 4.46
+  }
+ },
+ {
+  "id": "numbers_code_c6_ta-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "உங்களுடைய பிக்கப் குறியீடு 4821.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "உங்களுடைய பிக்கப் குறியீடு 4821.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "உங்களுடைய பிக்கப் குறியீடு 4821.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "உங்களுடைய பிக்கப் குறியீடு 4821.",
+   "seconds": 4.36
+  }
+ },
+ {
+  "id": "numbers_code_c6_te-IN_flash",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "మీ పికప్ కోడ్ 4821.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "మీ పికప్ కోడ్ 4821.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "మీ పికప్ కోడ్ 4821.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "మీ పికప్ కోడ్ 4821.",
+   "seconds": 3.38
+  }
+ },
+ {
+  "id": "numbers_code_c6_te-IN_latest",
+  "group": "numbers",
+  "variant": "code",
+  "announcement": "Your pickup code is 4821.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "మీ పికప్ కోడ్ 4821.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "మీ పికప్ కోడ్ 4821.",
+     "numbers": [
+      4821
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "మీ పికప్ కోడ్ 4821.",
+     "numbers": [
+      4821
+     ]
+    }
+   ],
+   "script": "మీ పికప్ కోడ్ 4821.",
+   "seconds": 3.33
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_bn-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "bn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "স্টেশনটি 2.5 কিমি দূরে।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "স্টেশনটি 2.5 কিমি দূরে।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "স্টেশনটি 2.5 কিমি দূরে।",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "স্টেশনটি 2.5 কিমি দূরে।",
+   "seconds": 2.85
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_bn-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "bn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "স্টেশনটি 2.5 কিমি দূরে।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "স্টেশনটি 2.5 কিমি দূরে।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "স্টেশনটি 2.5 কিমি দূরে।",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "স্টেশনটি 2.5 কিমি দূরে।",
+   "seconds": 2.51
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_gu-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "gu-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "સ્ટેશન 2.5 કિમી દૂર છે.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "સ્ટેશન 2.5 કિમી દૂર છે.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "સ્ટેશન 2.5 કિમી દૂર છે.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "સ્ટેશન 2.5 કિમી દૂર છે.",
+   "seconds": 2.9
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_gu-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "gu-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "સ્ટેશન 2.5 કિમીની દૂર છે.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "સ્ટેશન 2.5 કિમીની દૂર છે.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "સ્ટેશન 2.5 કિમીની દૂર છે.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "સ્ટેશન 2.5 કિમી દૂર છે.",
+   "seconds": 2.58
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_hi-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "स्टेशन 2.5 की मीं दूर है।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "स्टेशन 2.5 की मीं दूर है।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "स्टेशन 2.5 की मीं दूर है।",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "स्टेशन 2.5 कि.मी. दूर है।",
+   "seconds": 4.13
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_hi-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "स्टेशन 2.5 किमी दूर है।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "स्टेशन 2.5 किमी दूर है।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "स्टेशन 2.5 किमी दूर है।",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "स्टेशन 2.5 कि.मी. दूर है।",
+   "seconds": 2.62
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_kn-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ನಿಲ್ದಾಣವು 2.5 ಕಿಮೀ ದೂರದಲ್ಲಿದೆ.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ನಿಲ್ದಾಣವು 2.5 ಕಿಮೀ ದೂರದಲ್ಲಿದೆ.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ನಿಲ್ದಾಣವು 2.5 ಕಿಮೀ ದೂರದಲ್ಲಿದೆ.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "ನಿಲ್ದಾಣವು 2.5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿದೆ.",
+   "seconds": 3.39
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_kn-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ನಿಲ್ದಾಣವು 2.5 ಕಿಮೀ ದೂರದಲ್ಲಿದೆ.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ನಿಲ್ದಾಣವು 2.5 ಕಿಮೀ ದೂರದಲ್ಲಿದೆ.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ನಿಲ್ದಾಣವು 2.5 ಕಿಮೀ ದೂರದಲ್ಲಿದೆ.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "ನಿಲ್ದಾಣವು 2.5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿದೆ.",
+   "seconds": 3.2
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_ml-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "ml-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "സ്റ്റേഷൻ 2.5 കിലോമീറ്റർ അകലെയാണ്.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "സ്റ്റേഷൻ 2.5 കിലോമീറ്റർ അകലെയാണ്.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "സ്റ്റേഷൻ 2.5 കിലോമീറ്റർ അകലെയാണ്.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "സ്റ്റേഷൻ 2.5 കിലോമീറ്റർ അകലെയാണ്.",
+   "seconds": 2.86
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_ml-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "ml-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "സ്റ്റേഷൻ 2.5 കിലോമീറ്റർ അകലെയാണ്.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "സ്റ്റേഷൻ 2.5 കിലോമീറ്റർ അകലെയാണ്.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "സ്റ്റേഷൻ 2.5 കിലോമീറ്റർ അകലെയാണ്.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "സ്റ്റേഷൻ 2.5 കിലോമീറ്റർ അകലെയാണ്.",
+   "seconds": 2.7
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_mr-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "mr-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "स्टेशन 2.5 किमी दूर आहे.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "स्टेशन 2.5 किमी दूर आहे.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "स्टेशन 2.5 किमी दूर आहे.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "स्टेशन 2.5 किमी दूर आहे.",
+   "seconds": 3.85
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_mr-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "mr-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "स्टेशन 2.5 किमी दूर आहे.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "स्टेशन 2.5 किमी दूर आहे.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "स्टेशन 2.5 किमी दूर आहे.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "स्टेशन 2.5 किमी दूर आहे.",
+   "seconds": 3.08
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_od-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "od-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ଷ୍ଟେସନ୍ଟି 2.5 କିମି ଦୂରରେ ଅବସ୍ଥିତ।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ଷ୍ଟେସନ୍ଟି 2.5 କିମି ଦୂରରେ ଅବସ୍ଥିତ।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ଷ୍ଟେସନ୍ଟି 2.5 କିମି ଦୂରରେ ଅବସ୍ଥିତ।",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "ଷ୍ଟେସନଟି 2.5 କି.ମି. ଦୂରରେ ଅବସ୍ଥିତ ।",
+   "seconds": 3.72
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_od-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "od-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ଷ୍ଟେସନ୍ଟି 2.5 କିମି ଦୂରରେ ଅବସ୍ଥିତ।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ଷ୍ଟେସନ୍ଟି 2.5 କିମି ଦୂରରେ ଅବସ୍ଥିତ।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ଷ୍ଟେସନ୍ଟି 2.5 କିମି ଦୂରରେ ଅବସ୍ଥିତ।",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "ଷ୍ଟେସନଟି 2.5 କି.ମି. ଦୂରରେ ଅବସ୍ଥିତ ।",
+   "seconds": 3.77
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_pa-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "pa-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਸਟੇਸ਼ਨ 2.5 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਸਟੇਸ਼ਨ 2.5 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਸਟੇਸ਼ਨ 2.5 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "ਸਟੇਸ਼ਨ 2.5 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।",
+   "seconds": 2.94
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_pa-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "pa-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਸਟੇਸ਼ਨ 2.5 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਸਟੇਸ਼ਨ 2.5 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਸਟੇਸ਼ਨ 2.5 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "ਸਟੇਸ਼ਨ 2.5 ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।",
+   "seconds": 3.1
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_ta-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "இந்த நிலையம் 2.5 கிமீ தொலைவில் உள்ளது.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "இந்த நிலையம் 2.5 கிமீ தொலைவில் உள்ளது.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "இந்த நிலையம் 2.5 கிமீ தொலைவில் உள்ளது.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "இந்த நிலையம் 2.5 கிமீ தொலைவில் உள்ளது.",
+   "seconds": 4.1
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_ta-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "இந்த நிலமயம் 2.5 கிமீ தொலைவில் உள்ளது.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "இந்த நிலமயம் 2.5 கிமீ தொலைவில் உள்ளது.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "இந்த நிலமயம் 2.5 கிமீ தொலைவில் உள்ளது.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "இந்த நிலையம் 2.5 கிமீ தொலைவில் உள்ளது.",
+   "seconds": 3.63
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_te-IN_flash",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "స్టేషన్ 2.5కి మీ దూరంలో ఉంది.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "స్టేషన్ 2.5కి మీ దూరంలో ఉంది.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "స్టేషన్ 2.5కి మీ దూరంలో ఉంది.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "స్టేషన్ 2.5 కి.మీ. దూరంలో ఉంది.",
+   "seconds": 4.42
+  }
+ },
+ {
+  "id": "numbers_decimal_c4_te-IN_latest",
+  "group": "numbers",
+  "variant": "decimal",
+  "announcement": "The station is 2.5 km away.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "స్టేషన్ 2.5కి మీ దూరంలో ఉంది.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "స్టేషన్ 2.5కి మీ దూరంలో ఉంది.",
+     "numbers": [
+      2.5
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "స్టేషన్ 2.5కి మీ దూరంలో ఉంది.",
+     "numbers": [
+      2.5
+     ]
+    }
+   ],
+   "script": "స్టేషన్ 2.5 కి.మీ. దూరంలో ఉంది.",
+   "seconds": 3.28
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_bn-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "bn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 15000, expected 150000",
+    "Dictate raw read 15000, expected 150000",
+    "Dictate finished read 15000, expected 150000"
+   ],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "প্রথম পুরস্কার হলো ₹15000।",
+     "numbers": [
+      15000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "প্রথম পুরস্কার হলো ₹15000।",
+     "numbers": [
+      15000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "প্রথম পুরস্কার হলো ₹15000।",
+     "numbers": [
+      15000
+     ]
+    }
+   ],
+   "script": "প্রথম পুরস্কার হল 1,50, 000 টাকা।",
+   "seconds": 4
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "প্রথম পুরস্কার হলো ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "প্রথম পুরস্কার হলো ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "প্রথম পুরস্কার হলো ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "প্রথম পুরস্কার হল এক লক্ষ পঞ্চাশ হাজার টাকা।",
+   "seconds": 4.74
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_bn-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "bn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 150, expected 150000",
+    "Dictate raw read 150, expected 150000",
+    "Dictate finished read 150, expected 150000"
+   ],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "প্রথম পুরস্কার হলো ₹150।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "প্রথম পুরস্কার হলো ₹150।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "প্রথম পুরস্কার হলো ₹150।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "প্রথম পুরস্কার হল 1,50, 000 টাকা।",
+   "seconds": 5.35
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "প্রথম পুরস্কার হলো ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "প্রথম পুরস্কার হলো ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "প্রথম পুরস্কার হলো ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "প্রথম পুরস্কার হল এক লক্ষ পঞ্চাশ হাজার টাকা।",
+   "seconds": 4.66
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_gu-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "gu-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "પ્રથમ ઇનામ ₹1,50,000 છે.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "પ્રથમ ઇનામ ₹1,50,000 છે.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "પ્રથમ ઇનામ ₹1,50,000 છે.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "પ્રથમ ઇનામ 1,50,000 રૂપિયા છે.",
+   "seconds": 3.69
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_gu-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "gu-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "પ્રથમ ઇનામ ₹1,50,000 છે.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "પ્રથમ ઇનામ ₹1,50,000 છે.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "પ્રથમ ઇનામ ₹1,50,000 છે.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "પ્રથમ ઇનામ 1,50,000 રૂપિયા છે.",
+   "seconds": 3.8
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_hi-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "पहला पुरस्कार ₹1,50,000 है।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "पहला पुरस्कार ₹1,50,000 है।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "पहला पुरस्कार ₹1,50,000 है।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "पहला पुरस्कार 1,50,000 रुपये है।",
+   "seconds": 3.18
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_hi-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "पहला पुरस्कार ₹1,50,000 है।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "पहला पुरस्कार ₹1,50,000 है।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "पहला पुरस्कार ₹1,50,000 है।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "पहला पुरस्कार 1,50,000 रुपये है।",
+   "seconds": 4.01
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_kn-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು 1,50,000 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು 1,50,000 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು 1,50,000 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "ಮೊದಲನೇ ಬಹುಮಾನವು 1,50,000 ರೂಪಾಯಿಗಳು.",
+   "seconds": 4.03
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_kn-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read no number, expected 150000",
+    "Dictate raw read no number, expected 150000"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು ಒಂದು ಲಕ್ಷದ ಐವತ್ತು ಸಾವಿರದ ರೂಪಾಯಿಗಳು.",
+     "numbers": []
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು ಒಂದು ಲಕ್ಷದ ಐವತ್ತು ಸಾವಿರದ ರೂಪಾಯಿಗಳು.",
+     "numbers": []
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು 1,50,000 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "ಮೊದಲನೇ ಬಹುಮಾನವು 1,50,000 ರೂಪಾಯಿಗಳು.",
+   "seconds": 4.74
+  },
+  "repair": {
+   "pass": false,
+   "reasons": [
+    "Dictate raw read no number, expected 150000"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು ಒಂದು ಲಕ್ಷದ ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು ಒಂದು ಲಕ್ಷದ ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿಗಳು.",
+     "numbers": []
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಮೊದಲನೇ ಬಹುಮಾನವು 1,50,000 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "ಮೊದಲನೇ ಬಹುಮಾನವು ಒಂದು ಲಕ್ಷದ ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿಗಳು.",
+   "seconds": 4.73
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_ml-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "ml-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Dictate raw read 1, 150000, expected 150000",
+    "Dictate finished read 1, 150000, expected 150000"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ഒന്നാം സമ്മാനം ഒരു ലക്ഷത്തി അമ്പതിനായിരം രൂപയാണ്.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ഒന്നാം സമ്മാനം ഒരു ലക്ഷത്തി അമ്പതിനായിരം രൂപയാണ്.",
+     "numbers": [
+      1,
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ഒന്നാം സമ്മാനം ഒരു ലക്ഷത്തി അമ്പതിനായിരം രൂപയാണ്.",
+     "numbers": [
+      1,
+      150000
+     ]
+    }
+   ],
+   "script": "ഒന്നാം സമ്മാനം 1,50,000 രൂപയാണ്.",
+   "seconds": 3.74
+  },
+  "repair": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 1, 150000, expected 150000",
+    "Dictate raw read 1, 150000, expected 150000",
+    "Dictate finished read 1, 150000, expected 150000"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ഒന്നാം സമ്മാനം ഒരു ലക്ഷത്തി അമ്പതിനായിരം രൂപയാണ്.",
+     "numbers": [
+      1,
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ഒന്നാം സമ്മാനം ഒരു ലക്ഷത്തി അമ്പതിനായിരം രൂപയാണ്.",
+     "numbers": [
+      1,
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ഒന്നാം സമ്മാനം ഒരു ലക്ഷത്തി അമ്പതിനായിരം രൂപയാണ്.",
+     "numbers": [
+      1,
+      150000
+     ]
+    }
+   ],
+   "script": "ഒന്നാം സമ്മാനം ഒരു ലക്ഷത്തി അമ്പതിനായിരം രൂപയാണ്.",
+   "seconds": 3.23
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_ml-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "ml-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ഒന്നാം സമ്മാനം 1,50,000 രൂപയാണ്.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ഒന്നാം സമ്മാനം 1,50,000 രൂപയാണ്.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ഒന്നാം സമ്മാനം 1,50,000 രൂപയാണ്.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "ഒന്നാം സമ്മാനം 1,50,000 രൂപയാണ്.",
+   "seconds": 3.23
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_mr-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "mr-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "पहिले पारितोषिक ₹1,50,000 आहे।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "पहिले पारितोषिक ₹1,50,000 आहे।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "पहिले पारितोषिक ₹1,50,000 आहे।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "पहिले पारितोषिक 1,50,000 रुपये आहे.",
+   "seconds": 3.93
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_mr-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "mr-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "पहिले पारितोषिक ₹1,50,000 आहे।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "पहिले पारितोषिक ₹1,50,000 आहे।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "पहिले पारितोषिक ₹1,50,000 आहे।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "पहिले पारितोषिक 1,50,000 रुपये आहे.",
+   "seconds": 3.56
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_od-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "od-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ପ୍ରଥମ ପୁରସ୍କାର ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ପ୍ରଥମ ପୁରସ୍କାର ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ପ୍ରଥମ ପୁରସ୍କାର ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "ପ୍ରଥମ ପୁରସ୍କାର 1,50,000 ଟଙ୍କା।",
+   "seconds": 3.41
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_od-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "od-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ପ୍ରଥମ ପୁରସ୍କାର ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ପ୍ରଥମ ପୁରସ୍କାର ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ପ୍ରଥମ ପୁରସ୍କାର ₹1,50,000।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "ପ୍ରଥମ ପୁରସ୍କାର 1,50,000 ଟଙ୍କା।",
+   "seconds": 4.09
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_pa-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "pa-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਪਹਿਲਾ ਇਨਾਮ ₹1,50,000 ਹੈ।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਪਹਿਲਾ ਇਨਾਮ ₹1,50,000 ਹੈ।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਪਹਿਲਾ ਇਨਾਮ ₹1,50,000 ਹੈ।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "ਪਹਿਲਾ ਇਨਾਮ 1,50,000 ਰੁਪਏ ਹੈ।",
+   "seconds": 2.92
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_pa-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "pa-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਪਹਿਲਾ ਇਨਾਮ ₹1,50,000 ਹੈ।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਪਹਿਲਾ ਇਨਾਮ ₹1,50,000 ਹੈ।",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਪਹਿਲਾ ਇਨਾਮ ₹1,50,000 ਹੈ।",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "ਪਹਿਲਾ ਇਨਾਮ 1,50,000 ਰੁਪਏ ਹੈ।",
+   "seconds": 3.47
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_ta-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "முதல் பரிசு ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "முதல் பரிசு ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "முதல் பரிசு ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "முதல் பரிசு 1,50,000 ரூபாய்.",
+   "seconds": 3.23
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_ta-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "முதல் பரிசு ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "முதல் பரிசு ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "முதல் பரிசு ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "முதல் பரிசு 1,50,000 ரூபாய்.",
+   "seconds": 3.97
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_te-IN_flash",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "మొదటి బహుమతి ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "మొదటి బహుమతి ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "మొదటి బహుమతి ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "మొదటి బహుమతి 1,50,000 రూపాయలు.",
+   "seconds": 3.57
+  }
+ },
+ {
+  "id": "numbers_lakh_c2_te-IN_latest",
+  "group": "numbers",
+  "variant": "lakh",
+  "announcement": "The first prize is 1,50,000 rupees.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "మొదటి బహుమతి ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "మొదటి బహుమతి ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "మొదటి బహుమతి ₹1,50,000.",
+     "numbers": [
+      150000
+     ]
+    }
+   ],
+   "script": "మొదటి బహుమతి 1,50,000 రూపాయలు.",
+   "seconds": 2.89
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_bn-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "bn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "প্রবেশ টিকিটের মূল্য 150 টাকা।",
+   "seconds": 3.51
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_bn-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "bn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "প্রবেশ টিকিটের মূল্য ₹150।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "প্রবেশ টিকিটের মূল্য 150 টাকা।",
+   "seconds": 3.25
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_gu-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "gu-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "પ્રવેશ ટિકિટની કિંમત 150 રૂપિયા છે.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "પ્રવેશ ટિકિટની કિંમત 150 રૂપિયા છે.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "પ્રવેશ ટિકિટની કિંમત 150 રૂપિયા છે.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "પ્રવેશ ટિકિટની કિંમત 150 રૂપિયા છે.",
+   "seconds": 3.41
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_gu-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "gu-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "પ્રવેશ ટિકિટની કિંમત 150 રૂપિયા છે.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "પ્રવેશ ટિકિટની કિંમત 150 રૂપિયા છે.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "પ્રવેશ ટિકિટની કિંમત 150 રૂપિયા છે.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "પ્રવેશ ટિકિટની કિંમત 150 રૂપિયા છે.",
+   "seconds": 3.54
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_hi-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "प्रवेश टिकट की कीमत ₹150 है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "प्रवेश टिकट की कीमत ₹150 है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "प्रवेश टिकट की कीमत ₹150 है।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "प्रवेश टिकट की कीमत 150 रुपये है।",
+   "seconds": 3.17
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_hi-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "प्रवेश टिकट की कीमत 150 रुपये है।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "प्रवेश टिकट की कीमत 150 रुपये है।",
+   "seconds": 2.84
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_kn-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 100, expected 150",
+    "Dictate raw read 100, expected 150",
+    "Dictate finished read 100, expected 150"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.96
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.9
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_kn-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 100, expected 150",
+    "Dictate raw read 100, expected 150",
+    "Dictate finished read 100, expected 150"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 100 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      100
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+   "seconds": 2.71
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ 150 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+   "seconds": 3.1
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_ml-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "ml-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "പ്രവേശന ടിക്കറ്റിന് 150 രൂപയാണ് വില.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "പ്രവേശന ടിക്കറ്റിന് 150 രൂപയാണ് വില.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "പ്രവേശന ടിക്കറ്റിന് 150 രൂപയാണ് വില.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "പ്രവേശന ടിക്കറ്റിന് 150 രൂപയാണ് വില.",
+   "seconds": 3.62
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_ml-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "ml-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "പ്രവേശന ടിക്കറ്റിന് 150 രൂപയാണ് വില.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "പ്രവേശന ടിക്കറ്റിന് 150 രൂപയാണ് വില.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "പ്രവേശന ടിക്കറ്റിന് 150 രൂപയാണ് വില.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "പ്രവേശന ടിക്കറ്റിന് 150 രൂപയാണ് വില.",
+   "seconds": 3.14
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_mr-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "mr-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "प्रवेश तिकिटाची किंमत ₹150 आहे.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "प्रवेश तिकिटाची किंमत ₹150 आहे.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "प्रवेश तिकिटाची किंमत ₹150 आहे.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "प्रवेश तिकिटाची किंमत 150 रुपये आहे.",
+   "seconds": 3.59
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_mr-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "mr-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "प्रवेश तिकिटाची किंमत ₹150 आहे।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "प्रवेश तिकिटाची किंमत ₹150 आहे।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "प्रवेश तिकिटाची किंमत ₹150 आहे।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "प्रवेश तिकिटाची किंमत 150 रुपये आहे.",
+   "seconds": 3.51
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_od-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "od-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹150 ଅଟେ।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹150 ଅଟେ।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ପ୍ରବେଶ ଟିକେଟ୍ର ମୂଲ୍ୟ ₹150 ଅଟେ।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ପ୍ରବେଶ ଟିକେଟର ମୂଲ୍ୟ 150 ଟଙ୍କା ଅଟେ।",
+   "seconds": 3.26
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_od-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "od-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ପ୍ରବେଶ ଟିକେଟର ମୂଲ୍ୟ ₹150 ଅଟେ।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ପ୍ରବେଶ ଟିକେଟର ମୂଲ୍ୟ ₹150 ଅଟେ।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ପ୍ରବେଶ ଟିକେଟର ମୂଲ୍ୟ ₹150 ଅଟେ।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ପ୍ରବେଶ ଟିକେଟର ମୂଲ୍ୟ 150 ଟଙ୍କା ଅଟେ।",
+   "seconds": 3.7
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_pa-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "pa-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+   "seconds": 2.78
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_pa-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "pa-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ਐਂਟਰੀ ਟਿਕਟ ਦੀ ਕੀਮਤ 150 ਰੁਪਏ ਹੈ।",
+   "seconds": 2.8
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_ta-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+   "seconds": 3.16
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_ta-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "நுழைவுச் சீட்டின் விலை 150 ரூபாய்.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "நுழைவுச்சீட்டின் விலை 150 ரூபாய்.",
+   "seconds": 3.57
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_te-IN_flash",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ప్రవేశ టికెట్ ధర 150 రూపాయలు.",
+   "seconds": 2.47
+  }
+ },
+ {
+  "id": "numbers_odd_hundred_c0_te-IN_latest",
+  "group": "numbers",
+  "variant": "odd_hundred",
+  "announcement": "Entry ticket price is 150 rupees.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ప్రవేశ టికెట్ ధర ₹150.",
+     "numbers": [
+      150
+     ]
+    }
+   ],
+   "script": "ప్రవేశ టికెట్ ధర 150 రూపాయలు.",
+   "seconds": 2.72
+  }
+ },
+ {
+  "id": "numbers_pair_c7_bn-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "bn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2টি শার্ট কিনুন এবং 1টি বিনামূল্যে পান।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2টি শার্ট কিনুন এবং 1টি বিনামূল্যে পান।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2টি শার্ট কিনুন এবং 1টি বিনামূল্যে পান।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2টি শার্ট কিনুন এবং 1টি বিনামূল্যে পান।",
+   "seconds": 3.35
+  }
+ },
+ {
+  "id": "numbers_pair_c7_bn-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "bn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2টি শার্ট কিনুন এবং 1টি বিনামূল্যে পান।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2টি শার্ট কিনুন এবং 1টি বিনামূল্যে পান।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2টি শার্ট কিনুন এবং 1টি বিনামূল্যে পান।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2টি শার্ট কিনুন এবং 1টি বিনামূল্যে পান।",
+   "seconds": 4.03
+  }
+ },
+ {
+  "id": "numbers_pair_c7_gu-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "gu-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 શર્ટ ખરીદો અને 1 મફત મેળવો.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 શર્ટ ખરીદો અને 1 મફત મેળવો.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 શર્ટ ખરીદો અને 1 મફત મેળવો.",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 શર્ટ ખરીદો અને 1 મફત મેળવો.",
+   "seconds": 3
+  }
+ },
+ {
+  "id": "numbers_pair_c7_gu-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "gu-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 શર્ટ ખરીદો અને 1 મફત મેળવો.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 શર્ટ ખરીદો અને 1 મફત મેળવો.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 શર્ટ ખરીદો અને 1 મફત મેળવો.",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 શર્ટ ખરીદો અને 1 મફત મેળવો.",
+   "seconds": 3.09
+  }
+ },
+ {
+  "id": "numbers_pair_c7_hi-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 शर्ट खरीदें और 1 मुफ्त पाएं।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 शर्ट खरीदें और 1 मुफ्त पाएं।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 शर्ट खरीदें और 1 मुफ्त पाएं।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 शर्ट खरीदें और 1 मुफ्त पाएं।",
+   "seconds": 2.84
+  }
+ },
+ {
+  "id": "numbers_pair_c7_hi-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 शर्ट खरीदें और 1 मुफ्त पाएं।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 शर्ट खरीदें और 1 मुफ्त पाएं।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 शर्ट खरीदें और 1 मुफ्त पाएं।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 शर्ट खरीदें और 1 मुफ्त पाएं।",
+   "seconds": 2.72
+  }
+ },
+ {
+  "id": "numbers_pair_c7_kn-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು 1 ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು 1 ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು 1 ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು 1 ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+   "seconds": 4.15
+  }
+ },
+ {
+  "id": "numbers_pair_c7_kn-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು 1 ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು 1 ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು 1 ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು 1 ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+   "seconds": 4.93
+  }
+ },
+ {
+  "id": "numbers_pair_c7_ml-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "ml-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 2, expected 2, 1",
+    "Dictate raw read 2, expected 2, 1",
+    "Dictate finished read 2, expected 2, 1"
+   ],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    }
+   ],
+   "script": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+   "seconds": 3.27
+  },
+  "repair": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 2, expected 2, 1",
+    "Dictate raw read 2, expected 2, 1",
+    "Dictate finished read 2, expected 2, 1"
+   ],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    }
+   ],
+   "script": "രണ്ട് ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+   "seconds": 3.4
+  }
+ },
+ {
+  "id": "numbers_pair_c7_ml-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "ml-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 2, expected 2, 1",
+    "Dictate raw read 2, expected 2, 1",
+    "Dictate finished read 2, expected 2, 1"
+   ],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    }
+   ],
+   "script": "2 ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+   "seconds": 3.52
+  },
+  "repair": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 2, expected 2, 1",
+    "Dictate raw read 2, expected 2, 1",
+    "Dictate finished read 2, expected 2, 1"
+   ],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക. ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക. ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 ഷർട്ടുകൾ വാങ്ങുക. ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+     "numbers": [
+      2
+     ]
+    }
+   ],
+   "script": "രണ്ട് ഷർട്ടുകൾ വാങ്ങുക, ഒരെണ്ണം സൗജന്യമായി നേടുക.",
+   "seconds": 3.77
+  }
+ },
+ {
+  "id": "numbers_pair_c7_mr-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "mr-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 शर्ट खरेदी करा आणि 1 मोफत मिळवा।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 शर्ट खरेदी करा आणि 1 मोफत मिळवा।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 शर्ट खरेदी करा आणि 1 मोफत मिळवा।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 शर्ट खरेदी करा आणि 1 मोफत मिळवा.",
+   "seconds": 3.47
+  }
+ },
+ {
+  "id": "numbers_pair_c7_mr-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "mr-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 शर्ट खरेदी करा आणि 1 मोफत मिळवा।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 शर्ट खरेदी करा आणि 1 मोफत मिळवा।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 शर्ट खरेदी करा आणि 1 मोफत मिळवा।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 शर्ट खरेदी करा आणि 1 मोफत मिळवा.",
+   "seconds": 4.25
+  }
+ },
+ {
+  "id": "numbers_pair_c7_od-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "od-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2ଟି ସାର୍ଟ କିଣନ୍ତୁ ଏବଂ 1ଟି ମାଗଣାରେ ପାଆନ୍ତୁ।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2ଟି ସାର୍ଟ କିଣନ୍ତୁ ଏବଂ 1ଟି ମାଗଣାରେ ପାଆନ୍ତୁ।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2ଟି ସାର୍ଟ କିଣନ୍ତୁ ଏବଂ 1ଟି ମାଗଣାରେ ପାଆନ୍ତୁ।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 ଟି ସାର୍ଟ କିଣନ୍ତୁ ଏବଂ 1 ଟି ମାଗଣାରେ ପାଆନ୍ତୁ |",
+   "seconds": 4.04
+  }
+ },
+ {
+  "id": "numbers_pair_c7_od-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "od-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2ଟି ସାର୍ଟ କିଣନ୍ତୁ ଏବଂ 1ଟି ମାଗଣାରେ ପାଆନ୍ତୁ।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2ଟି ସାର୍ଟ କିଣନ୍ତୁ ଏବଂ 1ଟି ମାଗଣାରେ ପାଆନ୍ତୁ।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2ଟି ସାର୍ଟ କିଣନ୍ତୁ ଏବଂ 1ଟି ମାଗଣାରେ ପାଆନ୍ତୁ।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 ଟି ସାର୍ଟ କିଣନ୍ତୁ ଏବଂ 1 ଟି ମାଗଣାରେ ପାଆନ୍ତୁ |",
+   "seconds": 5.06
+  }
+ },
+ {
+  "id": "numbers_pair_c7_pa-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "pa-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 ਕਮੀਜ਼ਾਂ ਖਰੀਦੋ ਅਤੇ 1 ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 ਕਮੀਜ਼ਾਂ ਖਰੀਦੋ ਅਤੇ 1 ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 ਕਮੀਜ਼ਾਂ ਖਰੀਦੋ ਅਤੇ 1 ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 ਕਮੀਜ਼ਾਂ ਖਰੀਦੋ ਅਤੇ 1 ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ।",
+   "seconds": 3.54
+  }
+ },
+ {
+  "id": "numbers_pair_c7_pa-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "pa-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 ਕਮੀਜ਼ਾਂ ਖਰੀਦੋ ਅਤੇ 1 ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 ਕਮੀਜ਼ਾਂ ਖਰੀਦੋ ਅਤੇ 1 ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 ਕਮੀਜ਼ਾਂ ਖਰੀਦੋ ਅਤੇ 1 ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 ਕਮੀਜ਼ਾਂ ਖਰੀਦੋ ਅਤੇ 1 ਮੁਫ਼ਤ ਪ੍ਰਾਪਤ ਕਰੋ।",
+   "seconds": 3.03
+  }
+ },
+ {
+  "id": "numbers_pair_c7_ta-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 சட்டைகள் வாங்கினால் 1 இலவசம்.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 சட்டைகள் வாங்கினால் 1 இலவசம்.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 சட்டைகள் வாங்கினால் 1 இலவசம்.",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 சட்டைகள் வாங்கினால் 1 இலவசம்.",
+   "seconds": 2.54
+  }
+ },
+ {
+  "id": "numbers_pair_c7_ta-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 சட்டைகள் வாங்கினால் 1 இலவசம்.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 சட்டைகள் வாங்கினால் 1 இலவசம்.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 சட்டைகள் வாங்கினால் 1 இலவசம்.",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "2 சட்டைகள் வாங்கினால் 1 இலவசம்.",
+   "seconds": 3.85
+  }
+ },
+ {
+  "id": "numbers_pair_c7_te-IN_flash",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 చొక్కాలు కొంటే 1 ఉచితం.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 చొక్కాలు కొంటే 1 ఉచితం.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 చొక్కాలు కొంటే 1 ఉచితం.",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "రెండు చొక్కాలు కొంటే ఒకటి ఉచితం.",
+   "seconds": 3.16
+  }
+ },
+ {
+  "id": "numbers_pair_c7_te-IN_latest",
+  "group": "numbers",
+  "variant": "pair",
+  "announcement": "Buy 2 shirts and get 1 free.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": false,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "2 చొక్కాలు కొంటే 1 ఉచితం.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "2 చొక్కాలు కొంటే 1 ఉచితం.",
+     "numbers": [
+      2,
+      1
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "2 చొక్కాలు కొంటే 1 ఉచితం.",
+     "numbers": [
+      2,
+      1
+     ]
+    }
+   ],
+   "script": "రెండు చొక్కాలు కొంటే ఒకటి ఉచితం.",
+   "seconds": 2.41
+  }
+ },
+ {
+  "id": "numbers_percent_c5_bn-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "bn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "আজ 15% ছাড়।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "আজ 15% ছাড়।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "আজ 15% ছাড়।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "আজ 15 শতাংশ ছাড়।",
+   "seconds": 1.93
+  }
+ },
+ {
+  "id": "numbers_percent_c5_bn-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "bn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "আজ 15% ছাড়।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "আজ 15% ছাড়।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "আজ 15% ছাড়।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "আজ 15 শতাংশ ছাড়।",
+   "seconds": 1.99
+  }
+ },
+ {
+  "id": "numbers_percent_c5_gu-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "gu-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "આજે 15%ની છૂટ મેળો.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "આજે 15%ની છૂટ મેળો.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "આજે 15%ની છૂટ મેળો.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "આજે 15 ટકાની છૂટ મેળવો.",
+   "seconds": 2.26
+  }
+ },
+ {
+  "id": "numbers_percent_c5_gu-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "gu-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "આજે 15%ની છૂટ મેળવો.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "આજે 15%ની છૂટ મેળવો.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "આજે 15%ની છૂટ મેળવો.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "આજે 15 ટકાની છૂટ મેળવો.",
+   "seconds": 2.08
+  }
+ },
+ {
+  "id": "numbers_percent_c5_hi-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "आज 15% की छूट प्राप्त करें।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "आज 15% की छूट प्राप्त करें।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "आज 15% की छूट प्राप्त करें।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "आज 15 प्रतिशत की छूट प्राप्त करें।",
+   "seconds": 2.58
+  }
+ },
+ {
+  "id": "numbers_percent_c5_hi-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "आज 15% की छूट प्राप्त करें।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "आज 15% की छूट प्राप्त करें।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "आज 15% की छूट प्राप्त करें।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "आज 15 प्रतिशत की छूट प्राप्त करें।",
+   "seconds": 2.98
+  }
+ },
+ {
+  "id": "numbers_percent_c5_kn-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಇಂದು ಶೇಕಡಾ 15 ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಇಂದು ಶೇಕಡಾ 15 ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಇಂದು ಶೇಕಡಾ 15 ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಇಂದು ಶೇಕಡಾ 15 ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ.",
+   "seconds": 3.05
+  }
+ },
+ {
+  "id": "numbers_percent_c5_kn-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಇಂದು ಶೇಕಡಾ 15 ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಇಂದು ಶೇಕಡಾ 15 ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಇಂದು ಶೇಕಡಾ 15 ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ಇಂದು ಶೇಕಡಾ 15 ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ.",
+   "seconds": 3.11
+  }
+ },
+ {
+  "id": "numbers_percent_c5_ml-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "ml-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ഇന്ന് 15% കിഴിവ് നേടൂ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ഇന്ന് 15% കിഴിവ് നേടൂ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ഇന്ന് 15% കിഴിവ് നേടൂ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ഇന്ന് 15 ശതമാനം കിഴിവ് നേടൂ.",
+   "seconds": 3.13
+  }
+ },
+ {
+  "id": "numbers_percent_c5_ml-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "ml-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ഇന്ന് 15% കിഴിവ് നേടൂ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ഇന്ന് 15% കിഴിവ് നേടൂ.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ഇന്ന് 15% കിഴിവ് നേടൂ.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ഇന്ന് 15 ശതമാനം കിഴിവ് നേടൂ.",
+   "seconds": 2.12
+  }
+ },
+ {
+  "id": "numbers_percent_c5_mr-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "mr-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "आज 15% सूट मिळवा।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "आज 15% सूट मिळवा।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "आज 15% सूट मिळवा।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "आज 15 टक्के सूट मिळवा.",
+   "seconds": 2.13
+  }
+ },
+ {
+  "id": "numbers_percent_c5_mr-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "mr-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "आज 15% सूट मिळवा।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "आज 15% सूट मिळवा।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "आज 15% सूट मिळवा।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "आज 15 टक्के सूट मिळवा.",
+   "seconds": 2.32
+  }
+ },
+ {
+  "id": "numbers_percent_c5_od-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "od-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ଆଜି 15% ରିହାତି ପାଆନ୍ତୁ।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ଆଜି 15% ରିହାତି ପାଆନ୍ତୁ।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ଆଜି 15% ରିହାତି ପାଆନ୍ତୁ।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ଆଜି 15 ପ୍ରତିଶତ ରିହାତି ପାଆନ୍ତୁ।",
+   "seconds": 2.43
+  }
+ },
+ {
+  "id": "numbers_percent_c5_od-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "od-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ଆଜି 15% ରିହାତି ପାଆନ୍ତୁ।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ଆଜି 15% ରିହାତି ପାଆନ୍ତୁ।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ଆଜି 15% ରିହାତି ପାଆନ୍ତୁ।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ଆଜି 15 ପ୍ରତିଶତ ରିହାତି ପାଆନ୍ତୁ।",
+   "seconds": 2.22
+  }
+ },
+ {
+  "id": "numbers_percent_c5_pa-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "pa-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਅੱਜ 15% ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਅੱਜ 15% ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਅੱਜ 15% ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ਅੱਜ 15 ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ।",
+   "seconds": 3.37
+  }
+ },
+ {
+  "id": "numbers_percent_c5_pa-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "pa-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਅੱਜ 15% ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਅੱਜ 15% ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਅੱਜ 15% ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ।",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ਅੱਜ 15 ਪ੍ਰਤੀਸ਼ਤ ਦੀ ਛੋਟ ਪ੍ਰਾਪਤ ਕਰੋ।",
+   "seconds": 2.55
+  }
+ },
+ {
+  "id": "numbers_percent_c5_ta-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "இன்று 15% தள்ளுபடி.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "இன்று 15% தள்ளுபடி.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "இன்று 15% தள்ளுபடி.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "இன்று 15 சதவீதம் தள்ளுபடி.",
+   "seconds": 2.28
+  }
+ },
+ {
+  "id": "numbers_percent_c5_ta-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "இன்று 15% தள்ளுபடி.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "இன்று 15% தள்ளுபடி.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "இன்று 15% தள்ளுபடி.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "இன்று 15 சதவீதம் தள்ளுபடி.",
+   "seconds": 2.36
+  }
+ },
+ {
+  "id": "numbers_percent_c5_te-IN_flash",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ఈరోజు 15% తగ్గింపు పొందండి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ఈరోజు 15% తగ్గింపు పొందండి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ఈరోజు 15% తగ్గింపు పొందండి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ఈరోజు 15 శాతం తగ్గింపు పొందండి.",
+   "seconds": 3.05
+  }
+ },
+ {
+  "id": "numbers_percent_c5_te-IN_latest",
+  "group": "numbers",
+  "variant": "percent",
+  "announcement": "Get 15 percent off today.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ఈరోజు 15% తగ్గింపు పొందండి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ఈరోజు 15% తగ్గింపు పొందండి.",
+     "numbers": [
+      15
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ఈరోజు 15% తగ్గింపు పొందండి.",
+     "numbers": [
+      15
+     ]
+    }
+   ],
+   "script": "ఈరోజు 15 శాతం తగ్గింపు పొందండి.",
+   "seconds": 2.76
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_bn-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "bn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "মাসিক ফি ₹1250।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "মাসিক ফি ₹1250।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "মাসিক ফি ₹1250।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "মাসিক ফি 1250 টাকা।",
+   "seconds": 3.03
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_bn-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "bn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "মাসিক ফি ₹1250।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "মাসিক ফি ₹1250।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "মাসিক ফি ₹1250।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "মাসিক ফি 1250 টাকা।",
+   "seconds": 2.69
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_gu-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "gu-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "માસિક ફી ₹1250 છે.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "માસિક ફી ₹1250 છે.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "માસિક ફી ₹1250 છે.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "માસિક ફી 1250 રૂપિયા છે.",
+   "seconds": 3.54
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_gu-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "gu-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "માસિક ફી ₹1250 છે.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "માસિક ફી ₹1250 છે.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "માસિક ફી ₹1250 છે.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "માસિક ફી 1250 રૂપિયા છે.",
+   "seconds": 3.82
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_hi-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "मासिक शुल्क ₹1250 है।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "मासिक शुल्क ₹1250 है।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "मासिक शुल्क ₹1250 है।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "मासिक शुल्क 1250 रुपये है।",
+   "seconds": 3.04
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_hi-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "मासिक शुल्क ₹1250 है।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "मासिक शुल्क ₹1250 है।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "मासिक शुल्क ₹1250 है।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "मासिक शुल्क 1250 रुपये है।",
+   "seconds": 3.56
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_kn-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 1200, expected 1250",
+    "Dictate raw read 1200, expected 1250",
+    "Dictate finished read 1200, expected 1250"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1200 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1200
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1200 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1200
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1200 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1200
+     ]
+    }
+   ],
+   "script": "ತಿಂಗಳ ಶುಲ್ಕ 1250 ರೂಪಾಯಿಗಳು.",
+   "seconds": 3.27
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1250 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1250 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1250 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "ತಿಂಗಳ ಶುಲ್ಕ ಸಾವಿರದ ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+   "seconds": 3.35
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_kn-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": false,
+   "reasons": [
+    "Saaras read 1200, expected 1250",
+    "Dictate raw read 1200, expected 1250",
+    "Dictate finished read 1200, expected 1250"
+   ],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1,200 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1200
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1,200 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1200
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1,200 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1200
+     ]
+    }
+   ],
+   "script": "ತಿಂಗಳ ಶುಲ್ಕ 1250 ರೂಪಾಯಿಗಳು.",
+   "seconds": 3.01
+  },
+  "repair": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1,250 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1,250 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ತಿಂಗಳ ಶುಲ್ಕ 1,250 ರೂಪಾಯಿಗಳು.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "ತಿಂಗಳ ಶುಲ್ಕ ಒಂದು ಸಾವಿರದ ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು.",
+   "seconds": 3.36
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_ml-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "ml-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "പ്രതിമാസ ഫീസ് 1250 രൂപയാണ്.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "പ്രതിമാസ ഫീസ് 1250 രൂപയാണ്.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "പ്രതിമാസ ഫീസ് ₹1250 രൂപയാണ്.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "പ്രതിമാസ ഫീസ് 1250 രൂപയാണ്.",
+   "seconds": 3.52
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_ml-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "ml-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "പ്രതിമാസ ഫീസ് 1250 രൂപയാണ്.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "പ്രതിമാസ ഫീസ് 1250 രൂപയാണ്.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "പ്രതിമാസ ഫീസ് 1250 രൂപയാണ്.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "പ്രതിമാസ ഫീസ് 1250 രൂപയാണ്.",
+   "seconds": 2.9
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_mr-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "mr-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "मासिक शुल्क ₹1250 आहे।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "मासिक शुल्क ₹1250 आहे।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "मासिक शुल्क ₹1250 आहे।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "मासिक शुल्क 1250 रुपये आहे.",
+   "seconds": 3.76
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_mr-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "mr-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "मासिक शुल्क ₹1250 आहे।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "मासिक शुल्क ₹1250 आहे।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "मासिक शुल्क ₹1250 आहे।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "मासिक शुल्क 1250 रुपये आहे.",
+   "seconds": 3.59
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_od-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "od-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ମାସିକ ଦେୟ ହେଉଛି ₹1250।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ମାସିକ ଦେୟ ହେଉଛି ₹1250।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ମାସିକ ଦେୟ ହେଉଛି ₹1250।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "ମାସିକ ଦେୟ ହେଉଛି 1250 ଟଙ୍କା।",
+   "seconds": 3.53
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_od-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "od-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ମାସିକ ଦେୟ ହେଉଛି ₹1250।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ମାସିକ ଦେୟ ହେଉଛି ₹1250।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ମାସିକ ଦେୟ ହେଉଛି ₹1250।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "ମାସିକ ଦେୟ ହେଉଛି 1250 ଟଙ୍କା।",
+   "seconds": 4.44
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_pa-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "pa-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਮਹੀਨਾਵਾਰ ਫੀਸ ₹1250 ਹੈ।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਮਹੀਨਾਵਾਰ ਫੀਸ ₹1250 ਹੈ।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਮਹੀਨਾਵਾਰ ਫੀਸ ₹1250 ਹੈ।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "ਮਹੀਨਾਵਾਰ ਫੀਸ 1250 ਰੁਪਏ ਹੈ।",
+   "seconds": 3.43
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_pa-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "pa-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਮਹੀਨਾਵਾਰ ਫੀਸ ₹1250 ਹੈ।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਮਹੀਨਾਵਾਰ ਫੀਸ ₹1250 ਹੈ।",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਮਹੀਨਾਵਾਰ ਫੀਸ ₹1250 ਹੈ।",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "ਮਹੀਨਾਵਾਰ ਫੀਸ 1250 ਰੁਪਏ ਹੈ।",
+   "seconds": 3.21
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_ta-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "மாதாந்திர கட்டணம் 1250 ரூபாய்.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "மாதாந்திர கட்டணம் 1250 ரூபாய்.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "மாதாந்திர கட்டணம் 1250 ரூபாய்.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "மாதாந்திர கட்டணம் 1250 ரூபாய்.",
+   "seconds": 3.58
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_ta-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "மாதாந்திர கட்டணம் ₹1250.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "மாதாந்திர கட்டணம் ₹1250.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "மாதாந்திர கட்டணம் ₹1250.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "மாதாந்திர கட்டணம் 1250 ரூபாய்.",
+   "seconds": 5.09
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_te-IN_flash",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "నెలవారీ రుసుము ఒక ₹1250.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "నెలవారీ రుసుము ఒక ₹1250.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "నెలవారీ రుసుము ఒక ₹1250.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "నెలవారీ రుసుము 1250 రూపాయలు.",
+   "seconds": 3.86
+  }
+ },
+ {
+  "id": "numbers_thousands_c1_te-IN_latest",
+  "group": "numbers",
+  "variant": "thousands",
+  "announcement": "The monthly fee is 1250 rupees.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "నెలవారీ రుసుము ఒక వెయ్యి రెండు వందల యాభై రూపాయలు.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "నెలవారీ రుసుము ఒక వెయ్యి రెండు వందల యాభై రూపాయలు.",
+     "numbers": [
+      1250
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "నెలవారీ రుసుము ఒక వెయ్యి రెండు వందల యాభై రూపాయలు.",
+     "numbers": [
+      1250
+     ]
+    }
+   ],
+   "script": "నెలవారీ రుసుము 1250 రూపాయలు.",
+   "seconds": 4.16
+  }
+ },
+ {
+  "id": "numbers_time_c3_bn-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "bn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "অনুষ্ঠানটি সন্ধ্যা 6:45 মিনিটে শুরু হবে।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "অনুষ্ঠানটি সন্ধ্যা 6:45 মিনিটে শুরু হবে।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "অনুষ্ঠানটি সন্ধ্যা 6:45 মিনিটে শুরু হবে।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "অনুষ্ঠানটি সন্ধ্যা 6টা 45 মিনিটে শুরু হবে।",
+   "seconds": 4.21
+  }
+ },
+ {
+  "id": "numbers_time_c3_bn-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "bn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "অনুষ্ঠানটি সন্ধ্যা 6:45 মিনিটে শুরু হবে।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "অনুষ্ঠানটি সন্ধ্যা 6:45 মিনিটে শুরু হবে।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "অনুষ্ঠানটি সন্ধ্যা 6:45 মিনিটে শুরু হবে।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "অনুষ্ঠানটি সন্ধ্যা 6টা 45 মিনিটে শুরু হবে।",
+   "seconds": 4.5
+  }
+ },
+ {
+  "id": "numbers_time_c3_gu-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "gu-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "આ શો સાંજે 6 વાગે 45 મિનિટ વાગે શરૂ થાય છે.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "આ શો સાંજે 6 વાગે 45 મિનિટ વાગે શરૂ થાય છે.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "આ શો સાંજે 6 વાગે 45 મિનિટ વાગે શરૂ થાય છે.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "આ શો સાંજે 6:45 વાગ્યે શરૂ થાય છે.",
+   "seconds": 4
+  }
+ },
+ {
+  "id": "numbers_time_c3_gu-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "gu-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "આ શો સાંજે 6 વાગે 45 મિનિટ વાગે શરૂ થાય છે.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "આ શો સાંજે 6 વાગે 45 મિનિટ વાગે શરૂ થાય છે.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "આ શો સાંજે 6 વાગે 45 મિનિટ વાગે શરૂ થાય છે.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "આ શો સાંજે 6:45 વાગ્યે શરૂ થાય છે.",
+   "seconds": 4.1
+  }
+ },
+ {
+  "id": "numbers_time_c3_hi-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "hi-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "शो शाम 6 बजकर 45 मिनट शुरू होता है।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "शो शाम 6 बजकर 45 मिनट शुरू होता है।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "शो शाम 6 बजकर 45 मिनट शुरू होता है।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "शो शाम 6:45 बजे शुरू होता है।",
+   "seconds": 4.27
+  }
+ },
+ {
+  "id": "numbers_time_c3_hi-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "hi-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "शो शाम 6 बजकर 45 मिनट शुरू होता है।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "शो शाम 6 बजकर 45 मिनट शुरू होता है।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "शो शाम 6 बजकर 45 मिनट शुरू होता है।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "शो शाम 6:45 बजे शुरू होता है।",
+   "seconds": 3.74
+  }
+ },
+ {
+  "id": "numbers_time_c3_kn-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "kn-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ 6:45ಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ 6:45ಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ 6:45ಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ 6:45ಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+   "seconds": 3.97
+  }
+ },
+ {
+  "id": "numbers_time_c3_kn-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "kn-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ 6:45ಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ 6:45ಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ 6:45ಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ 6:45ಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+   "seconds": 5.57
+  }
+ },
+ {
+  "id": "numbers_time_c3_ml-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "ml-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ഷോ വൈകുന്നേരം 6:45-ന് ആരംഭിക്കും.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ഷോ വൈകുന്നേരം 6:45-ന് ആരംഭിക്കും.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ഷോ വൈകുന്നേരം 6:45-ന് ആരംഭിക്കും.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ഷോ വൈകുന്നേരം 6:45-ന് ആരംഭിക്കും.",
+   "seconds": 4.93
+  }
+ },
+ {
+  "id": "numbers_time_c3_ml-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "ml-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ഷോ വൈകുന്നേരം 6:45-ന് ആരംഭിക്കും.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ഷോ വൈകുന്നേരം 6:45-ന് ആരംഭിക്കും.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ഷോ വൈകുന്നേരം 6:45-ന് ആരംഭിക്കും.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ഷോ വൈകുന്നേരം 6:45-ന് ആരംഭിക്കും.",
+   "seconds": 4.56
+  }
+ },
+ {
+  "id": "numbers_time_c3_mr-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "mr-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "हा कार्यक्रम संध्याकाळी 6 वाजून 45 मिनिटे वाजता सुरू होईल।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "हा कार्यक्रम संध्याकाळी 6 वाजून 45 मिनिटे वाजता सुरू होईल।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "हा कार्यक्रम संध्याकाळी 6 वाजून 45 मिनिटे वाजता सुरू होईल।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "हा कार्यक्रम संध्याकाळी 6:45 वाजता सुरू होईल.",
+   "seconds": 4
+  }
+ },
+ {
+  "id": "numbers_time_c3_mr-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "mr-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "हा कार्यक्रम संध्याकाळी 6 वाजून 45 मिनिटे वाजता सुरू होईल।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "हा कार्यक्रम संध्याकाळी 6 वाजून 45 मिनिटे वाजता सुरू होईल।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "हा कार्यक्रम संध्याकाळी 6 वाजून 45 मिनिटे वाजता सुरू होईल।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "हा कार्यक्रम संध्याकाळी 6:45 वाजता सुरू होईल.",
+   "seconds": 5.05
+  }
+ },
+ {
+  "id": "numbers_time_c3_od-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "od-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ଶୋ'ଟି ସନ୍ଧ୍ୟା 6ଟା 45ରେ ଆରମ୍ଭ ହେବ।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ଶୋ'ଟି ସନ୍ଧ୍ୟା 6ଟା 45ରେ ଆରମ୍ଭ ହେବ।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ଶୋ'ଟି ସନ୍ଧ୍ୟା 6ଟା 45ରେ ଆରମ୍ଭ ହେବ।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ଶୋ'ଟି ସନ୍ଧ୍ୟା 6ଟା 45ରେ ଆରମ୍ଭ ହେବ।",
+   "seconds": 3.46
+  }
+ },
+ {
+  "id": "numbers_time_c3_od-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "od-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ଶୋ ଟି ସନ୍ଧ୍ୟା 6ଟା 45ରେ ଆରମ୍ଭ ହେବ।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ଶୋ ଟି ସନ୍ଧ୍ୟା 6ଟା 45ରେ ଆରମ୍ଭ ହେବ।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ଶୋ ଟି ସନ୍ଧ୍ୟା 6:45 ରେ ଆରମ୍ଭ ହେବ।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ଶୋ'ଟି ସନ୍ଧ୍ୟା 6ଟା 45ରେ ଆରମ୍ଭ ହେବ।",
+   "seconds": 3.02
+  }
+ },
+ {
+  "id": "numbers_time_c3_pa-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "pa-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਇਹ ਸ਼ੋਅ ਸ਼ਾਮ 6 ਵੱਜ ਕੇ 45 ਮਿੰਟ ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਇਹ ਸ਼ੋਅ ਸ਼ਾਮ 6 ਵੱਜ ਕੇ 45 ਮਿੰਟ ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਇਹ ਸ਼ੋਅ ਸ਼ਾਮ 6 ਵੱਜ ਕੇ 45 ਮਿੰਟ ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ਇਹ ਸ਼ੋਅ ਸ਼ਾਮ 6:45 ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+   "seconds": 3.87
+  }
+ },
+ {
+  "id": "numbers_time_c3_pa-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "pa-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ਇਹ ਸ਼ੋਅ ਸ਼ਾਮ 6:45 ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ਇਹ ਸ਼ੋਅ ਸ਼ਾਮ 6:45 ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ਇਹ ਸ਼ੋਅ ਸ਼ਾਮ 6:45 ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ਇਹ ਸ਼ੋਅ ਸ਼ਾਮ 6:45 ਵਜੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+   "seconds": 4.67
+  }
+ },
+ {
+  "id": "numbers_time_c3_ta-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "ta-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "நிகழ்ச்சி மாலை 6 மணி 45 நிமிடம் மணிக்குத் தொடங்குகிறது.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "நிகழ்ச்சி மாலை 6 மணி 45 நிமிடம் மணிக்குத் தொடங்குகிறது.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "நிகழ்ச்சி மாலை 6 மணி 45 நிமிடம் மணிக்குத் தொடங்குகிறது.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "நிகழ்ச்சி மாலை 6:45 மணிக்கு தொடங்குகிறது.",
+   "seconds": 5.07
+  }
+ },
+ {
+  "id": "numbers_time_c3_ta-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "ta-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "நிகழ்ச்சி மாலை 6 மணி 45 நிமிடம் மணிக்கு தொடங்குகிறது.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "நிகழ்ச்சி மாலை 6 மணி 45 நிமிடம் மணிக்கு தொடங்குகிறது.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "நிகழ்ச்சி மாலை 6 மணி 45 நிமிடம் மணிக்கு தொடங்குகிறது.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "நிகழ்ச்சி மாலை 6:45 மணிக்கு தொடங்குகிறது.",
+   "seconds": 5.07
+  }
+ },
+ {
+  "id": "numbers_time_c3_te-IN_flash",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "te-IN",
+  "model": "flash",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ప్రదర్శన సాయంత్రం 6:45 గంటలకు ప్రారంభమవుతుంది.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ప్రదర్శన సాయంత్రం 6:45 గంటలకు ప్రారంభమవుతుంది.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ప్రదర్శన సాయంత్రం 6:45 గంటలకు ప్రారంభమవుతుంది.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ప్రదర్శన సాయంత్రం 6:45 గంటలకు ప్రారంభమవుతుంది.",
+   "seconds": 4.88
+  }
+ },
+ {
+  "id": "numbers_time_c3_te-IN_latest",
+  "group": "numbers",
+  "variant": "time",
+  "announcement": "The show starts at 6:45 PM.",
+  "code": "te-IN",
+  "model": "latest",
+  "tag": "",
+  "first": {
+   "pass": true,
+   "reasons": [],
+   "translationOk": true,
+   "readings": [
+    {
+     "label": "Saaras",
+     "text": "ప్రదర్శన సాయంత్రం 6:45 గంటలకు ప్రారంభమవుతుంది.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate raw",
+     "text": "ప్రదర్శన సాయంత్రం 6:45 గంటలకు ప్రారంభమవుతుంది.",
+     "numbers": [
+      6,
+      45
+     ]
+    },
+    {
+     "label": "Dictate finished",
+     "text": "ప్రదర్శన సాయంత్రం 6:45 గంటలకు ప్రారంభమవుతుంది.",
+     "numbers": [
+      6,
+      45
+     ]
+    }
+   ],
+   "script": "ప్రదర్శన సాయంత్రం 6:45 గంటలకు ప్రారంభమవుతుంది.",
+   "seconds": 6.02
+  }
+ }
+]

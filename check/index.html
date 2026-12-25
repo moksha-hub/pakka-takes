@@ -24,6 +24,16 @@
   <label for="key">Sarvam API key (optional)</label>
   <input type="password" id="key" autocomplete="off" spellcheck="false" aria-describedby="keyhelp">
   <p id="keyhelp" class="hint">With a key, your announcement runs live on your credits. The key stays in this tab, goes only to api.sarvam.ai and is never saved. Without one, you see a recorded run of the 15-ticket example.</p>
+  <details>
+    <summary>Voice options (live runs only)</summary>
+    <label for="model">Text-to-speech model ID (leave empty for bulbul:v4-flash)</label>
+    <input type="text" id="model" autocomplete="off" spellcheck="false" maxlength="60" pattern="[A-Za-z0-9:._\-]*">
+    <label for="delivery">Delivery tag (needs a model ID that supports tags)</label>
+    <select id="delivery">
+      <option value="">None</option><option value="whisper">Whisper</option><option value="shout">Shout</option>
+      <option value="happy">Happy</option><option value="sad">Sad</option><option value="angry">Angry</option>
+    </select>
+  </details>
   <label for="recording">Or check your own recording (optional, live only, up to 30 seconds)</label>
   <input type="file" id="recording" accept="audio/*">
   <div class="actions">

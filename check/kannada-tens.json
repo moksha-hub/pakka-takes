@@ -1,0 +1,418 @@
+[
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 110,
+  "correct": false,
+  "seconds": 2.79,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 120,
+  "correct": false,
+  "seconds": 2.69,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 130,
+  "correct": false,
+  "seconds": 2.48,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 140,
+  "correct": true,
+  "seconds": 3.59,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 140 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 150,
+  "correct": false,
+  "seconds": 3.13,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 160,
+  "correct": false,
+  "seconds": 2.59,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 170,
+  "correct": false,
+  "seconds": 2.41,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 180,
+  "correct": true,
+  "seconds": 3.63,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 180 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 190,
+  "correct": false,
+  "seconds": 2.31,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 310,
+  "correct": false,
+  "seconds": 2.97,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 300 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 620,
+  "correct": false,
+  "seconds": 3.26,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 600 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 840,
+  "correct": true,
+  "seconds": 3.64,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 840 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 1250,
+  "correct": false,
+  "seconds": 3.91,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 1200 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "round ten",
+  "amount": 2340,
+  "correct": true,
+  "seconds": 4.45,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2,340 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 10,
+  "correct": true,
+  "seconds": 2.32,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 10 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 50,
+  "correct": true,
+  "seconds": 2.82,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 50 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 90,
+  "correct": true,
+  "seconds": 2.62,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 90 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 101,
+  "correct": true,
+  "seconds": 3.02,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 101 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 105,
+  "correct": true,
+  "seconds": 3.02,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 111,
+  "correct": true,
+  "seconds": 3.23,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 111 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 125,
+  "correct": true,
+  "seconds": 3.04,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 155,
+  "correct": true,
+  "seconds": 3.11,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 155 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 199,
+  "correct": true,
+  "seconds": 3.84,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 300,
+  "correct": true,
+  "seconds": 3.37,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 300 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 1005,
+  "correct": true,
+  "seconds": 3.49,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 1,005 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "flash",
+  "group": "control",
+  "amount": 1500,
+  "correct": true,
+  "seconds": 3.65,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 1,500 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 110,
+  "correct": false,
+  "seconds": 2.6,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 120,
+  "correct": false,
+  "seconds": 2.61,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 130,
+  "correct": false,
+  "seconds": 2.65,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 140,
+  "correct": true,
+  "seconds": 3.01,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 140 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 150,
+  "correct": false,
+  "seconds": 2.41,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 160,
+  "correct": false,
+  "seconds": 2.79,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 170,
+  "correct": false,
+  "seconds": 2.96,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 180,
+  "correct": true,
+  "seconds": 3.18,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 180 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 190,
+  "correct": false,
+  "seconds": 2.96,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 100 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 310,
+  "correct": false,
+  "seconds": 2.79,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 300 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 620,
+  "correct": false,
+  "seconds": 3.19,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 600 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 840,
+  "correct": true,
+  "seconds": 3.21,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 840 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 1250,
+  "correct": false,
+  "seconds": 4.21,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 1200 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "round ten",
+  "amount": 2340,
+  "correct": true,
+  "seconds": 3.82,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 2,340 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 10,
+  "correct": true,
+  "seconds": 3.02,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 10 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 50,
+  "correct": true,
+  "seconds": 3.08,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 50 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 90,
+  "correct": true,
+  "seconds": 3.06,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 90 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 101,
+  "correct": true,
+  "seconds": 2.76,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 101 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 105,
+  "correct": true,
+  "seconds": 2.67,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 105 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 111,
+  "correct": true,
+  "seconds": 3.23,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 111 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 125,
+  "correct": true,
+  "seconds": 3.23,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 125 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 155,
+  "correct": true,
+  "seconds": 2.93,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 155 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 199,
+  "correct": true,
+  "seconds": 3.84,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 199 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 300,
+  "correct": true,
+  "seconds": 2.57,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 300 ರೂಪಾಯಿಯಾಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 1005,
+  "correct": true,
+  "seconds": 3.63,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 1005 ರೂಪಾಯಿ ಆಗಿದೆ."
+ },
+ {
+  "model": "latest",
+  "group": "control",
+  "amount": 1500,
+  "correct": true,
+  "seconds": 4.08,
+  "heard": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು 1500 ರೂಪಾಯಿಯಾಗಿದೆ."
+ }
+]

@@ -31,6 +31,10 @@ Four announcements, ten languages, clean and with a planted wrong number, before
 - Planted faults held: 40 of 40. These are faults we introduced, not model errors.
 - Clean clips passed: 38 of 40. One hold was the Kannada price. The other was a false alarm: Saaras wrote 9 as `9:00`, which the number reader now treats as 9.
 
+## Follow-up
+
+A later test ran both Sarvam speech models on more amounts and compared speech length, which needs no recognizer. It points to the tens being left out of the speech. See [STRESS.md](STRESS.md).
+
 ## Limits
 
 No Kannada speaker has listened to these clips, so we cannot say whether the speech or the recognition is wrong. The digit and word comparison suggests the way digits are spoken matters. Samples are small, use one sentence shape, and results may change when the models change.

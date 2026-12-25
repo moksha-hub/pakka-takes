@@ -131,3 +131,11 @@ test('never repairs a planted fault', async () => {
   assert.equal(client.spoken.length, 1);
   assert.equal(result.verdict.pass, false);
 });
+test('a repaired clip is not held for the digits the translation got wrong', async () => {
+  const client = sequence(['10', '15']);
+  client.translate = async () => 'Only 1, 5 left';
+  client.readNumbers = async () => [15];
+  const result = await runCheck({ client, ...input });
+  assert.equal(result.verdict.pass, true);
+  assert.equal(result.readings[0].text, 'Only fifteen left');
+});
