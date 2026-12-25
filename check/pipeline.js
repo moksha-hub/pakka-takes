@@ -1,0 +1,78 @@
+// Announcement -> translation -> speech -> independent readings -> pass or hold.
+import { numbersIn, sameNumbers, hasScaleWord, plantWrongNumber, judge } from './numbers.js';
+
+const MAX_CHARS = 200;
+
+export const LANGUAGES = Object.freeze({
+  'hi-IN': 'Hindi', 'te-IN': 'Telugu', 'ta-IN': 'Tamil', 'kn-IN': 'Kannada', 'ml-IN': 'Malayalam',
+  'bn-IN': 'Bengali', 'mr-IN': 'Marathi', 'gu-IN': 'Gujarati', 'pa-IN': 'Punjabi', 'od-IN': 'Odia',
+});
+
+function validate(announcement, code) {
+  if (!Object.hasOwn(LANGUAGES, code)) throw new Error('Choose a supported language.');
+  const text = announcement.trim();
+  if (text.length > MAX_CHARS) throw new Error(`Keep the announcement under ${MAX_CHARS} characters.`);
+  const expected = numbersIn(text);
+  if (!expected.length) throw new Error('Include at least one number, written in digits.');
+  if (hasScaleWord(text)) throw new Error('Write large numbers in full, such as 100000 instead of 1 lakh.');
+  return { text, expected };
+}
+
+// Digits are read in code. Only number words need Sarvam 105B, once per distinct text.
+async function readAll(client, entries) {
+  const asked = new Map();
+  const read = text => {
+    if (!text.trim()) return null;
+    const digits = numbersIn(text);
+    if (digits.length && !hasScaleWord(text)) return digits;
+    if (!asked.has(text)) asked.set(text, client.readNumbers(text));
+    return asked.get(text);
+  };
+  return Promise.all(entries.map(async ([label, text]) => ({ label, text, numbers: await read(text) })));
+}
+
+async function synthesize({ client, text, code, plant, onStep }) {
+  onStep('Translating');
+  const translation = await client.translate(text, code);
+  const spoken = plant ? await client.translate(plantWrongNumber(text), code) : translation;
+  onStep('Generating speech with Bulbul');
+  return { translation, audio: await client.speak(spoken, code) };
+}
+
+export async function runCheck({ client, announcement, code, plant = false, audio = null, onStep = () => {} }) {
+  const { text, expected } = validate(announcement, code);
+  const made = audio ? { translation: null, audio } : await synthesize({ client, text, code, plant, onStep });
+  onStep('Listening with Saaras and Dictate');
+  const [saaras, dictated] = await Promise.all([
+    client.transcribe(made.audio, code), client.dictate(made.audio, code),
+  ]);
+  onStep('Comparing numbers and meaning');
+  const [readings, meaning] = await Promise.all([
+    readAll(client, [
+      ...(made.translation === null ? [] : [['Translation', made.translation]]),
+      ['Saaras', saaras], ['Dictate raw', dictated.raw], ['Dictate finished', dictated.finished],
+    ]),
+    client.sameMeaning(text, saaras),
+  ]);
+  const scripted = readings.find(reading => reading.label === 'Translation')?.numbers;
+  const order = scripted && sameNumbers(scripted, expected) ? scripted : expected;
+  const verdict = judge({ expected, order, readings, degraded: dictated.degraded, meaning });
+  return { expected, order, readings, meaning, verdict, audio: made.audio };
+}
+
+const STORED = [['Translation', 'translation'], ['Saaras', 'saaras'], ['Dictate raw', 'raw'], ['Dictate finished', 'finished']];
+
+// Replays stored measurements. A swap keeps the intended translation and uses the other clip's speech.
+export function replayCheck(rows, code, swap, target = 15) {
+  const sameLanguage = rows.filter(row => `${row.code}-IN` === code);
+  const intended = sameLanguage.find(row => row.target === target);
+  const heard = swap ? sameLanguage.find(row => row.target !== target) : intended;
+  if (!intended || !heard) throw new Error('No recorded run for that language.');
+  const readings = STORED.map(([label, id]) => {
+    const row = id === 'translation' ? intended : heard;
+    return { label, text: row.texts[id], numbers: row.values[id] === null ? null : [row.values[id]] };
+  });
+  const expected = [intended.target];
+  const verdict = judge({ expected, readings, degraded: heard.degraded });
+  return { expected, readings, verdict, audio: null, source: intended.source };
+}

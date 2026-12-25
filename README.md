@@ -1,5 +1,15 @@
 # Pakka Takes
 
+**Check that spoken audio says the right number before it plays.**
+
+[Open the checker](https://moksha-hub.github.io/pakka-takes/check/). Type an announcement, pick one of ten Indian languages and get PASS or HOLD.
+
+Sarvam Translate writes it, Bulbul speaks it, Saaras and Dictate listen back, Sarvam 105B reads any number words, and Sarvam Prism (on Token Factory) checks that the meaning survived. With your own API key it runs live from your browser; the key is not saved and goes only to api.sarvam.ai. Without a key it replays a recorded 15-ticket run. A PASS covers numbers written as digits, not units, pronunciation or translation quality.
+
+Run locally with `python -m http.server 8000 --bind 127.0.0.1` from a fresh clone, then open http://127.0.0.1:8000/check/. Test with `node --test check/tests/*.test.js` and `python check/tests/e2e.py` (needs Playwright and Chromium).
+
+The studies below are the evidence behind it.
+
 ## Study 3 · What if every transcript agrees with the wrong recording?
 
 [Open the ticket audit](https://moksha-hub.github.io/pakka-takes/relay.html) · [Watch the 49-second walkthrough](https://moksha-hub.github.io/pakka-takes/audit.mp4) · [Measurements](relay.json)
