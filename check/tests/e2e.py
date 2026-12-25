@@ -80,6 +80,25 @@ def check(browser, url):
     expect(page.locator("#verdict")).to_be_hidden()
     assert not calls and not errors, (calls, errors)
 
+    page, errors, calls = open_page(browser, url)
+    page.click("#runall")
+    expect(page.locator("#summary")).to_contain_text("10 of 10 passed")
+    page.check("#plant")
+    page.click("#runall")
+    expect(page.locator("#summary")).to_contain_text("0 of 10 passed")
+    with page.expect_download() as report:
+        page.click("#report a")
+    assert "Saaras read 50" in Path(report.value.path()).read_text(encoding="utf-8-sig")
+    assert not calls and not errors, (calls, errors)
+
+    page, errors, _ = open_page(browser, url + "?text=Only%2015%20seats%20%3Cb%3Eleft%3C%2Fb%3E")
+    expect(page.locator("#announcement")).to_have_value("Only 15 seats <b>left</b>")
+    page.fill("#key", "test-key")
+    page.click("#runall")
+    expect(page.locator("#summary")).to_contain_text("10 of 10 passed")
+    expect(page.locator("#rows a")).to_have_count(10)
+    assert not errors, errors
+
     page, errors, calls = open_page(browser, url, heard="50")
     page.fill("#key", "test-key")
     page.click("#run")
@@ -102,6 +121,9 @@ def check(browser, url):
     page.click("#run")
     expect(page.locator("#status")).to_contain_text("key was rejected")
     expect(page.locator("#run")).to_be_enabled()
+    page.click("#runall")
+    expect(page.locator("#status")).to_contain_text("Some languages were not checked")
+    expect(page.locator("#rows tr")).to_have_count(1)
 
 
 def main():

@@ -61,7 +61,9 @@ export function createClient({ key, fetch = globalThis.fetch.bind(globalThis) })
     }
     if (!response.ok) {
       console.error(endpoint, 'HTTP', response.status);
-      throw new Error(STATUS_MESSAGES[response.status] ?? `Sarvam ${endpoint} failed (HTTP ${response.status}).`);
+      const failure = new Error(STATUS_MESSAGES[response.status] ?? `Sarvam ${endpoint} failed (HTTP ${response.status}).`);
+      // A rejected key or empty balance will fail every later request too.
+      throw Object.assign(failure, { fatal: [401, 402, 403].includes(response.status) });
     }
     return response.json();
   }

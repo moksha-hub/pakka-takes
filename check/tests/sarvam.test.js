@@ -73,3 +73,7 @@ test('asks Sarvam Prism on the Decisions API whether the meaning survived', asyn
   assert.deepEqual(body.state, { announcement: 'Only 15 left', heard: 'केवल 15' });
   await assert.rejects(clientFor(fakeFetch({ answers: {} })).sameMeaning('a', 'b'), /unexpected response/);
 });
+test('marks key and credit failures as fatal', async () => {
+  await assert.rejects(clientFor(fakeFetch({}, 403)).translate('1', 'hi-IN'), { fatal: true });
+  await assert.rejects(clientFor(fakeFetch({}, 429)).translate('1', 'hi-IN'), { fatal: false });
+});

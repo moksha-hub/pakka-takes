@@ -24,13 +24,25 @@
   <p id="keyhelp" class="hint">With a key, your announcement runs live on your credits. The key stays in this tab, goes only to api.sarvam.ai and is never saved. Without one, you see a recorded run of the 15-ticket example.</p>
   <label for="recording">Or check your own recording (optional, live only, up to 30 seconds)</label>
   <input type="file" id="recording" accept="audio/*">
-  <button id="run" disabled>Check announcement</button>
+  <div class="actions">
+    <button id="run" disabled>Check announcement</button>
+    <button type="button" id="runall" disabled>Check all 10 languages</button>
+  </div>
 </form>
 
 <p id="status" role="status"></p>
 <article id="verdict" hidden aria-live="polite"></article>
 <audio id="player" controls hidden></audio>
 <ol id="readings"></ol>
+<section id="all" hidden>
+  <h2 id="summary"></h2>
+  <p id="report"></p>
+  <div class="scroll"><table><thead><tr><th>Language</th><th>Verdict</th><th>Why</th><th>Approved audio</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+
+<details><summary>Start from a printed notice or price list</summary>
+<p>Sarvam Document AI reads the document and lists the announcements that contain numbers. It does not accept calls from web pages, so this step runs on your computer and prints a link that opens here with the text filled in:</p>
+<p><code>python check/notice.py notice.pdf --send</code></p></details>
 
 <details><summary>How it decides</summary>
 <p>Sarvam Translate writes the announcement in your language and Bulbul speaks it. Saaras and Dictate each listen to the same clip. Live runs also ask Sarvam Prism whether the meaning survived. Numbers written as digits are read in code. Number words go to Sarvam 105B, which never sees the expected value. The clip passes only if every reading has exactly the numbers you typed, speech keeps the order of the translated script, and Sarvam Prism rates the Saaras transcript at least 50% likely to mean what you typed.</p>

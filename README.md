@@ -6,7 +6,11 @@
 
 Sarvam Translate writes it, Bulbul speaks it, Saaras and Dictate listen back, Sarvam 105B reads any number words, and Sarvam Prism (on Token Factory) checks that the meaning survived. With your own API key it runs live from your browser; the key is not saved and goes only to api.sarvam.ai. Without a key it replays a recorded 15-ticket run. A PASS covers numbers written as digits, not units, pronunciation or translation quality.
 
-Run locally with `python -m http.server 8000 --bind 127.0.0.1` from a fresh clone, then open http://127.0.0.1:8000/check/. Test with `node --test check/tests/*.test.js` and `python check/tests/e2e.py` (needs Playwright and Chromium).
+**All ten languages at once.** One click checks every language, shows which ones to hold, and offers a CSV report. On live runs, only clips that passed can be downloaded.
+
+**Start from a printed notice.** `python check/notice.py notice.pdf --send` reads a PDF or photo with Sarvam Document AI, lists the lines that contain numbers and prints a link that opens each one in the checker. It runs on your computer with `SARVAM_API_KEY` set, because Document AI does not accept calls from web pages. Compare each line with the document before using it.
+
+Run locally with `python -m http.server 8000 --bind 127.0.0.1` from a fresh clone, then open http://127.0.0.1:8000/check/. Test with `node --test check/tests/*.test.js`, `python check/tests/test_notice.py` and `python check/tests/e2e.py` (needs Playwright and Chromium).
 
 The studies below are the evidence behind it.
 
