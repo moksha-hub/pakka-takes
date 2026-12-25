@@ -1,0 +1,48 @@
+# Pakka Takes
+
+[Explore the interactive study](https://moksha-hub.github.io/pakka-takes/) · [Measurements](results.json) · [Decision rule](PROTOCOL.md)
+
+**Two whispered numbers, one costly ambiguity.** Select Echo and the 20 / 30 whisper cell. The local recognizer reads both as 30 on the first takes. Switch just the recording for 20 and the distinction returns. On clean audio Saaras already got both right. That disagreement is why we surface evidence for a reviewer before blaming a voice.
+
+Built for the Sarvam Year-End Hackathon, Beta Testers track, 25 December 2026. The speech comes from Sarvam’s latest TTS model. This experiment extends an earlier Hindi recognition and channel simulator with expressive minimal pairs, repeated generations, a second recognizer and an interactive order reversal. No account or API calls needed to explore.
+
+## What changed?
+
+64 distinct WAVs. One voice (shubh_hi_ads), four Hindi sentence frames, two numbers per frame, four instructions (plain, whisper, shout, happy), two generations each. A pair passes only when both quantities match. We pick each side separately using clean and downsampled audio. The remaining tests never choose the take.
+
+| Correct pairs / 16 | Take 1 | Take 2 | Start 1, check | Start 2, check |
+|---|---:|---:|---:|---:|
+| IndicConformer clean, selection |13|14|16|16|
+| 8 kHz round trip, selection |13|14|16|16|
+| +10 dB white noise |11|14|13|15|
+| +4 dB white noise |14|14|14|14|
+| 90 ms echo |11|14|12|15|
+| +6 dB bursts |11|14|12|14|
+| **Four held-out channels / 64** |**47**|**56**|**51**|**58**|
+| Saaras v4 clean |16|16|16|16|
+| Saaras v4 +4 dB |16|16|16|16|
+
+Three switches in 32 lines starting from take 1. Zero unresolved lines. Simply using take 2 beat that policy. As a follow-up, reversing the order also improved the starting score. Averaging over both orders gives 54.5 vs 51.5 correct pairs out of 64, a 4.69 percentage point difference on this sample. The two orders reuse the same audio.
+
+**Where to investigate.** The 7 / 60 ticket frame accounts for 10 of 13 remaining held-out misses starting from take 1. It confounds number, sentence and word position. Next, rotate numbers across frames and run blind human transcription. No API warnings were returned. A disagreement is a review candidate, not proof of a synthesis defect.
+
+## Reproduce
+
+Python 3.11, standard library only for the published scores. Run from the project root.
+
+    python score.py
+    python verify.py
+    python -m http.server 8000 --bind 127.0.0.1 --directory site
+
+For local browsing first copy index.html, app.js and results.json into a new site directory, then open http://127.0.0.1:8000. Never serve the private directory.
+
+### Optional fresh study
+
+These steps consume API credits. Use an empty working copy per run and a voice and model your account can access. Set SARVAM_API_KEY and TTS_MODEL privately. Install requirements.txt. Point PROBE_MODELS to the [Hindi IndicConformer files](https://huggingface.co/parismitaglobalsolutions/indicconformer-sherpa-onnx/tree/main/hi) model.int8.onnx and tokens.txt. Review model terms first.
+
+    python study.py gen 64 --send
+    python measure.py --send
+
+The first command sends 1,536 Unicode characters to Sarvam TTS. The second sends up to 128 audio files for transcription and overwrites results.json. The local counter is a workload limit, not a billing guarantee. Generated audio is stochastic. Original audio, request IDs and transcripts stay private. The included measurements support rescoring but do not permit independent listening.
+
+All clips are mono 16 kHz WAV. Seeds are shared within frames. The local greedy decoder and Saaras use the same narrow Hindi parser. Null means no unique supported number. A correct token cannot certify an entire sentence or emotion. No listeners, real calls or independent speaker samples. Channel tests share recordings. Results describe this pipeline only.

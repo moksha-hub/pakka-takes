@@ -1,0 +1,8 @@
+private/
+__pycache__/
+.env*
+*.wav
+*.meta
+*.asr
+*.onnx
+.venv/
