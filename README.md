@@ -1,6 +1,6 @@
 # Pakka Takes
 
-[Explore the interactive study](https://moksha-hub.github.io/pakka-takes/) · [Measurements](results.json) · [Decision rule](PROTOCOL.md)
+[Explore the interactive study](https://moksha-hub.github.io/pakka-takes/) · [49-second video](https://moksha-hub.github.io/pakka-takes/demo.mp4) · [Measurements](results.json) · [Decision rule](PROTOCOL.md)
 
 **Two whispered numbers, one costly ambiguity.** Select Echo and the 20 / 30 whisper cell. The local recognizer reads both as 30 on the first takes. Switch just the recording for 20 and the distinction returns. On clean audio Saaras already got both right. That disagreement is why we surface evidence for a reviewer before blaming a voice.
 
@@ -46,3 +46,4 @@ These steps consume API credits. Use an empty working copy per run and a voice a
 The first command sends 1,536 Unicode characters to Sarvam TTS. The second sends up to 128 audio files for transcription and overwrites results.json. The local counter is a workload limit, not a billing guarantee. Generated audio is stochastic. Original audio, request IDs and transcripts stay private. The included measurements support rescoring but do not permit independent listening.
 
 All clips are mono 16 kHz WAV. Seeds are shared within frames. The local greedy decoder and Saaras use the same narrow Hindi parser. Null means no unique supported number. A correct token cannot certify an entire sentence or emotion. No listeners, real calls or independent speaker samples. Channel tests share recordings. Results describe this pipeline only.
+
