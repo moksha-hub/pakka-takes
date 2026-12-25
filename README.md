@@ -1,5 +1,30 @@
 # Pakka Takes
 
+## Study 3 · What if every transcript agrees with the wrong recording?
+
+[Open the ticket audit](https://moksha-hub.github.io/pakka-takes/relay.html) · [Watch the 49-second walkthrough](https://moksha-hub.github.io/pakka-takes/audit.mp4) · [Measurements](relay.json)
+
+Select Telugu, leave inventory at 15 and click **Simulate wrong clip**. Every speech reading says 50. The inventory comparison flags the mismatch. Restore the intended clip and inspect the same evidence.
+
+### Five Sarvam products in one check
+
+1. **Sarvam Translate** localizes an English ticket count into Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi and Odia.
+2. **Bulbul** generates one 16 kHz WAV per script with Sarvam’s latest TTS model. We hold the requested speaker constant.
+3. **Saaras v4** transcribes each clip without the script.
+4. **Dictate** returns raw and finished text for that same recording. A degraded response triggers review.
+5. **Sarvam 105B** extracts the count from each distinct string without seeing the inventory. The comparison is deterministic. A missing or conflicting value triggers review.
+
+Twenty clean recordings, two per language. All 20 matched the source count. For each record we then paired the original translated script with the other recording’s speech outputs in that language. All 20 simulated swaps were flagged, even though the three speech readings agreed in every swap. Those are related readings of the same audio. They are not three independent votes. These are injected faults in stored results, not observed model failures or live inventory checks.
+
+A single decimal-token parser also got every reading right. The 80 text fields contained only 26 distinct strings and all contained digits. A separate [eight-case English check](reader.json) scored 6/8 with 105B. It missed implicit zero and confused people waiting with tickets available. This is a reason to keep the source inventory separate from a language model. The study says little about longer conversations, natural pronunciation, or real customers.
+
+### Verify and regenerate
+
+Run **python relay_score.py** with only the standard library. The published demo replays stored measurements without API calls. To regenerate in a fresh working copy with the environment described below, use **python relay.py --send --smoke** for one Hindi example, **python relay.py --send** for the full matrix and **python reader.py --send** for the English controls. These requests consume credits. The completed run used 20 translations, 20 speech generations, 20 Saaras calls, 20 Dictate calls and 34 chat completions including controls. Repeated inputs use a content cache. Keep private/ out of version control.
+
+
+## Earlier studies
+
 [Explore the interactive study](https://moksha-hub.github.io/pakka-takes/) · [49-second video](https://moksha-hub.github.io/pakka-takes/demo.mp4) · [Measurements](results.json) · [Decision rule](PROTOCOL.md)
 
 **Two whispered numbers, one costly ambiguity.** Select Echo and the 20 / 30 whisper cell. The local recognizer reads both as 30 on the first takes. Switch just the recording for 20 and the distinction returns. On clean audio Saaras already got both right. That disagreement is why we surface evidence for a reviewer before blaming a voice.
@@ -57,5 +82,6 @@ These steps consume API credits. Use an empty working copy per run and a voice a
 The first command sends 1,536 Unicode characters to Sarvam TTS. The second sends up to 128 audio files for transcription and overwrites results.json. The local counter is a workload limit, not a billing guarantee. Generated audio is stochastic. Original audio, request IDs and transcripts stay private. The included measurements support rescoring but do not permit independent listening.
 
 All clips are mono 16 kHz WAV. Seeds are shared within frames. The local greedy decoder and Saaras use the same narrow Hindi parser. Null means no unique supported number. A correct token cannot certify an entire sentence or emotion. No listeners, real calls or independent speaker samples. Channel tests share recordings. Results describe this pipeline only.
+
 
 

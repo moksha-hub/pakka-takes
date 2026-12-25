@@ -1,0 +1,402 @@
+[
+  {
+    "language": "Hindi",
+    "code": "hi",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "सिर्फ 15 टिकट बचे हैं।",
+      "saaras": "सिर्फ़ 15 टिकट बचे हैं।",
+      "raw": "सिर्फ़ 15 टिकट बचे हैं।",
+      "finished": "सिर्फ़ 15 टिकट बचे हैं।"
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "c5f7143f0b9a7fe87209cd6c4bdcf8adda11fb246d3900667d348bda83f97c48"
+  },
+  {
+    "language": "Hindi",
+    "code": "hi",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "सिर्फ 50 टिकट बचे हैं।",
+      "saaras": "सिर्फ़ 50 टिकट बचे हैं।",
+      "raw": "सिर्फ़ 50 टिकट बचे हैं।",
+      "finished": "सिर्फ़ 50 टिकट बचे हैं।"
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "ec9b1494fe6d95bca70940099a6cd20393b9e46fc78da10a71398e206c4c3550"
+  },
+  {
+    "language": "Telugu",
+    "code": "te",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+      "saaras": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+      "raw": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+      "finished": "కేవలం 15 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి."
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "01b773d862012af458d5499d73724d1f46ee6bcf4cd4af0153ed1bdb89d4d207"
+  },
+  {
+    "language": "Telugu",
+    "code": "te",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+      "saaras": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+      "raw": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి.",
+      "finished": "కేవలం 50 టిక్కెట్లు మాత్రమే మిగిలి ఉన్నాయి."
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "0591326aed34d238a87943c201887061f03eab7f4a9d9fbad49bde5d3ef56be6"
+  },
+  {
+    "language": "Tamil",
+    "code": "ta",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+      "saaras": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+      "raw": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+      "finished": "15 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன."
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "c0ff38be6c858875af758cd612d40db66e549222d91ef5fdbd635e91d6f351cc"
+  },
+  {
+    "language": "Tamil",
+    "code": "ta",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+      "saaras": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+      "raw": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன.",
+      "finished": "50 டிக்கெட்டுகள் மட்டுமே மீதமுள்ளன."
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "7928a8efd77452b46e894f0c3b33dcf480913fa560c9fad7efc46ec1e3a98647"
+  },
+  {
+    "language": "Kannada",
+    "code": "kn",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "ಕೇವಲ 15 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+      "saaras": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+      "raw": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+      "finished": "ಕೇವಲ 15 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ."
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "1d6e5df0d828f505d986eeb4a18312b7739774c45d177ab94a18146468a82dfa"
+  },
+  {
+    "language": "Kannada",
+    "code": "kn",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "ಕೇವಲ 50 ಟಿಕೆಟ್‌ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+      "saaras": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+      "raw": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ.",
+      "finished": "ಕೇವಲ 50 ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ."
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "e076b353c8c799705bbc1b1f7c979d86a4850759f433b598e648d3ea04c0ace3"
+  },
+  {
+    "language": "Malayalam",
+    "code": "ml",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+      "saaras": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+      "raw": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+      "finished": "15 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ."
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "4ff064d23ee2af13a7faf345bff5ba440873deb6f6fb04de778f70a4fd2bef13"
+  },
+  {
+    "language": "Malayalam",
+    "code": "ml",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "50 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+      "saaras": "50 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+      "raw": "50 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ.",
+      "finished": "50 ടിക്കറ്റുകൾ മാത്രമേ ബാക്കിയുള്ളൂ."
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "268ed5d0cdb173dc7ff0628a0cfb36dfa7e7c151b93098e532bd99e80d3413bd"
+  },
+  {
+    "language": "Bengali",
+    "code": "bn",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।",
+      "saaras": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।",
+      "raw": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।",
+      "finished": "আর মাত্র 15টি টিকিট অবশিষ্ট আছে।"
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "fd6811c3130c508aa4a2475b4b7a191486905659fdf3fc088548c6b9581fadd9"
+  },
+  {
+    "language": "Bengali",
+    "code": "bn",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "মাত্র 50টি টিকিট অবশিষ্ট আছে।",
+      "saaras": "মাত্র 50টি টিকিট অবশিষ্ট আছে।",
+      "raw": "মাত্র 50টি টিকিট অবশিষ্ট আছে।",
+      "finished": "মাত্র 50টি টিকিট অবশিষ্ট আছে।"
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "aa6f16b1a31fcd00e808d757624d7d20d34da6f512642b81fba8f28515bbb9ac"
+  },
+  {
+    "language": "Marathi",
+    "code": "mr",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "फक्त 15 तिकिटे शिल्लक आहेत.",
+      "saaras": "फक्त 15 तिकिटे शिल्लक आहेत।",
+      "raw": "फक्त 15 तिकिटे शिल्लक आहेत।",
+      "finished": "फक्त 15 तिकिटे शिल्लक आहेत।"
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "d2b3511e1aa8ab7fd98488a6d480bf5ea07166d9124da3dad7d877d47b8940a5"
+  },
+  {
+    "language": "Marathi",
+    "code": "mr",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "फक्त 50 तिकिटे शिल्लक आहेत.",
+      "saaras": "फक्त 50 तिकिटे शिल्लक आहेत।",
+      "raw": "फक्त 50 तिकिटे शिल्लक आहेत।",
+      "finished": "फक्त 50 तिकिटे शिल्लक आहेत।"
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "e79b9fb9ec4491d29c7adf6349a8f1aa4302e1beda37401931cad0612ae90a43"
+  },
+  {
+    "language": "Gujarati",
+    "code": "gu",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "માત્ર 15 ટિકિટ બાકી છે.",
+      "saaras": "માત્ર 15 ટિકિટ બાકી છે.",
+      "raw": "માત્ર 15 ટિકિટ બાકી છે.",
+      "finished": "માત્ર 15 ટિકિટ બાકી છે."
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "2b4b2c68d99e2357da455892805f5b4ec86dc903447e936647011ef9c2329044"
+  },
+  {
+    "language": "Gujarati",
+    "code": "gu",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "માત્ર 50 ટિકિટ બાકી છે.",
+      "saaras": "માત્ર 50 ટિકિટ બાકી છે.",
+      "raw": "માત્ર 50 ટિકિટ બાકી છે.",
+      "finished": "માત્ર 50 ટિકિટ બાકી છે."
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "254dc716d4f02a719e31647e73e0d09dcd1a890a8548ab48bf6083f57a39e436"
+  },
+  {
+    "language": "Punjabi",
+    "code": "pa",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+      "saaras": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+      "raw": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+      "finished": "ਸਿਰਫ਼ 15 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।"
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "7d8f344311bc3071a7b59247d335fe139f9e0c1be6be008f273be477dd6be4f5"
+  },
+  {
+    "language": "Punjabi",
+    "code": "pa",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "ਸਿਰਫ਼ 50 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+      "saaras": "ਸਿਰਫ਼ 50 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+      "raw": "ਸਿਰਫ਼ 50 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।",
+      "finished": "ਸਿਰਫ਼ 50 ਟਿਕਟਾਂ ਹੀ ਬਾਕੀ ਹਨ।"
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "a7259c344b36cf5862d0a6a5e7e46e118a09502f95c0563093db251f01facd91"
+  },
+  {
+    "language": "Odia",
+    "code": "od",
+    "target": 15,
+    "source": "Only 15 tickets are left.",
+    "texts": {
+      "translation": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+      "saaras": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+      "raw": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+      "finished": "ମାତ୍ର 15ଟି ଟିକେଟ୍ ବାକି ଅଛି।"
+    },
+    "values": {
+      "translation": 15,
+      "saaras": 15,
+      "raw": 15,
+      "finished": 15
+    },
+    "degraded": false,
+    "sha256": "0927dd3b4ecfc1218f41f749d6f884b401abb19cf113a9d36322699eabdf5a25"
+  },
+  {
+    "language": "Odia",
+    "code": "od",
+    "target": 50,
+    "source": "Only 50 tickets are left.",
+    "texts": {
+      "translation": "ମାତ୍ର 50ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+      "saaras": "ମାତ୍ର 50ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+      "raw": "ମାତ୍ର 50ଟି ଟିକେଟ୍ ବାକି ଅଛି।",
+      "finished": "ମାତ୍ର 50ଟି ଟିକେଟ୍ ବାକି ଅଛି।"
+    },
+    "values": {
+      "translation": 50,
+      "saaras": 50,
+      "raw": 50,
+      "finished": 50
+    },
+    "degraded": false,
+    "sha256": "84bd95ba791c128d746b687f0593d39903fb22c8bb503df40f5fb364296dda05"
+  }
+]

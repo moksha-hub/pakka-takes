@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Only fifteen tickets remain.",
+    "expected": 15,
+    "read": 15
+  },
+  {
+    "text": "There are fifty tickets left.",
+    "expected": 50,
+    "read": 50
+  },
+  {
+    "text": "No tickets are left.",
+    "expected": 0,
+    "read": null
+  },
+  {
+    "text": "Tickets are still available.",
+    "expected": null,
+    "read": null
+  },
+  {
+    "text": "Only 15 to 50 tickets remain.",
+    "expected": null,
+    "read": null
+  },
+  {
+    "text": "15 people are waiting. Tickets are available.",
+    "expected": null,
+    "read": 15
+  },
+  {
+    "text": "Only 15 tickets are left. Only 50 tickets are left.",
+    "expected": null,
+    "read": null
+  },
+  {
+    "text": "Only 50 tickets are left for ₹15 each.",
+    "expected": 50,
+    "read": 50
+  }
+]
