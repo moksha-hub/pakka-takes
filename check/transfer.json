@@ -1,0 +1,4519 @@
+[
+  {
+    "id": "delivery-210-digits",
+    "frame": "delivery",
+    "n": 210,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 210 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂ ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "a2e835dd3006f7c38d60c4e6c33ec43b7c20fe2e3faeebdfc9307e17bb540e15",
+    "similarity": 0.887783,
+    "announcement": "The delivery fee is 210 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read no number, expected 210",
+        "Dictate raw read no number, expected 210",
+        "Dictate finished read no number, expected 210",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂ ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": []
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂ ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": []
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂ ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": []
+      }
+    ],
+    "meaning": 0.35603025555610657,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂ ರೂಪಾಯಿಯಾಗಿದೆ"
+  },
+  {
+    "id": "delivery-210-words",
+    "frame": "delivery",
+    "n": 210,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂರ ಹತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 210 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "01dbd75f3ad359f423e50166572923514ed712ed454b491c775c416319f1ec81",
+    "similarity": 0.937879,
+    "announcement": "The delivery fee is 210 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 210 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          210
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 210 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          210
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 210 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          210
+        ]
+      }
+    ],
+    "meaning": 0.9733730554580688,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂರ ಹತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-210-digits",
+    "frame": "deposit",
+    "n": 210,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 210 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂ ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "c926a080f9bca5bfc6bbaba041e0de5eee7de7ad79b7668e3fc77a841e65cacd",
+    "similarity": 0.921264,
+    "announcement": "Pay 210 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read no number, expected 210",
+        "Dictate raw read no number, expected 210",
+        "Dictate finished read no number, expected 210"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂ ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": []
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂ ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": []
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂ ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": []
+      }
+    ],
+    "meaning": 0.620783269405365,
+    "independent": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂ ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-210-words",
+    "frame": "deposit",
+    "n": 210,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂರ ಹತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 210 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "e2939401a00091f375634c91725a509e96ffd34c46e1f0f13278cd443030d733",
+    "similarity": 0.940893,
+    "announcement": "Pay 210 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 210 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          210
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 210 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          210
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 210 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          210
+        ]
+      }
+    ],
+    "meaning": 0.9635501503944397,
+    "independent": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂರ ಹತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-320-digits",
+    "frame": "delivery",
+    "n": 320,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 320 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "44de5d1b5d4dbf85baf2e68b11eb9c29f11643df04971424733763823b38e6e6",
+    "similarity": 0.954765,
+    "announcement": "The delivery fee is 320 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 300, expected 320",
+        "Dictate raw read 300, expected 320",
+        "Dictate finished read 300, expected 320",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          300
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          300
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          300
+        ]
+      }
+    ],
+    "meaning": 0.19787763059139252,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-320-words",
+    "frame": "delivery",
+    "n": 320,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 320 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "b49de17f587b181b79be5e3b17cee5148eaebce44c80e011ee288722d111f63f",
+    "similarity": 0.924634,
+    "announcement": "The delivery fee is 320 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 320 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          320
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 320 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          320
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 320 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          320
+        ]
+      }
+    ],
+    "meaning": 0.9747348427772522,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಕಿದೆ"
+  },
+  {
+    "id": "deposit-320-digits",
+    "frame": "deposit",
+    "n": 320,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 320 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 300 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "efce429f84bedf6def0914824aefb88e85e10104ee704ffe9188db3baad49bf7",
+    "similarity": 0.961518,
+    "announcement": "Pay 320 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 300, expected 320",
+        "Dictate raw read 300, expected 320",
+        "Dictate finished read 300, expected 320",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 300 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          300
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 300 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          300
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 300 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          300
+        ]
+      }
+    ],
+    "meaning": 0.08480014652013779,
+    "independent": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-320-words",
+    "frame": "deposit",
+    "n": 320,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 320 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "b626310a00f8673e30f49335bfbbaa4264b99d52348e626a0dfc1449baa4f560",
+    "similarity": 0.94065,
+    "announcement": "Pay 320 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 320 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          320
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 320 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          320
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 320 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          320
+        ]
+      }
+    ],
+    "meaning": 0.9724462032318115,
+    "independent": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-430-digits",
+    "frame": "delivery",
+    "n": 430,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 430 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "5a5120b0eb5a6e7e211bdf3af4390c1b3e449f43d9623134abfd7ba68e7468f4",
+    "similarity": 0.961102,
+    "announcement": "The delivery fee is 430 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 400, expected 430",
+        "Dictate raw read 400, expected 430",
+        "Dictate finished read 400, expected 430",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      }
+    ],
+    "meaning": 0.04618826508522034,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-430-words",
+    "frame": "delivery",
+    "n": 430,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 430 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "0632d578fbd07867b24c46cf1a48337ac8f16be1a1fbf187aad056cbcc83731a",
+    "similarity": 0.915723,
+    "announcement": "The delivery fee is 430 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 430 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          430
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 430 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          430
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 430 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          430
+        ]
+      }
+    ],
+    "meaning": 0.9755517840385437,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ನಾಾನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-430-digits",
+    "frame": "deposit",
+    "n": 430,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 430 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "8e6800ae56dbbeaf164c6626c877cc0c30d142562fc6e687ff72999ebe99a45a",
+    "similarity": 0.968643,
+    "announcement": "Pay 430 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 400, expected 430",
+        "Dictate raw read 400, expected 430",
+        "Dictate finished read 400, expected 430",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      }
+    ],
+    "meaning": 0.17607423663139343,
+    "independent": "ಮುಂಗಡವಾಗಿ ನಾನ್ನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-430-words",
+    "frame": "deposit",
+    "n": 430,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ನಾನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 430 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "3caa33f8aedd95fb76e40c8a249e48bb15259b67675bf5614a8340a2315478bf",
+    "similarity": 0.930711,
+    "announcement": "Pay 430 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 430 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          430
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 430 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          430
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 430 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          430
+        ]
+      }
+    ],
+    "meaning": 0.97124183177948,
+    "independent": "ಮುಂಗಡವಾಗಿ ನಾ ನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-540-digits",
+    "frame": "delivery",
+    "n": 540,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "09b1c34d41d5641484c2f2e8feae326d06ee4fb90bff56b3bfbb752ac689c1f0",
+    "similarity": 0.986272,
+    "announcement": "The delivery fee is 540 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          540
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          540
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          540
+        ]
+      }
+    ],
+    "meaning": 0.9745235443115234,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ನಲವತ್ತು ರೂಪಾಯಿಯಿದೆ"
+  },
+  {
+    "id": "delivery-540-words",
+    "frame": "delivery",
+    "n": 540,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "390f08d86adbd8803b642e28ef4855d6b9dc2d786bde7c02489937d4ebac2961",
+    "similarity": 0.928065,
+    "announcement": "The delivery fee is 540 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          540
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          540
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 540 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          540
+        ]
+      }
+    ],
+    "meaning": 0.9729309678077698,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-540-digits",
+    "frame": "deposit",
+    "n": 540,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "ac9edcfa02bc62cacff520d9fbd30d95664c6eb5fe72b78085f55accc02c0c9e",
+    "similarity": 1,
+    "announcement": "Pay 540 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          540
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          540
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          540
+        ]
+      }
+    ],
+    "meaning": 0.9727871417999268,
+    "independent": "ಮುಂಗಡವಾಗಿ ಐನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-540-words",
+    "frame": "deposit",
+    "n": 540,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಐನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "8394fe9b537166b6a23b58fc65d3e71caee18718cbd4477dc92566232e7f286a",
+    "similarity": 0.930988,
+    "announcement": "Pay 540 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          540
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          540
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 540 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          540
+        ]
+      }
+    ],
+    "meaning": 0.9727871417999268,
+    "independent": "ಮುಂಗಡವಾಗಿ ಐನೂರ ನಲವ ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-650-digits",
+    "frame": "delivery",
+    "n": 650,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 650 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "f2a3fd7c0c4fa8916a6b2dc0edd3a2b0a19fe6e64791cf0bfa9f1cfccb6bc50c",
+    "similarity": 0.962176,
+    "announcement": "The delivery fee is 650 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 600, expected 650",
+        "Dictate raw read 600, expected 650",
+        "Dictate finished read 600, expected 650",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      }
+    ],
+    "meaning": 0.0684688463807106,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರು ರೂಪಾಯ ಆಿದೆ"
+  },
+  {
+    "id": "delivery-650-words",
+    "frame": "delivery",
+    "n": 650,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 650 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "ee03a895da62a1784d01b6e06694dc49cc8dab2fc78ed582dfe95715593941e5",
+    "similarity": 0.926545,
+    "announcement": "The delivery fee is 650 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 650 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          650
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 650 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          650
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 650 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          650
+        ]
+      }
+    ],
+    "meaning": 0.9790090918540955,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-650-digits",
+    "frame": "deposit",
+    "n": 650,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 650 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "5533a0f72ecc02c540a1190f406b01a6c50f26195ef0a5b0c3cbc63bd2b85558",
+    "similarity": 0.967547,
+    "announcement": "Pay 650 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 600, expected 650",
+        "Dictate raw read 600, expected 650",
+        "Dictate finished read 600, expected 650",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      }
+    ],
+    "meaning": 0.06834438443183899,
+    "independent": "ಮುಂಗಡವಾಗಿ ಆರುನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-650-words",
+    "frame": "deposit",
+    "n": 650,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಆರುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 650 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "9291528c0fb7d30c2d82bd58629b3532ed6ed9c6e53acc7832be8cf8f26611d0",
+    "similarity": 0.928577,
+    "announcement": "Pay 650 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 650 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          650
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 650 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          650
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 650 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          650
+        ]
+      }
+    ],
+    "meaning": 0.9676938652992249,
+    "independent": "ಮುಂಗಡವಾಗಿ ಆರುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-760-digits",
+    "frame": "delivery",
+    "n": 760,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 760 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 700 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "1499566dd95bf8c85ed746b354cf1a200b29da99eef56fc4663242af49ed6969",
+    "similarity": 0.941861,
+    "announcement": "The delivery fee is 760 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 700, expected 760",
+        "Dictate raw read 700, expected 760",
+        "Dictate finished read 700, expected 760",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 700 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          700
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 700 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          700
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 700 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          700
+        ]
+      }
+    ],
+    "meaning": 0.0659254640340805,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರು ರೂಪಾಯಿಯಿದೆ"
+  },
+  {
+    "id": "delivery-760-words",
+    "frame": "delivery",
+    "n": 760,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರ ಅರವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 760 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "2593b3a862c4360b74acf3d8f371e5772e2c1c4c6a12942ce78686822874bab5",
+    "similarity": 0.926422,
+    "announcement": "The delivery fee is 760 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 760 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          760
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 760 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          760
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 760 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          760
+        ]
+      }
+    ],
+    "meaning": 0.9727391004562378,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರ ಅವತ್ತು ರೂಪಾಯ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-760-digits",
+    "frame": "deposit",
+    "n": 760,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 760 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 700 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "8d57b4a16b3fe7d57c107b9cf7ec63f278a2a044146f5d2de8d5142ca4e4da9a",
+    "similarity": 0.961514,
+    "announcement": "Pay 760 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 700, expected 760",
+        "Dictate raw read 700, expected 760",
+        "Dictate finished read 700, expected 760",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 700 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          700
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 700 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          700
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 700 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          700
+        ]
+      }
+    ],
+    "meaning": 0.14199192821979523,
+    "independent": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-760-words",
+    "frame": "deposit",
+    "n": 760,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರ ಅರವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 760 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "b1cde523ad844a260468dc837731e6224d444650c11e4b14ac9f540bb2499535",
+    "similarity": 0.923021,
+    "announcement": "Pay 760 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 760 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          760
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 760 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          760
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 760 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          760
+        ]
+      }
+    ],
+    "meaning": 0.9576193690299988,
+    "independent": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರ ಅರುವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-870-digits",
+    "frame": "delivery",
+    "n": 870,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 870 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "1695c68d3549f8a6b2ad3f0f28590654b3ae9af690645125af9d9f8622822751",
+    "similarity": 0.955679,
+    "announcement": "The delivery fee is 870 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 800, expected 870",
+        "Dictate raw read 800, expected 870",
+        "Dictate finished read 800, expected 870",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      }
+    ],
+    "meaning": 0.0645967647433281,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟುನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-870-words",
+    "frame": "delivery",
+    "n": 870,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟುನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 870 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "8ae2dd932b340a3f2336c6699609d042f802bd5dd9c5c5c59fd6c58e7be91924",
+    "similarity": 0.933333,
+    "announcement": "The delivery fee is 870 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 870 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          870
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 870 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          870
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 870 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          870
+        ]
+      }
+    ],
+    "meaning": 0.9753596782684326,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟುನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-870-digits",
+    "frame": "deposit",
+    "n": 870,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 870 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "46d862bc105ae02018b8db29a682f4cb76a154d7865c670e07ff5fd8157b18b0",
+    "similarity": 0.958529,
+    "announcement": "Pay 870 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 800, expected 870",
+        "Dictate raw read 800, expected 870",
+        "Dictate finished read 800, expected 870",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      }
+    ],
+    "meaning": 0.07906243205070496,
+    "independent": "ಮುಂಗಡವಾಗಿ ಎಂಟುನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-870-words",
+    "frame": "deposit",
+    "n": 870,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಎಂಟುನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 870 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "93d2d2210b08ab3713b4162cbb94704aba53d1be86a1a167bc4c16dc045a7cd2",
+    "similarity": 0.928485,
+    "announcement": "Pay 870 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 870 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          870
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 870 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          870
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 870 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          870
+        ]
+      }
+    ],
+    "meaning": 0.964634358882904,
+    "independent": "ಮುಂಗಡವಾಗಿ ಎಂಟುನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-980-digits",
+    "frame": "delivery",
+    "n": 980,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "386e6bf6aaefdcb84f748052616431d6ecd25f22273b9d0b560a49517ccdabae",
+    "similarity": 1,
+    "announcement": "The delivery fee is 980 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          980
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          980
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          980
+        ]
+      }
+    ],
+    "meaning": 0.9717609882354736,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರಂಬತ್ತು ರೂಪಾಯ ಆಿದೆ"
+  },
+  {
+    "id": "delivery-980-words",
+    "frame": "delivery",
+    "n": 980,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "3e1bdb0039f9803a7817d3ba304e73dfe8d65cd8d8dedf0f18ae905404d6e128",
+    "similarity": 0.921628,
+    "announcement": "The delivery fee is 980 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          980
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          980
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 980 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          980
+        ]
+      }
+    ],
+    "meaning": 0.9717609882354736,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-980-digits",
+    "frame": "deposit",
+    "n": 980,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "af6c50ffd5254d688201e9dff1380dda4dacf54431213a71f27e8fa333f66c35",
+    "similarity": 1,
+    "announcement": "Pay 980 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          980
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          980
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          980
+        ]
+      }
+    ],
+    "meaning": 0.9718220829963684,
+    "independent": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-980-words",
+    "frame": "deposit",
+    "n": 980,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "3c348ae908669885414b9008627577ae0f8aba196c2edcfbe3d1571f77fb0581",
+    "similarity": 0.921455,
+    "announcement": "Pay 980 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          980
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          980
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 980 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          980
+        ]
+      }
+    ],
+    "meaning": 0.9718220829963684,
+    "independent": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-290-digits",
+    "frame": "delivery",
+    "n": 290,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 290 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "c03a3cfd02135a4f1539c6951cc82a5ddae61744ccdb119428fdf274294f9e88",
+    "similarity": 0.953063,
+    "announcement": "The delivery fee is 290 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 200, expected 290",
+        "Dictate raw read 200, expected 290",
+        "Dictate finished read 200, expected 290",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          200
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          200
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          200
+        ]
+      }
+    ],
+    "meaning": 0.05369720607995987,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-290-words",
+    "frame": "delivery",
+    "n": 290,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 290 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "da325770f19337f0f3f05d62767f78612f7d8fc43f053de49b096d8362101314",
+    "similarity": 0.922996,
+    "announcement": "The delivery fee is 290 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 290 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          290
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 290 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          290
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 290 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          290
+        ]
+      }
+    ],
+    "meaning": 0.9738630652427673,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-290-digits",
+    "frame": "deposit",
+    "n": 290,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 290 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 200 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "6885a5e771b9e736b83a5ada2178843f8bc0666c1b0c47bc72509d66a001287f",
+    "similarity": 0.960545,
+    "announcement": "Pay 290 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 200, expected 290",
+        "Dictate raw read 200, expected 290",
+        "Dictate finished read 200, expected 290",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 200 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          200
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 200 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          200
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 200 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          200
+        ]
+      }
+    ],
+    "meaning": 0.05429423972964287,
+    "independent": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-290-words",
+    "frame": "deposit",
+    "n": 290,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 290 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "d6ac3653f487ef284556d5545bdd917ac8e8ec38df75ede2326e9603584a7ab3",
+    "similarity": 0.926973,
+    "announcement": "Pay 290 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 290 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          290
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 290 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          290
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 290 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          290
+        ]
+      }
+    ],
+    "meaning": 0.9735776782035828,
+    "independent": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-410-digits",
+    "frame": "delivery",
+    "n": 410,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 410 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "7fa36d6893069db70d3b36777205ae911f32f80a778e658eb446321df7b56103",
+    "similarity": 0.972145,
+    "announcement": "The delivery fee is 410 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 400, expected 410",
+        "Dictate raw read 400, expected 410",
+        "Dictate finished read 400, expected 410",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      }
+    ],
+    "meaning": 0.05493077635765076,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-410-words",
+    "frame": "delivery",
+    "n": 410,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನೂರ ಹತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 410 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "739cbbba1370c68956fcab1fe4891e7e59692f380b525009bbba444e3bfb9a72",
+    "similarity": 0.929153,
+    "announcement": "The delivery fee is 410 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 410 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          410
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 410 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          410
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 410 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          410
+        ]
+      }
+    ],
+    "meaning": 0.9717891216278076,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನೂರ ಹತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-410-digits",
+    "frame": "deposit",
+    "n": 410,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 410 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "12d3fdf8840d40ea077427b8342828b451fdd41142f8bc98381ad668cd1290c7",
+    "similarity": 0.973981,
+    "announcement": "Pay 410 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 400, expected 410",
+        "Dictate raw read 400, expected 410",
+        "Dictate finished read 400, expected 410",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      }
+    ],
+    "meaning": 0.11110777407884598,
+    "independent": "ಮುಂಗಡವಾಗಿ ನಾನ್ನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-410-words",
+    "frame": "deposit",
+    "n": 410,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ನಾನೂರ ಹತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 410 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "6e52a1437a203533d07f3bf041c2bd8da1a7c3161ca0da97b67d21688ad0472b",
+    "similarity": 0.938016,
+    "announcement": "Pay 410 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 410 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          410
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 410 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          410
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 410 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          410
+        ]
+      }
+    ],
+    "meaning": 0.9720932841300964,
+    "independent": "ಮುಂಗಡವಾಗಿ ನಾನೂರ ಹತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-520-digits",
+    "frame": "delivery",
+    "n": 520,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 520 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "3a2daaa9a7d58b8070780eea13265ecbec2ea20d74e560386c5b93f6148f0209",
+    "similarity": 0.963099,
+    "announcement": "The delivery fee is 520 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 500, expected 520",
+        "Dictate raw read 500, expected 520",
+        "Dictate finished read 500, expected 520",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          500
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          500
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          500
+        ]
+      }
+    ],
+    "meaning": 0.16567853093147278,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-520-words",
+    "frame": "delivery",
+    "n": 520,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 520 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "61ab8f6d9263a07f2def7b7c9393572096933f2533ce0aaa0edd1f2d6526a3ba",
+    "similarity": 0.923995,
+    "announcement": "The delivery fee is 520 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 520 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          520
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 520 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          520
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ ₹520 ಆಗಿದೆ.",
+        "numbers": [
+          520
+        ]
+      }
+    ],
+    "meaning": 0.9739978313446045,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-520-digits",
+    "frame": "deposit",
+    "n": 520,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 520 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 500 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "ac5e7971dbcf0e7f09e6e7cff689850efda5b9f6277b1cc3d1464fdde836e925",
+    "similarity": 0.967275,
+    "announcement": "Pay 520 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 500, expected 520",
+        "Dictate raw read 500, expected 520",
+        "Dictate finished read 500, expected 520",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 500 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          500
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 500 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          500
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 500 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          500
+        ]
+      }
+    ],
+    "meaning": 0.08361930400133133,
+    "independent": "ಮುಂಗಡವಾಗಿ ಐನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-520-words",
+    "frame": "deposit",
+    "n": 520,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಐನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 520 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "5073c30f76c8686b79d15cb722a23c06c1229cc9902aac2d2f22a6b1fd1cdca6",
+    "similarity": 0.923034,
+    "announcement": "Pay 520 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 520 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          520
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 520 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          520
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 520 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          520
+        ]
+      }
+    ],
+    "meaning": 0.9691088199615479,
+    "independent": "ಮುಂಗಡವಾಗಿ ಐನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-630-digits",
+    "frame": "delivery",
+    "n": 630,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 630 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "af4e18d1a319e2324f81d27e21d5490764ea799e1913778b4e0f64a77ec3b56c",
+    "similarity": 0.967049,
+    "announcement": "The delivery fee is 630 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 600, expected 630",
+        "Dictate raw read 600, expected 630",
+        "Dictate finished read 600, expected 630",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      }
+    ],
+    "meaning": 0.06752075254917145,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-630-words",
+    "frame": "delivery",
+    "n": 630,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 630 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "7e88594de45536721099be388835291aa5b0a7355796d477f5b9fa9f186430f3",
+    "similarity": 0.93289,
+    "announcement": "The delivery fee is 630 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 630 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          630
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 630 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          630
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 630 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          630
+        ]
+      }
+    ],
+    "meaning": 0.9740062952041626,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-630-digits",
+    "frame": "deposit",
+    "n": 630,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 630 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "173af3fc0582dd95415024cb65820d7885142d820b64ed2988a572f01e2a512c",
+    "similarity": 0.971655,
+    "announcement": "Pay 630 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 600, expected 630",
+        "Dictate raw read 600, expected 630",
+        "Dictate finished read 600, expected 630",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      }
+    ],
+    "meaning": 0.06216002628207207,
+    "independent": "ಮುಂಗಡವಾಗಿ ಆರುನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-630-words",
+    "frame": "deposit",
+    "n": 630,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಆರುನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 630 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "7296c02ebaed440759f6356f482546b219145abae8668ef6488e0ca30895f40e",
+    "similarity": 0.940195,
+    "announcement": "Pay 630 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 630 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          630
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 630 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          630
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 630 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          630
+        ]
+      }
+    ],
+    "meaning": 0.9668548703193665,
+    "independent": "ಮುಂಗಡವಾಗಿ ಆರುನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-740-digits",
+    "frame": "delivery",
+    "n": 740,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "59593c0a75f5c28c79edabf126662cc61af3d3a7216bf3b2d962960afd4bd153",
+    "similarity": 1,
+    "announcement": "The delivery fee is 740 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          740
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          740
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          740
+        ]
+      }
+    ],
+    "meaning": 0.9734497666358948,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-740-words",
+    "frame": "delivery",
+    "n": 740,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "0acf25a0392101a845f24258f94745f37839c60a2ee77a33b1c36e78d090203e",
+    "similarity": 0.929006,
+    "announcement": "The delivery fee is 740 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          740
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          740
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 740 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          740
+        ]
+      }
+    ],
+    "meaning": 0.9734497666358948,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರ ನಲವ ರೂಪಾಯ ಆಿದೆ"
+  },
+  {
+    "id": "deposit-740-digits",
+    "frame": "deposit",
+    "n": 740,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "65fc79bd85ab209fd78060113b255a0991db76224de020c4b7c0ddfb2fc33490",
+    "similarity": 1,
+    "announcement": "Pay 740 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          740
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          740
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          740
+        ]
+      }
+    ],
+    "meaning": 0.970026433467865,
+    "independent": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-740-words",
+    "frame": "deposit",
+    "n": 740,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "13bcbe86f837311ad6e6562c5b33ca32a752dea4782eedc7df699d7f65f24f54",
+    "similarity": 0.931745,
+    "announcement": "Pay 740 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          740
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          740
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 740 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          740
+        ]
+      }
+    ],
+    "meaning": 0.970026433467865,
+    "independent": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-850-digits",
+    "frame": "delivery",
+    "n": 850,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 850 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "eab684c6fac04f22a01e1f13f4a011b762a0e0e53ba2a3038258becd8ce7f39a",
+    "similarity": 0.965695,
+    "announcement": "The delivery fee is 850 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 800, expected 850",
+        "Dictate raw read 800, expected 850",
+        "Dictate finished read 800, expected 850",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      }
+    ],
+    "meaning": 0.05026102438569069,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟುನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-850-words",
+    "frame": "delivery",
+    "n": 850,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 850 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "c3f87852a0e4c5edf0b424922e7e7a2716d03a5ae20434f58768efd4be358a75",
+    "similarity": 0.924176,
+    "announcement": "The delivery fee is 850 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 850 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          850
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 850 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          850
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 850 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          850
+        ]
+      }
+    ],
+    "meaning": 0.9754446148872375,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟು ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-850-digits",
+    "frame": "deposit",
+    "n": 850,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 850 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "11dd26fce2111c852e16cf81f75bb0aaff9095fcdfbf048a194c79b6928b4744",
+    "similarity": 0.971259,
+    "announcement": "Pay 850 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 800, expected 850",
+        "Dictate raw read 800, expected 850",
+        "Dictate finished read 800, expected 850",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      }
+    ],
+    "meaning": 0.09083940088748932,
+    "independent": "ಮುಂಗಡವಾಗಿ ಎಂಟುನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-850-words",
+    "frame": "deposit",
+    "n": 850,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಎಂಟುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 850 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "bc305da1a62d53b138feb5d09d2a08eabe9a5857a50a99f5346bad572ab47c6f",
+    "similarity": 0.92363,
+    "announcement": "Pay 850 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 850 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          850
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 850 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          850
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 850 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          850
+        ]
+      }
+    ],
+    "meaning": 0.9703419208526611,
+    "independent": "ಮುಂಗಡವಾಗಿ ಎಂಟುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-960-digits",
+    "frame": "delivery",
+    "n": 960,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 960 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 900 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "61b89d91397def00723409100c1f24e3c5620615a8bbe42f648780335af4b7cf",
+    "similarity": 0.949171,
+    "announcement": "The delivery fee is 960 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 900, expected 960",
+        "Dictate raw read 900, expected 960",
+        "Dictate finished read 900, expected 960",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 900 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          900
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 900 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          900
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 900 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          900
+        ]
+      }
+    ],
+    "meaning": 0.13389314711093903,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರು ರೂಪಾಯಿಯಾಗಿದೆ"
+  },
+  {
+    "id": "delivery-960-words",
+    "frame": "delivery",
+    "n": 960,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರ ಅರವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 960 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "740d4b3e119a2b9e6d99b61845067eb4656f169f47e960907f1caa82949e4ed7",
+    "similarity": 0.923343,
+    "announcement": "The delivery fee is 960 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 960 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          960
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 960 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          960
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 960 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          960
+        ]
+      }
+    ],
+    "meaning": 0.9734643697738647,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರ ಅರುವತ್ತು ರೂಪಾಯ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-960-digits",
+    "frame": "deposit",
+    "n": 960,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 960 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 900 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "5a066388f92d9d4325a8ed15bdc886574c972ddfad2024dee9f12600827c7cbe",
+    "similarity": 0.969645,
+    "announcement": "Pay 960 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 900, expected 960",
+        "Dictate raw read 900, expected 960",
+        "Dictate finished read 900, expected 960",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 900 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          900
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 900 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          900
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 900 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          900
+        ]
+      }
+    ],
+    "meaning": 0.162613645195961,
+    "independent": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-960-words",
+    "frame": "deposit",
+    "n": 960,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರ ಅರವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 960 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "ce97cc18155122bb58272b963972673d04405b34d5a31f2fd3e1b0bb9396c160",
+    "similarity": 0.918261,
+    "announcement": "Pay 960 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 960 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          960
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 960 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          960
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 960 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          960
+        ]
+      }
+    ],
+    "meaning": 0.9749544858932495,
+    "independent": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರ ಅರುವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-270-digits",
+    "frame": "delivery",
+    "n": 270,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 270 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "2407e761d13ff1603dd1a79e9af4d18c53fd0020d5c7042286c1515d09e56028",
+    "similarity": 0.946831,
+    "announcement": "The delivery fee is 270 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 200, expected 270",
+        "Dictate raw read 200, expected 270",
+        "Dictate finished read 200, expected 270",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          200
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          200
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          200
+        ]
+      }
+    ],
+    "meaning": 0.05502591282129288,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-270-words",
+    "frame": "delivery",
+    "n": 270,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 270 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "b92d39d50b3ca3af1dd03b765c9f9aeb06cf07c6e8947451da88cc801013e01f",
+    "similarity": 0.926641,
+    "announcement": "The delivery fee is 270 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 270 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          270
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 270 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          270
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 270 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          270
+        ]
+      }
+    ],
+    "meaning": 0.9744925498962402,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಇನ್ನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-270-digits",
+    "frame": "deposit",
+    "n": 270,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 270 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 200 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "833631d0b0b3b0caf8bdbf2ec524720e8985350f59652cbc652944133a6abc22",
+    "similarity": 0.952566,
+    "announcement": "Pay 270 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 200, expected 270",
+        "Dictate raw read 200, expected 270",
+        "Dictate finished read 200, expected 270",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 200 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          200
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 200 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          200
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 200 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          200
+        ]
+      }
+    ],
+    "meaning": 0.05936300382018089,
+    "independent": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-270-words",
+    "frame": "deposit",
+    "n": 270,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 270 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "8ca5eeebc8cd6fb2350565fa84c8ab00639e6f9ea155e439bb3d55c4e591a09b",
+    "similarity": 0.927991,
+    "announcement": "Pay 270 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 270 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          270
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 270 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          270
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 270 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          270
+        ]
+      }
+    ],
+    "meaning": 0.9704480171203613,
+    "independent": "ಮುಂಗಡವಾಗಿ ಇನ್ನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-380-digits",
+    "frame": "delivery",
+    "n": 380,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "108759a5e8c8417b35aad0518d88a932b0be8fb5b54a349b5d512a560b2ec1e9",
+    "similarity": 0.985689,
+    "announcement": "The delivery fee is 380 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          380
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          380
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          380
+        ]
+      }
+    ],
+    "meaning": 0.9695813059806824,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರೆಂಬತ್ತು ರೂಪಾಯಿಯಾಗಿದೆ"
+  },
+  {
+    "id": "delivery-380-words",
+    "frame": "delivery",
+    "n": 380,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "a41dee15cd3c53a9929530b6365759cf3f680f9a23abcd4c1fb5fdbfe5bdf1b8",
+    "similarity": 0.916161,
+    "announcement": "The delivery fee is 380 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          380
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          380
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 380 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          380
+        ]
+      }
+    ],
+    "meaning": 0.9731215834617615,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-380-digits",
+    "frame": "deposit",
+    "n": 380,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "8ba222234f95aeab8cf7f28d60eb5607807a8cf816484fb52ad7b351ad9ab893",
+    "similarity": 1,
+    "announcement": "Pay 380 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          380
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          380
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          380
+        ]
+      }
+    ],
+    "meaning": 0.9712013602256775,
+    "independent": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರೆಭತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-380-words",
+    "frame": "deposit",
+    "n": 380,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "4b7c9bb4bcde247115c61eb8c3ee051bf3cc8af1687ac52e31ceeb819afc3f56",
+    "similarity": 0.929044,
+    "announcement": "Pay 380 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          380
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          380
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 380 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          380
+        ]
+      }
+    ],
+    "meaning": 0.9712013602256775,
+    "independent": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-490-digits",
+    "frame": "delivery",
+    "n": 490,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 490 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "9f40095dc60150299db0328647fbe3939bd56c32f8b31814471d645a9ed89c62",
+    "similarity": 0.952993,
+    "announcement": "The delivery fee is 490 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 400, expected 490",
+        "Dictate raw read 400, expected 490",
+        "Dictate finished read 400, expected 490",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      }
+    ],
+    "meaning": 0.04807283729314804,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-490-words",
+    "frame": "delivery",
+    "n": 490,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 490 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "01cca5b2c235420aa6beaaef5466e6abb49f997a21c1b232da7730d6c3b01d22",
+    "similarity": 0.916254,
+    "announcement": "The delivery fee is 490 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 490 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          490
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 490 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          490
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 490 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          490
+        ]
+      }
+    ],
+    "meaning": 0.9750292897224426,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ನಾಾನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-490-digits",
+    "frame": "deposit",
+    "n": 490,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 490 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "fc4aa6d51d2540aebf6b2b8cd17903346fa7f69674ce9668d2c50d7a34c20744",
+    "similarity": 0.966749,
+    "announcement": "Pay 490 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 400, expected 490",
+        "Dictate raw read 400, expected 490",
+        "Dictate finished read 400, expected 490",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      }
+    ],
+    "meaning": 0.09309148788452148,
+    "independent": "ಮುಂಗಡವಾಗಿ ನಾನ್ನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-490-words",
+    "frame": "deposit",
+    "n": 490,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ನಾನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 490 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "085107c30928f46653bca793e8ba8d1bacc3c8fdf764aa617b115059306560e3",
+    "similarity": 0.928962,
+    "announcement": "Pay 490 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 490 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          490
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 490 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          490
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 490 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          490
+        ]
+      }
+    ],
+    "meaning": 0.9741635322570801,
+    "independent": "ಮುಂಗಡವಾಗಿ ನಾನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-610-digits",
+    "frame": "delivery",
+    "n": 610,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 610 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "4bdab432a9f2438862e4de570878094a1c70f6c2d4788405a0cf501abbde266f",
+    "similarity": 0.977127,
+    "announcement": "The delivery fee is 610 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 600, expected 610",
+        "Dictate raw read 600, expected 610",
+        "Dictate finished read 600, expected 610",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      }
+    ],
+    "meaning": 0.117645762860775,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-610-words",
+    "frame": "delivery",
+    "n": 610,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರ ಹತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 610 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "753a51b9d34407ee2573083fbf24630aad8378d6ce9677e59900e4a36e80a920",
+    "similarity": 0.941989,
+    "announcement": "The delivery fee is 610 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 610 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          610
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 610 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          610
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 610 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          610
+        ]
+      }
+    ],
+    "meaning": 0.9737817645072937,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರ ಹತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-610-digits",
+    "frame": "deposit",
+    "n": 610,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 610 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "0a2b8fae5bea2f7f9f4af9552a96d18565105513017b7ff663bfcd59ff987331",
+    "similarity": 0.976153,
+    "announcement": "Pay 610 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 600, expected 610",
+        "Dictate raw read 600, expected 610",
+        "Dictate finished read 600, expected 610",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      }
+    ],
+    "meaning": 0.1000862866640091,
+    "independent": "ಮುಂಗಡವಾಗಿ ಆರುನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-610-words",
+    "frame": "deposit",
+    "n": 610,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಆರುನೂರ ಹತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 610 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "6830bdcf963bc7ede7bc00d1e2a88cf9821d65c19c818917641a698ca2989d6f",
+    "similarity": 0.944181,
+    "announcement": "Pay 610 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 610 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          610
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 610 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          610
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 610 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          610
+        ]
+      }
+    ],
+    "meaning": 0.9717639088630676,
+    "independent": "ಮುಂಗಡವಾಗಿ ಆರುನೂರ ಹತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-720-digits",
+    "frame": "delivery",
+    "n": 720,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 720 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "ec84588d486a17b859e785cc256b6bd0d3063a4133d698e3d90d1eb5d262301c",
+    "similarity": 0.967331,
+    "announcement": "The delivery fee is 720 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 700, expected 720",
+        "Dictate raw read 700, expected 720",
+        "Dictate finished read 700, expected 720",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          700
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          700
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          700
+        ]
+      }
+    ],
+    "meaning": 0.09979530423879623,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-720-words",
+    "frame": "delivery",
+    "n": 720,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 720 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "09ea4c62a4ed0d9677265414bdeafbf78c69142d299dee0e0b34570e631ae261",
+    "similarity": 0.936792,
+    "announcement": "The delivery fee is 720 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 720 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          720
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 720 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          720
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 720 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          720
+        ]
+      }
+    ],
+    "meaning": 0.9688137769699097,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಏಳುನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-720-digits",
+    "frame": "deposit",
+    "n": 720,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 720 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 700 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "9ac511f1ad487ae6849cffafef413366214216126bb9442b4fd3faad1e533edf",
+    "similarity": 0.971625,
+    "announcement": "Pay 720 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 700, expected 720",
+        "Dictate raw read 700, expected 720",
+        "Dictate finished read 700, expected 720",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 700 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          700
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 700 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          700
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 700 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          700
+        ]
+      }
+    ],
+    "meaning": 0.130870059132576,
+    "independent": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-720-words",
+    "frame": "deposit",
+    "n": 720,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 720 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "938796b34386fb3b9513911113b79e0b1a653a7edcbc92954adc1534a57b09ad",
+    "similarity": 0.937607,
+    "announcement": "Pay 720 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 720 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          720
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 720 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          720
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 720 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          720
+        ]
+      }
+    ],
+    "meaning": 0.9695651531219482,
+    "independent": "ಮುಂಗಡವಾಗಿ ಏಳುನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-830-digits",
+    "frame": "delivery",
+    "n": 830,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 830 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "23371bdda6971da6b34debe12b0a24deb1c8bb0fe5f885c8aa374c2f6ac87ef7",
+    "similarity": 0.971472,
+    "announcement": "The delivery fee is 830 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 800, expected 830",
+        "Dictate raw read 800, expected 830",
+        "Dictate finished read 800, expected 830",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 800 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          800
+        ]
+      }
+    ],
+    "meaning": 0.1262338012456894,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟುನೂರು ರೂಪಾಯ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-830-words",
+    "frame": "delivery",
+    "n": 830,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟುನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 830 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "874be151090f1faec083969c5d5bc7f8bb44092e987f6c6d212d3eea22d56dae",
+    "similarity": 0.931037,
+    "announcement": "The delivery fee is 830 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 830 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          830
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 830 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          830
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 830 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          830
+        ]
+      }
+    ],
+    "meaning": 0.9746701717376709,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಎಂಟುನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-830-digits",
+    "frame": "deposit",
+    "n": 830,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 830 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "43d545dabf30abb6ca159d9dd3c99d7defd3fd3b22466b022cd3d069df93e8c6",
+    "similarity": 0.974777,
+    "announcement": "Pay 830 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 800, expected 830",
+        "Dictate raw read 800, expected 830",
+        "Dictate finished read 800, expected 830",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 800 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          800
+        ]
+      }
+    ],
+    "meaning": 0.0760992169380188,
+    "independent": "ಮುಂಗಡವಾಗಿ ಎಂಟು ನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-830-words",
+    "frame": "deposit",
+    "n": 830,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಎಂಟುನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 830 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "8b3b8ae8b4a6f424e8e87b15047ee9f9dd61c2956b3fb456f6fd5d3fb35257c8",
+    "similarity": 0.932442,
+    "announcement": "Pay 830 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 830 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          830
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 830 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          830
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 830 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          830
+        ]
+      }
+    ],
+    "meaning": 0.9715213775634766,
+    "independent": "ಮುಂಗಡವಾಗಿ ಎಂಟು ನೂರ ಮೂವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-940-digits",
+    "frame": "delivery",
+    "n": 940,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "97bfb3ebd21d10cefb03218eb7c9ad4b37e6128117677001741948d43322d2bf",
+    "similarity": 0.987096,
+    "announcement": "The delivery fee is 940 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          940
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          940
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          940
+        ]
+      }
+    ],
+    "meaning": 0.9651976227760315,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರ ನಲವತ್ತು ರೂಪಾಯಿಯಿದೆ"
+  },
+  {
+    "id": "delivery-940-words",
+    "frame": "delivery",
+    "n": 940,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "c3aed16af900ff29de9f2a31c63502263bd91d580d4f319479d361d8d2cfef90",
+    "similarity": 0.919781,
+    "announcement": "The delivery fee is 940 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          940
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          940
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 940 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          940
+        ]
+      }
+    ],
+    "meaning": 0.9655490517616272,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಒಂಬೈನೂರ ನಲವತ್ತು ರೂಪಾಯ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-940-digits",
+    "frame": "deposit",
+    "n": 940,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "4b6f7f6e11b8f12550f6feb2b5662e5eede8f912c85e1f67a33e50b8700c9fd3",
+    "similarity": 1,
+    "announcement": "Pay 940 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          940
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          940
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          940
+        ]
+      }
+    ],
+    "meaning": 0.9633336067199707,
+    "independent": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-940-words",
+    "frame": "deposit",
+    "n": 940,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "1a038d85249c6f4d4e0c22774ca909403df905424768e533a7fcf2d71f8ea3e4",
+    "similarity": 0.923356,
+    "announcement": "Pay 940 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          940
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          940
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 940 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          940
+        ]
+      }
+    ],
+    "meaning": 0.9633336067199707,
+    "independent": "ಮುಂಗಡವಾಗಿ ಒಂಬೈನೂರ ನಲವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-550-digits",
+    "frame": "delivery",
+    "n": 550,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 550 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "80a7968747ec91a3eabc8d6bc1aca441841d6db00fcfaf0cd8f635d507d17800",
+    "similarity": 0.965333,
+    "announcement": "The delivery fee is 550 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 500, expected 550",
+        "Dictate raw read 500, expected 550",
+        "Dictate finished read 500, expected 550",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          500
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          500
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 500 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          500
+        ]
+      }
+    ],
+    "meaning": 0.10690383613109589,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-550-words",
+    "frame": "delivery",
+    "n": 550,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 550 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "1752cb929fc9f17f5f5e65c61fa14844133dcfbfcc7b8a0856b2f660a75f8277",
+    "similarity": 0.940256,
+    "announcement": "The delivery fee is 550 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 550 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          550
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 550 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          550
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 550 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          550
+        ]
+      }
+    ],
+    "meaning": 0.9715259671211243,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-550-digits",
+    "frame": "deposit",
+    "n": 550,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 550 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 500 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "b05b770f763852137f0ca79b0ecbbcdf25a166b9fece994b690f4806c51de2d0",
+    "similarity": 0.972248,
+    "announcement": "Pay 550 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 500, expected 550",
+        "Dictate raw read 500, expected 550",
+        "Dictate finished read 500, expected 550",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 500 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          500
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 500 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          500
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 500 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          500
+        ]
+      }
+    ],
+    "meaning": 0.09327588230371475,
+    "independent": "ಮುಂಗಡವಾಗಿ ಐನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-550-words",
+    "frame": "deposit",
+    "n": 550,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಐನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 550 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "9e0df893a63627789e3de29ac2e4574fc830af0fa7ceadc163e787e715353241",
+    "similarity": 0.942509,
+    "announcement": "Pay 550 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 550 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          550
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 550 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          550
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 550 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          550
+        ]
+      }
+    ],
+    "meaning": 0.9676020741462708,
+    "independent": "ಮುಂಗಡವಾಗಿ ಐನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-360-digits",
+    "frame": "delivery",
+    "n": 360,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 360 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "348be3c540d7eca81800a753955dd00789fff28e67073fedc9604b4670203cbe",
+    "similarity": 0.952407,
+    "announcement": "The delivery fee is 360 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 300, expected 360",
+        "Dictate raw read 300, expected 360",
+        "Dictate finished read 300, expected 360",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          300
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          300
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          300
+        ]
+      }
+    ],
+    "meaning": 0.0393846221268177,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-360-words",
+    "frame": "delivery",
+    "n": 360,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರ ಅರವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 360 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "0f1f834dcaaf5b0cda8e6b09c4904a91b062e3e7987a155ae2963a1fc251f596",
+    "similarity": 0.915083,
+    "announcement": "The delivery fee is 360 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 360 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          360
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 360 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          360
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 360 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          360
+        ]
+      }
+    ],
+    "meaning": 0.9745133519172668,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಮುನ್ನೂರ ಅರುವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-360-digits",
+    "frame": "deposit",
+    "n": 360,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 360 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 300 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "c3d8f50dd2facd86eee3d5c66697ec9c60f4a8297f14293578bcd40b730f9886",
+    "similarity": 0.959768,
+    "announcement": "Pay 360 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 300, expected 360",
+        "Dictate raw read 300, expected 360",
+        "Dictate finished read 300, expected 360",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 300 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          300
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 300 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          300
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 300 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          300
+        ]
+      }
+    ],
+    "meaning": 0.05765970051288605,
+    "independent": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-360-words",
+    "frame": "deposit",
+    "n": 360,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರ ಅರವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 360 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "b6c09a4e0f02743f2d03121bfdb55ed92e878340ee4c68d6edf1eee34a4e9084",
+    "similarity": 0.926292,
+    "announcement": "Pay 360 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 360 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          360
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 360 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          360
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 360 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          360
+        ]
+      }
+    ],
+    "meaning": 0.9747325778007507,
+    "independent": "ಮುಂಗಡವಾಗಿ ಮುನ್ನೂರ ಅರರುವತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-470-digits",
+    "frame": "delivery",
+    "n": 470,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 470 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "9cbe4b0eaf19851efb0292f3fd4f8794038cbb3283812a03467135ee9d9990a0",
+    "similarity": 0.950654,
+    "announcement": "The delivery fee is 470 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 400, expected 470",
+        "Dictate raw read 400, expected 470",
+        "Dictate finished read 400, expected 470",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          400
+        ]
+      }
+    ],
+    "meaning": 0.035678815096616745,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-470-words",
+    "frame": "delivery",
+    "n": 470,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ನಾನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 470 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "7b0d7526d3fbca898b4375d0929f35de7c37f0b68b3c5e9aae5217faa4f03f6a",
+    "similarity": 0.915041,
+    "announcement": "The delivery fee is 470 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 470 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          470
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 470 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          470
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 470 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          470
+        ]
+      }
+    ],
+    "meaning": 0.9731798768043518,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ನಾಾನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-470-digits",
+    "frame": "deposit",
+    "n": 470,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 470 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "30bbe73d1bf5b86de0c6cd45d343babaa20c37a4b837f3602c47c235fbcc594c",
+    "similarity": 0.959886,
+    "announcement": "Pay 470 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 400, expected 470",
+        "Dictate raw read 400, expected 470",
+        "Dictate finished read 400, expected 470",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 400 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          400
+        ]
+      }
+    ],
+    "meaning": 0.05631454661488533,
+    "independent": "ಮುಂಗಡವಾಗಿ ನಾನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-470-words",
+    "frame": "deposit",
+    "n": 470,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ನಾನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 470 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "5e88c8099e48cb479f7101db44a99b2b3374bac3c062214cc9940086993669ab",
+    "similarity": 0.922776,
+    "announcement": "Pay 470 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 470 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          470
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 470 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          470
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 470 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          470
+        ]
+      }
+    ],
+    "meaning": 0.9473418593406677,
+    "independent": "ಮುಂಗಡವಾಗಿ ನಾನೂರ ಎಪ್ಪತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-580-digits",
+    "frame": "delivery",
+    "n": 580,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "e1870bb0495397140c1788b971340f13ee81b4a76533d9cf323faeda5cf2d50e",
+    "similarity": 0.985949,
+    "announcement": "The delivery fee is 580 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          580
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          580
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿಯಾಗಿದೆ.",
+        "numbers": [
+          580
+        ]
+      }
+    ],
+    "meaning": 0.9659954905509949,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರೆಂಬತ್ತು ರೂಪಾಯಿಯಗಿದೆ"
+  },
+  {
+    "id": "delivery-580-words",
+    "frame": "delivery",
+    "n": 580,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "c9b76d1cf6715d689ba1ba4a291e6edfe0e7dbcc939901446fea6a98ccfbd0c3",
+    "similarity": 0.928177,
+    "announcement": "The delivery fee is 580 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          580
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          580
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 580 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          580
+        ]
+      }
+    ],
+    "meaning": 0.9760996103286743,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಐನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-580-digits",
+    "frame": "deposit",
+    "n": 580,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "09f1402f2ee25f65d09d74910d0b89adb82da6c4505a2b0da8fdec0c596f294e",
+    "similarity": 1,
+    "announcement": "Pay 580 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          580
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          580
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          580
+        ]
+      }
+    ],
+    "meaning": 0.9644231796264648,
+    "independent": "ಮುಂಗಡವಾಗಿ ಐನೂರೆಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-580-words",
+    "frame": "deposit",
+    "n": 580,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಐನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "7dfafef5d87eab9c1f51836178f66230f9cd5566142799869027d49d893f2029",
+    "similarity": 0.918646,
+    "announcement": "Pay 580 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          580
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          580
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 580 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          580
+        ]
+      }
+    ],
+    "meaning": 0.9644231796264648,
+    "independent": "ಮುಂಗಡವಾಗಿ ಐನೂರ ಎಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "delivery-690-digits",
+    "frame": "delivery",
+    "n": 690,
+    "form": "digits",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ 690 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "864be41a493a00235c1ab3a120777210c7184ed9565e98db34b43ad1ab545be7",
+    "similarity": 0.963636,
+    "announcement": "The delivery fee is 690 rupees.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 600, expected 690",
+        "Dictate raw read 600, expected 690",
+        "Dictate finished read 600, expected 690",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 600 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          600
+        ]
+      }
+    ],
+    "meaning": 0.03689857944846153,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "delivery-690-words",
+    "frame": "delivery",
+    "n": 690,
+    "form": "words",
+    "script": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ವಿತರಣಾ ಶುಲ್ಕ 690 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "207026f1816ca046f10a2b60044104d24f923c861199e895017c6e8d19cf72be",
+    "similarity": 0.919183,
+    "announcement": "The delivery fee is 690 rupees.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 690 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          690
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 690 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          690
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ವಿತರಣಾ ಶುಲ್ಕ 690 ರೂಪಾಯಿ ಆಗಿದೆ.",
+        "numbers": [
+          690
+        ]
+      }
+    ],
+    "meaning": 0.9740877747535706,
+    "independent": "ವಿತರಣಾ ಶುಲ್ಕ ಆರುನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "deposit-690-digits",
+    "frame": "deposit",
+    "n": 690,
+    "form": "digits",
+    "script": "ಮುಂಗಡವಾಗಿ 690 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "b5d8faf61b6cb8d613f5ba5a0a044edd20a04069265bbc2bf5c0b2748738772e",
+    "similarity": 0.969618,
+    "announcement": "Pay 690 rupees in advance.",
+    "verdict": {
+      "pass": false,
+      "reasons": [
+        "Saaras read 600, expected 690",
+        "Dictate raw read 600, expected 690",
+        "Dictate finished read 600, expected 690",
+        "Sarvam Prism meaning check failed"
+      ]
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 600 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          600
+        ]
+      }
+    ],
+    "meaning": 0.07772741466760635,
+    "independent": "ಮುಂಗಡವಾಗಿ ಆರುನೂರು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  },
+  {
+    "id": "deposit-690-words",
+    "frame": "deposit",
+    "n": 690,
+    "form": "words",
+    "script": "ಮುಂಗಡವಾಗಿ ಆರುನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "heard": "ಮುಂಗಡವಾಗಿ 690 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+    "sha256": "603d84630ade4f497fea998bfb9209e218af72ee8079a7e0679e72060731f29c",
+    "similarity": 0.923733,
+    "announcement": "Pay 690 rupees in advance.",
+    "verdict": {
+      "pass": true,
+      "reasons": []
+    },
+    "readings": [
+      {
+        "label": "Saaras",
+        "text": "ಮುಂಗಡವಾಗಿ 690 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          690
+        ]
+      },
+      {
+        "label": "Dictate raw",
+        "text": "ಮುಂಗಡವಾಗಿ 690 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          690
+        ]
+      },
+      {
+        "label": "Dictate finished",
+        "text": "ಮುಂಗಡವಾಗಿ 690 ರೂಪಾಯಿ ಪಾವತಿಸಿ.",
+        "numbers": [
+          690
+        ]
+      }
+    ],
+    "meaning": 0.9725416898727417,
+    "independent": "ಮುಂಗಡವಾಗಿ ಆರುನೂರ ತೊಂಬತ್ತು ರೂಪಾಯಿ ಪಾವತಿಸಿ"
+  }
+]

@@ -1,10 +1,15 @@
 # Pakka Takes
 
+**[Start here · Would you play this price?](https://moksha-hub.github.io/pakka-takes/check/transfer.html)** · [15-second recording](https://moksha-hub.github.io/pakka-takes/checkpoint.mp4) · [Experiment and limits](TRIAL.md)
+
+I built Pakka to catch incorrect amounts before a customer hears them. In a Kannada delivery message, ₹610 came back as ₹600 despite 0.977 text similarity. Try **Apply Pakka rewrite**, then inspect the transcripts. In 54 paired scenarios from 27 new amounts, automated audio checks passed 12 digit scripts and 54 selectively rewritten or preserved scripts. Spelling everything also passed 54. Native listening is pending.
+
+
 **Beta Testers · [Compare 80 matched prompts](https://moksha-hub.github.io/pakka-takes/check/pairs.html)** · No key needed. Start with the Kannada ticket. Compare the first take with the retry, then select either one-sided hold to inspect how the number reader can fail. [Reproduce the counts](check/tests/pairs.test.js) with `node --test check/tests/pairs.test.js`.
 
 [Kannada regression lab](https://moksha-hub.github.io/pakka-takes/check/evidence.html) · [Latest walkthrough](https://moksha-hub.github.io/pakka-takes/kannada.mp4) · [Reproduction, baseline comparison and limitations](REVIEW.md)
 
-Two recognizers returned 100 for six Kannada ticket recordings scripted as 150. Both returned 150 on six corresponding word-based retries. Native listening is pending. The live checker now spells six supported Kannada rupee amounts before synthesis and holds a failed rewrite for review. The separate offline recognizer is used in the regression study only.
+Two recognizers returned 100 for six Kannada ticket recordings scripted as 150. Both returned 150 on six corresponding word-based retries. Native listening is pending. The live checker now spells selected Kannada rupee amounts before synthesis and holds a failed rewrite for review. The separate offline recognizer is used in the regression study only.
 
 **Check that spoken audio says the right number before it plays.**
 

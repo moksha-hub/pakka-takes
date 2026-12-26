@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pakka Takes · Before playback</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:20px 5% 60px;max-width:1150px;background:#f6f6ef;color:#123c34;font:17px/1.45 system-ui}nav,header,.line,.grid{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}a{color:#006451;font-weight:600}nav{border-bottom:1px solid #acc5b9;padding-bottom:13px}h1{font: bold clamp(34px,4vw,52px)/1.1 Georgia;margin:24px 0 10px}p{margin:10px 0 20px}select,button{font:inherit;padding:10px 14px;border:1px solid #88a699;border-radius:8px;background:white;color:inherit;cursor:pointer}button{background:#134b3f;color:white;font-weight:600}article{padding:22px;background:white;border:1px solid #c7d9ce;border-radius:14px;margin:16px 0}strong{font-size:22px}#decision{padding:6px 13px;border-radius:6px;color:#87390b;background:#ffdec2}#decision.ok{background:#c8f4d7;color:#08543f}.grid{margin:16px 0;align-items:stretch}.grid div{flex:1 1 145px;background:#f3f6f3;padding:13px;border-radius:8px}b{display:block;font-size:31px}small{color:#48665e}#script{font-size:20px;margin:12px 0}#reason{margin:4px 0 16px;font-weight:600}details{margin:15px 0 0;cursor:pointer}h2{font: bold 26px Georgia;margin-bottom:5px}#totals{border-left:4px solid #e89152;padding-left:14px}footer{margin:25px 0}label{display:flex;align-items:center;gap:8px}summary{font-weight:600}
+</style>
+<nav><strong>◖◗ Pakka Takes</strong><a href="./">Live checker</a><a href="pairs.html">Model comparison</a><a href="https://github.com/moksha-hub/pakka-takes/blob/main/TRIAL.md">Study & code</a></nav>
+<h1>Would you play this price?</h1>
+<p>Kannada · Sarvam’s latest TTS model · Replay of 108 API recordings, no audio shared</p>
+<header><label>Message <select id="frame"><option value="delivery">Delivery fee</option><option value="deposit">Advance payment</option></select></label><label>Amount <select id="amount"></select></label><button id="rewrite">Apply Pakka rewrite</button></header>
+<article aria-live="polite">
+<div class="line"><strong id="source">Loading measurements…</strong><strong id="decision"></strong></div>
+<div id="script" lang="kn"></div>
+<div class="grid"><div>Expected<b id="expected"></b></div><div>Saaras<b id="heard"></b></div><div>Dictate final<b id="final"></b></div><div>Text cosine<b id="sim"></b></div></div>
+<div id="reason"></div>
+<small id="explain"></small>
+<details><summary>Inspect transcripts and checks</summary><div id="trace"></div></details>
+</article>
+<h2>Does the fix transfer to new amounts?</h2>
+<p id="totals"></p>
+<p>27 new amounts, two templates, one voice. The rule spells risky tens before speech and leaves endings 40 and 80 alone. These are automated checks on fixed Kannada scripts. Native listening is pending. The live checker also requires translation checks.</p>
+<footer><a href="transfer.json">Download results</a> · <a href="evidence.html">Earlier experiments</a> · <a href="../relay.html">Try a ticket swap</a></footer>
+<script type="module" src="transfer.js"></script></html>
