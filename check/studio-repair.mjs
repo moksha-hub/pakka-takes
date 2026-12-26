@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import {createClient} from './sarvam.js';
+import {words} from './trial-plan.js';
+const key=process.env.SARVAM_API_KEY,model=process.env.TTS_MODEL;
+if(!key||!model||!process.argv.includes('--send'))throw Error('Requires --send, model and key');
+const client=createClient({key,model});
+const row=JSON.parse(fs.readFileSync('check/studio.json')).find(x=>x.code==='kn-IN');
+const caption=row.stages[0].text;
+if(!/ಡೆಲಿವರಿ ಫೀ 610 ರೂಪಾಯಿ.*ಅಡ್ವಾನ್ಸ್ ಪೇಮೆಂಟ್ 650 ರೂಪಾಯಿ/u.test(caption)||caption.match(/\p{Nd}+/gu).length!==2)throw Error('Unexpected input');
+const control=process.argv.includes("--digits");
+const script=control?caption:caption.replace(/\d+/g,n=>words(Number(n)));
+const wav=await client.speak(script,row.code);
+fs.writeFileSync(control?'private/studio/control.wav':'private/studio/repair.wav',new Uint8Array(await wav.arrayBuffer()));
+const heard=await client.transcribe(wav,row.code),dictate=await client.dictate(wav,row.code);
+fs.writeFileSync(control?'check/studio-control.json':'check/studio-repair.json',JSON.stringify({script,heard,dictate},null,2));

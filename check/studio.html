@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pakka Takes · Two prices, two checks</title>
+<style>
+*{box-sizing:border-box}body{max-width:960px;margin:auto;padding:22px 5% 60px;background:#f8f8f0;font:16px/1.5 system-ui;color:#133b32}
+header,nav,.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}header{padding-bottom:14px;border-bottom:1px solid #b5c9bd}a{color:#086851;font-weight:650}h1,h2{font:bold clamp(32px,4vw,48px)/1.12 Georgia;margin:25px 0 12px}h2{font-size:25px}p{max-width:76ch;margin:10px 0 16px}select,button{max-width:100%;font:inherit;border-radius:8px;border:1px solid #8cb4a3;padding:10px;color:inherit;background:white;cursor:pointer}button{background:#114639;color:white}
+article{margin:15px 0;padding:20px;background:white;border:1px solid #c0d4cb;border-radius:14px}strong{font-size:20px}b{color:#934020}.ok{color:#006247}.row{padding:10px 0;border-top:1px solid #e0e7df}summary{cursor:pointer}small{color:#50685e}#role{font-size:20px}#test{width:100%}#note{background:#e6f0e9;padding:12px}details p{overflow-wrap:anywhere}
+</style>
+<header><strong>◖◗ Pakka Takes</strong><a href="transfer.html">108-clip trial</a><a href="collisions.html">Price collisions</a><a href="./">Live checker</a><a href="https://github.com/moksha-hub/pakka-takes/blob/main/STUDIO.md">Methods</a></header>
+<h1>Right subtitles. Wrong prices?</h1>
+<p>Delivery fee <strong>₹610</strong> · Advance <strong>₹650</strong></p>
+<p>Content Studio dubbed one English reminder into three languages. Compare the captions with the speech readings, then try a Kannada resynthesis with number words.</p>
+<nav><select id="lang" aria-label="Recording"><option value="kn-IN">Kannada · Studio dub</option><option value="control">Kannada · digit control</option><option value="repair">Kannada · word repair</option><option value="hi-IN">Hindi · Studio dub</option><option value="te-IN">Telugu · Studio dub</option></select><button id="flip">Try word repair</button></nav>
+<article aria-live="polite" id="result">Loading readings…</article>
+<small>Recorded API outputs. PASS checks the ordered figures only. A changed transcript can reflect synthesis or recognition. Native listening is pending.</small>
+<h2>What if the labels swap?</h2>
+<p>Cowork proposed four test cases for the private Pakka Fee Check draft in Voice Agents. This English rule checks each label against the invoice. Try the reordered example.</p>
+<select id="test" aria-label="Challenge"></select>
+<article aria-live="polite"><p id="role"></p><div id="note"></div></article>
+<small>These are isolated text tests. A template outside the supported grammar goes to review. No customer was called.</small>
+<script type="module">
+import {exercises,verifyRoles} from './roles.js';
+import {numbersIn} from './numbers.js';
+const $=id=>document.getElementById(id);
+function add(el,tag,t){const x=document.createElement(tag);x.textContent=t;el.append(x);return x}
+const exact=v=>Array.isArray(v)&&v.length===2&&v[0]===610&&v[1]===650;
+for(const [, ,name] of exercises)$('test').add(new Option(name));
+function challenge(){
+ const [s]=exercises[$('test').selectedIndex];
+ $('role').textContent=s;
+ $('note').textContent='Number order · '+(exact(numbersIn(s))?'PASS':'HOLD')+'    /    Label check · '+(verifyRoles(s)?'PASS':'HOLD');
+}
+$('test').onchange=challenge;challenge();
+try{
+ const [rows,control,repair]=await Promise.all(['studio','studio-control','studio-repair'].map(x=>fetch(x+'.json').then(r=>r.json())));
+ function render(){
+ const key=$('lang').value,r=rows.find(x=>x.code===key),take=key==='repair'?repair:control;
+ const readings=r?r.stages.map(x=>[x.text,x.values]):[[take.script,[610,650]],[take.heard,numbersIn(take.heard)],[take.dictate.finished,numbersIn(take.dictate.finished)]];
+ const pass=readings.every(x=>exact(x[1]))&&!(r?r.degraded:take.dictate.degraded);
+ const box=$('result');box.replaceChildren();
+ const title=add(box,'b',pass?'PASS · figures match':key==='te-IN'?'HOLD · caption reader also counted “two”':'HOLD · two prices returned as one');
+ if(pass)title.className='ok';
+ add(box,'p',r?'Content Studio · preset voice':'Sarvam’s latest TTS model · matched voice and settings');
+ const details=document.createElement('details');add(details,'summary','View original text and transcripts');
+ readings.forEach(([text,v],i)=>{
+  const line=add(box,'div','');line.className='row';
+  const label=[r?'Subtitle extraction':'Script intent','Saaras','Dictate'][i];
+  add(line,'span',label);add(line,'strong',v?.join('   /   ')||'Unclear');
+  add(details,'p',label+' · '+text)
+ });
+ box.append(details);$('flip').textContent=key==='repair'?'Compare digit control':'Try word repair';
+ }
+ $('lang').onchange=render;
+ $('flip').onclick=()=>{$('lang').value=$('lang').value==='repair'?'control':'repair';render()};render();
+}catch{$('result').textContent='Results unavailable. Reload to retry.'}
+</script></html>

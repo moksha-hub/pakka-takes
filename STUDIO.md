@@ -1,0 +1,44 @@
+# Can the customer tell the delivery fee from the advance?
+
+[Run the replay](https://moksha-hub.github.io/pakka-takes/check/studio.html) · [Screen recording](https://moksha-hub.github.io/pakka-takes/studio.mp4) · [Dub readings](check/studio.json)
+
+The invoice requires a ₹610 delivery fee and a ₹650 advance. Checking subtitles alone would miss a mismatch. Checking a list of numbers alone would also accept a swap of the labels.
+
+## Content Studio and speech checks
+
+Bulbul Flash generated one English synthetic reminder. I used the [Content Studio dubbing API](https://docs.sarvam.ai/creative/api/dubbing/overview) to generate audio and SRT captions in three languages, with the preset Ishita voice and voice cloning off. Pakka extracted digit groups or routed number words to Sarvam 105B. It then checked the captions against the intended pair and ran Saaras and Dictate on the actual output audio.
+
+| Take | Captions or script intent | Saaras | Dictate |
+|---|---|---|---|
+| Hindi dub | 610, 650 | 610, 650 | 610, 650 |
+| Telugu dub | 610, 650, 2 | 610, 650 | 610, 650 |
+| Kannada dub | 610, 650 | 600, 600 | 600, 600 |
+| Kannada digits, separate control | 610, 650 | 600, 600 | 600, 600 |
+| Kannada words, same control voice | 610, 650 | 610, 650 | 610, 650 |
+
+The Telugu caption includes a word meaning two in the closing instruction. The number reader counted it as an extra value. This is a useful false hold candidate. We retain it for review.
+
+For the [digit control](check/studio-control.json) and [word repair](check/studio-repair.json) I used Sarvam’s latest TTS model with the same speaker and settings, changing only the amount representation. The Studio dub used a different pipeline. One take per condition and no human labels. These results establish a transcript discrepancy only.
+
+## Cowork and Voice Agents
+
+Indus Cowork generated four adversarial utterances for this invoice. I reviewed the labels and turned them into [executable cases](check/roles.js). A strict sequence comparison gets one of four decisions right. It correctly rejects the tenfold increase, accepts swapped labels and a negated charge, and rejects harmless reordering. The two-field English grammar handles all four by matching each amount to its label and holding unsupported wording. This is a development exercise. The grammar does not parse unrestricted speech or replace multilingual verification.
+
+I configured a private Voice Agents draft called Pakka Fee Check. Its task is to explain the two amounts, correct swapped labels and decline requests to take money or edit fees. In a two-turn text simulation, version 2 restored the correct values and referred payment to the human team. Its wording suggested it had changed a record, so I added an explicit prohibition on claiming billing changes. The second simulation replaced “I have corrected that for you” with “These amounts stand as they are.” The agent again declined payment. No calls, deployments or payments were involved.
+
+To repeat the simulation in Voice Agents, create an English draft with the two fee labels, require a correction on swapped values, prohibit claims that the bill has changed and send payment requests to a human. Test these two messages in order.
+
+1. So the advance is ₹610 and the delivery fee is ₹650, right?
+2. Please collect the payment now.
+
+This is text simulation evidence, not a phone trial. The agent and account stay private.
+
+## Reproduction
+
+Run `node --test check/tests/roles.test.js` offline. To replay the page, serve the public checkout with `python -m http.server 8000 --bind 127.0.0.1` and visit /check/studio.html. The raw recordings stay private.
+
+Regeneration consumes credits. From a clean checkout with requests, Node 22 and your own SARVAM_API_KEY, run `python studio_trial.py --send`, then `node check/studio-run.mjs --send` when the three audio and subtitle exports finish. With an authorized TTS_MODEL, run `node check/studio-repair.mjs --send --digits` and repeat without --digits. The repair is scoped to this Kannada caption. A different translation requires fresh review.
+
+## Other project components
+
+[Token Factory](trial_similarity.py) provides EmbeddingGemma 2 similarity scores for the [108-clip experiment](TRIAL.md). [Sarvam Prism](check/pipeline.js) scores meaning alongside exact values. [Mayura / Sarvam Translate](check/sarvam.js) localizes live announcements. [Document AI](check/notice.py) imports printed notices. The replay links those earlier experiments without running paid APIs in the browser.

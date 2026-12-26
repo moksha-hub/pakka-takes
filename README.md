@@ -1,5 +1,10 @@
 # Pakka Takes
 
+**[Try the fee and advance audit](https://moksha-hub.github.io/pakka-takes/check/studio.html)** · [17-second demo](https://moksha-hub.github.io/pakka-takes/studio.mp4) · [Methods and product evidence](STUDIO.md)
+
+Content Studio preserved ₹610 and ₹650 in Kannada subtitles. Both speech readings returned ₹600 twice. Compare the matched resynthesis, then try swapping the labels. Cowork designed the challenge cases and Voice Agents ran a private text simulation. No customer calls were made.
+
+
 **[Explore price collisions](https://moksha-hub.github.io/pakka-takes/check/collisions.html)** · Why do ₹610 and ₹650 both come back as ₹600? Compare clean and simulated conditions, switch to number words, and inspect a false flag. [Methods and limits](COLLISIONS.md)
 
 **[Start here · Would you play this price?](https://moksha-hub.github.io/pakka-takes/check/transfer.html)** · [15-second recording](https://moksha-hub.github.io/pakka-takes/checkpoint.mp4) · [Experiment and limits](TRIAL.md)
