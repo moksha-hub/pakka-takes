@@ -1,5 +1,7 @@
 # Pakka Takes
 
+**[Explore price collisions](https://moksha-hub.github.io/pakka-takes/check/collisions.html)** · Why do ₹610 and ₹650 both come back as ₹600? Compare clean and simulated conditions, switch to number words, and inspect a false flag. [Methods and limits](COLLISIONS.md)
+
 **[Start here · Would you play this price?](https://moksha-hub.github.io/pakka-takes/check/transfer.html)** · [15-second recording](https://moksha-hub.github.io/pakka-takes/checkpoint.mp4) · [Experiment and limits](TRIAL.md)
 
 I built Pakka to catch incorrect amounts before a customer hears them. In a Kannada delivery message, ₹610 came back as ₹600 despite 0.977 text similarity. Try **Apply Pakka rewrite**, then inspect the transcripts. In 54 paired scenarios from 27 new amounts, automated audio checks passed 12 digit scripts and 54 selectively rewritten or preserved scripts. Spelling everything also passed 54. Native listening is pending.

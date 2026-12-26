@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pakka Takes · Price collisions</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px 5% 60px;max-width:1010px;background:#f7f7ef;color:#123c34;font:17px/1.5 system-ui}
+nav,header,section{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}nav{padding-bottom:16px;border-bottom:1px solid #adc5b9}a{color:#006957;font-weight:600}h1{font:bold clamp(34px,5vw,52px)/1.1 Georgia;margin:28px 0 14px}p{max-width:75ch;margin:12px 0 20px}label{display:grid;gap:4px;font-size:14px;font-weight:600}select,button{font:16px system-ui;background:white;color:inherit;padding:11px;border-radius:8px;border:1px solid #79968c;cursor:pointer}button{background:#184938;color:white;align-self:end}article{flex:1 1 260px;min-width:0;border-radius:12px;padding:20px;background:white;border:1px solid #c7d8cf}strong{display:block;font-size:30px}#summary{background:#e0efe6;padding:14px;margin-top:20px;border-radius:9px}#detail{border-left:4px solid #c96834;padding-left:14px}small{color:#436059}h2{font: bold 25px Georgia}
+</style>
+<nav><b>◖◗ Pakka Takes</b><a href="transfer.html">Repair demo</a><a href="./">Live checker</a><a href="https://github.com/moksha-hub/pakka-takes/blob/main/COLLISIONS.md">Methods & code</a></nav>
+<h1>Two prices, one transcript</h1>
+<p>A business sends different prices to different customers. Can its voice system keep them distinct? Compare two Kannada prices, then switch to words to see what changes.</p>
+<header>
+<label>Study<select id="study"><option value="transfer">Latest TTS · 27 prices</option><option value="amount">Flash · 6 prices</option></select></label>
+<label>Input<select id="form"><option value="digits">Digits</option><option value="words">Words</option></select></label>
+<label>Offline check<select id="mode"><option>All five conditions</option><option>Clean only</option></select></label>
+<label>Intended prices<select id="pair"></select></label>
+</header>
+<p id="summary" role="status">Loading measurements…</p>
+<section id="cards"></section>
+<p id="detail"></p>
+<button id="switch">Compare number words</button> <button id="control">Inspect Flash false flag</button>
+<h2>What counts as a collision?</h2>
+<p>Two different prices share a reference reading when Saaras returns the same single number for both prices in each of two templates. The offline detector compares complete, nonempty IndicConformer transcripts within each template. One identical reading in any selected condition triggers review.</p>
+<small>These are stored results from synthetic speech. The same clips appear in multiple pairs. Clean, resampled phone, echo and two noise levels reuse those recordings. Native listeners have not verified these cases. This check only prioritizes review.</small>
+<script type="module">
+import {comparePrices} from './collisions.js';
+const $=id=>document.getElementById(id);
+const money=x=>x===null?'unclear':'₹'+x;
+try{
+ const [transfer,amount,views]=await Promise.all(['transfer','amount','views'].map(async n=>(await fetch(n+'.json')).json()));
+ let pairs;
+ function display(){
+  const p=pairs[$('pair').selectedIndex], m=p.matches;
+  $('cards').replaceChildren();
+  for(const [i,n] of [p.a,p.b].entries()){
+   const card=document.createElement('article');
+   const label=document.createElement('small');label.textContent='Intended '+money(n)+' · Saaras readings';
+   const result=document.createElement('strong');result.textContent=p.reference.map(x=>money(x[i])).join(' / ');
+   card.append(label,result,$('study').value==='transfer'?'Delivery / advance':'Instalment / balance');
+   $('cards').append(card);
+  }
+  $('detail').textContent=m.length?(m.some(x=>x.text.includes('ರೂಪಾ'))?'Review':'Inconclusive fragment without a rupee marker')+' · '+m.length+' shared transcript(s). First match in '+m[0].frame+' ('+m[0].channel+') — '+m[0].text:'No identical offline transcript for this pair. Each price still needs its own check.';
+ }
+ function update(target=$('pair').value){
+  const latest=$('study').value==='transfer';
+  pairs=comparePrices(latest?transfer:amount,views,$('form').value,$('mode').selectedIndex===1);
+  $('pair').replaceChildren(...pairs.map(x=>new Option(money(x.a)+' / '+money(x.b),x.a+'-'+x.b)));
+  $('pair').value=pairs.some(x=>x.a+'-'+x.b===target)?target:latest?'610-650':'150-450';
+  const hits=pairs.filter(x=>x.label&&x.matches.length).length,labels=pairs.filter(x=>x.label).length,extra=pairs.filter(x=>!x.label&&x.matches.length).length;
+  $('summary').textContent=pairs.length+' pairs tested · '+labels+' reference collisions · '+hits+' detected · '+extra+' extra flags';
+  $('switch').textContent=$('form').value==='digits'?'Compare number words':'Show original digits';
+  display();
+ }
+ for(const id of ['study','mode','form'])$(id).onchange=()=>update();
+ $('pair').onchange=display;
+ $('switch').onclick=()=>{$('form').selectedIndex=1-$('form').selectedIndex;update()};
+ $('control').onclick=()=>{$('study').value='amount';$('form').value='words';update('150-450')};
+ update('610-650');
+}catch{$('summary').textContent='Could not load all measurements. Please reload.'}
+</script></html>
