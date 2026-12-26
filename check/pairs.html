@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pakka Takes · Paired TTS audit</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1020px;padding:24px 5% 60px;font:16px/1.5 system-ui;color:#133831;background:#f7f7f0}a{color:#07654f;font-weight:650}nav,.grid,header{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}nav{border-bottom:1px solid #b7cdc1;padding-bottom:16px}h1{font: bold clamp(36px,5vw,56px)/1.08 Georgia;margin:34px 0 10px;letter-spacing:-1px}p{max-width:76ch;margin:10px 0 20px}button,select{font:inherit;color:inherit;background:white;border:1px solid #91aea3;padding:11px;border-radius:8px;cursor:pointer}button[aria-pressed=true]{background:#114938;color:white}button{flex:1 1 140px;text-align:left;font-size:14px}strong{font-size:26px;display:block}select{width:100%;margin:6px 0 14px}label{display:block;margin-top:20px;font-weight:650}article{flex:1 1 315px;min-width:0;background:white;border-radius:12px;padding:18px;border:1px solid #ccd8d0}header{font-weight:700}small{color:#46685f}b{color:#016849}.hold{color:#a0350a}details{border-top:1px solid #d6ded7;margin-top:14px;padding-top:12px}summary{cursor:pointer}article p{font-size:14px;margin:6px 0}footer{margin-top:26px}#note{margin:14px 0} 
+</style>
+<nav><b>◖◗ Pakka Takes</b><a href="./">Live checker</a><a href="evidence.html">Kannada study</a><a href="../kannada.mp4">49s video</a></nav>
+<h1>Same score. Different holds.</h1>
+<p>Sarvam’s latest TTS model and Bulbul v4 Flash each passed 75 of 80 first attempts. Pick a group to see where their results diverged. Start with the ₹150 ticket and inspect the retry.</p>
+<div class="grid" id="groups"></div>
+<label for="prompt">Prompt and language</label><select id="prompt"></select>
+<div class="grid" id="pair" aria-live="polite"></div>
+<p id="note" role="status">Loading paired results…</p>
+<footer><b>What the checks measure</b>
+<p>Recorded API results, one voice, eight prompts in ten languages. Each decision checks the translated script and three transcript readings against the intended numbers in order. A hold can come from translation, speech, transcription or number extraction. The readings share audio. Human listening is pending.</p>
+<p>These are the original run’s decisions, before later parser changes. No live requests or audio playback here.</p>
+<a href="stress.json">Raw measurements</a> · <a href="https://github.com/moksha-hub/pakka-takes/blob/main/STRESS.md">Protocol</a> · <a href="../relay.html">Try a wrong recording</a></footer>
+<script type="module" src="pairs.js"></script></html>

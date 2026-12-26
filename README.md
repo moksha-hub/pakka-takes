@@ -1,5 +1,7 @@
 # Pakka Takes
 
+**Beta Testers · [Compare 80 matched prompts](https://moksha-hub.github.io/pakka-takes/check/pairs.html)** · No key needed. Start with the Kannada ticket. Compare the first take with the retry, then select either one-sided hold to inspect how the number reader can fail. [Reproduce the counts](check/tests/pairs.test.js) with `node --test check/tests/pairs.test.js`.
+
 [Kannada regression lab](https://moksha-hub.github.io/pakka-takes/check/evidence.html) · [Latest walkthrough](https://moksha-hub.github.io/pakka-takes/kannada.mp4) · [Reproduction, baseline comparison and limitations](REVIEW.md)
 
 Two recognizers returned 100 for six Kannada ticket recordings scripted as 150. Both returned 150 on six corresponding word-based retries. Native listening is pending. The live checker now spells six supported Kannada rupee amounts before synthesis and holds a failed rewrite for review. The separate offline recognizer is used in the regression study only.

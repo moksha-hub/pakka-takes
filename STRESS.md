@@ -9,12 +9,12 @@ Eight kinds of number (price, thousands, lakh, time, decimal, percentage, pickup
 | Outcome per 80 clips | Bulbul v4 Flash | Latest model |
 |---|---:|---:|
 | Passed first time | 75 | 75 |
-| Wrong number in the audio, fixed by the repair | 3 | 3 |
-| False alarm by our checker | 2 | 2 |
+| Held first, passed after repair | 3 | 3 |
+| Still held after repair | 2 | 2 |
 
-We found no difference in number accuracy between the models on this set. Both got the time, decimal, percentage and pickup code right in all ten languages.
+[Inspect the 80 matched prompts](https://moksha-hub.github.io/pakka-takes/check/pairs.html). I joined the saved first takes by language, category and exact English prompt. The checker passed both on 74 pairs and held both on four. It held only the latest model on the Kannada lakh prompt and only Flash on the Malayalam lakh prompt. Both one-sided holds involved number extraction. The equal totals do not establish equivalent speech quality.
 
-The wrong numbers were Kannada 150 and 1250, and Bengali 1,50,000. The false alarms came from Sarvam 105B misreading number words: a compound lakh amount, and a Malayalam "one". The lakh cases pass with the current reader. The Malayalam one can still happen.
+The four shared holds were Kannada 150 and 1250, Bengali 1,50,000 and a Malayalam pair of counts. The first three passed after retries for both models. The Malayalam pair stayed unresolved. These are historical pipeline decisions. A transcript mismatch alone cannot identify the faulty stage or establish what a listener heard. This comparison excludes the 48 delivery and 32 condition recordings.
 
 ## Latest model only: emotion tags
 
