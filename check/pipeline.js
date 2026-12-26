@@ -1,6 +1,7 @@
-// Announcement -> translation -> speech -> independent readings -> pass or hold.
+import { criticalReasons } from './critical.js';
 import { numbersIn, sameNumbers, hasScaleWord, plantWrongNumber, judge } from './numbers.js';
 import { createReader } from './reader.js';
+import {amountScript, currencyReasons} from './amount.js';
 
 const MAX_CHARS = 200;
 
@@ -11,7 +12,7 @@ export const LANGUAGES = Object.freeze({
 
 function validate(announcement, code) {
   if (!Object.hasOwn(LANGUAGES, code)) throw new Error('Choose a supported language.');
-  const text = announcement.trim();
+  const text = announcement.trim().replace(/\b(?:the )?fifteenth of (June|July)\b/gi, '15 $1');
   if (text.length > MAX_CHARS) throw new Error(`Keep the announcement under ${MAX_CHARS} characters.`);
   const expected = numbersIn(text);
   if (!expected.length) throw new Error('Include at least one number, written in digits.');
@@ -26,9 +27,9 @@ async function readAll(read, entries) {
 async function synthesize({ client, text, code, plant, onStep }) {
   onStep('Translating');
   const translation = await client.translate(text, code);
-  const spoken = plant ? await client.translate(plantWrongNumber(text), code) : translation;
+  const spoken = plant ? await client.translate(plantWrongNumber(text), code) : amountScript(text,translation,code);
   onStep('Generating speech with Bulbul');
-  return { translation, audio: await client.speak(spoken, code) };
+  return { translation, audio: await client.speak(spoken, code), preventive: !plant && spoken!==translation ? spoken : null };
 }
 
 // Every clip, first attempt or repair, goes through the same independent check.
@@ -46,6 +47,8 @@ async function listen({ client, text, expected, code, translation, audio, onStep
   const scripted = readings.find(reading => reading.label === 'Translation')?.numbers;
   const order = scripted && sameNumbers(scripted, expected) ? scripted : expected;
   const verdict = judge({ expected, order, readings, degraded: dictated.degraded, meaning });
+  verdict.reasons.push(...currencyReasons(text,code,readings), ...criticalReasons(text,readings));
+  verdict.pass = !verdict.reasons.length;
   return { expected, order, readings, meaning, verdict, audio };
 }
 
@@ -69,8 +72,9 @@ export async function runCheck({ client, announcement, code, plant = false, audi
   const made = audio ? { translation: null, audio } : await synthesize({ client, text, code, plant, onStep });
   const context = { client, text, expected, code, onStep, translation: made.translation };
   const result = await listen({ ...context, audio: made.audio });
+  if (made.preventive) return {...result, preventive:made.preventive};
   // A planted fault must stay visible, and an uploaded recording cannot be spoken again.
-  return result.verdict.pass || plant || audio ? result : repair(context, result);
+  return result.verdict.pass || plant || audio || /\b(code|otp|pin)\b/i.test(text) ? result : repair(context, result);
 }
 
 // Replays stored measurements. A swap keeps the intended translation and uses the other clip's speech.

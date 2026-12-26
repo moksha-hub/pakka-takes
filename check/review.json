@@ -1,0 +1,632 @@
+[
+  {
+    "id": "hi-IN-date",
+    "kind": "date",
+    "code": "hi-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "आपका भुगतान 15 जून को देय है।",
+    "heard": "आपका भुगतान 15 जून को देय है।",
+    "sha256": "5518a9e2307b1eabf886b1fe843d6c0bb403bee06bc242a5668c9cc46a105256"
+  },
+  {
+    "id": "hi-IN-month",
+    "kind": "month",
+    "code": "hi-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "आपका भुगतान 15 जुलाई को देय है।",
+    "heard": "आपका भुगतान 15 जुलाई को देय है।",
+    "sha256": "c2d6e5941f1fddc2554f4e7175fedd26e39e1659ca08d10c41697e5ece98decb"
+  },
+  {
+    "id": "hi-IN-written",
+    "kind": "written",
+    "code": "hi-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "आपका भुगतान जून की पंद्रह तारीख़ को देय है।",
+    "heard": "आपका भुगतान जून की 15 तारीख को देय है।",
+    "sha256": "98ede9fa0fc8c85b922603d8f05371975fcb932d21193e3ebdc3190372ec1fe6"
+  },
+  {
+    "id": "hi-IN-code",
+    "kind": "code",
+    "code": "hi-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "आपका पिकअप कोड 0482 है।",
+    "heard": "आपका पिकअप कोड 0482 है।",
+    "sha256": "3641002b12cc0ea63c206280cf4e0d277f7929e704196277be09c6fc2990be54"
+  },
+  {
+    "id": "hi-IN-code2",
+    "kind": "code2",
+    "code": "hi-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "आपका पिकअप कोड 4082 है।",
+    "heard": "आपका पिकअप कोड 4082 है।",
+    "sha256": "515c17571fa146247c1f723c5877b37f2cf1cee4f00c0bbe5954783629794e31"
+  },
+  {
+    "id": "hi-IN-paid",
+    "kind": "paid",
+    "code": "hi-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 रुपये का भुगतान प्राप्त हुआ।",
+    "heard": "150 रुपये का भुगतान प्राप्त हुआ।",
+    "sha256": "4cbfad4bbb1dc9a3c0a972713bec956638effaf51e82148f517dc12df8cc3f77"
+  },
+  {
+    "id": "hi-IN-unpaid",
+    "kind": "unpaid",
+    "code": "hi-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 रुपये का भुगतान प्राप्त नहीं हुआ।",
+    "heard": "150 रुपये का भुगतान प्राप्त नहीं हुआ।",
+    "sha256": "9d6bbff6bda694ceb181b18bdab544387b5112bea44fe1d915995160467f41b8"
+  },
+  {
+    "id": "te-IN-date",
+    "kind": "date",
+    "code": "te-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "మీ చెల్లింపు జూన్ 15న చెల్లించవలసి ఉంది.",
+    "heard": "మీ చెల్లింపు జూన్ 15న చెల్లించవలసి ఉంది.",
+    "sha256": "8ce5dc6ae6e208a2e43f7a6dfd29fe894c0deabfcc00cd6d960adc99a190a532"
+  },
+  {
+    "id": "te-IN-month",
+    "kind": "month",
+    "code": "te-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "మీ చెల్లింపు జూలై 15న చెల్లించవలసి ఉంది.",
+    "heard": "మీ చెల్లింపు జూలై 15న చెల్లించవలసి ఉంది.",
+    "sha256": "39400ced17eb18c6daeb81376d004e2be2f9a0e6f18c0a0ba4c6ada5690d6140"
+  },
+  {
+    "id": "te-IN-written",
+    "kind": "written",
+    "code": "te-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "మీ చెల్లింపు జూన్ పదిహేనవ తేదీన చెల్లించవలసి ఉంది.",
+    "heard": "మీ చెల్లింపు జూన్ 15వ తేదీన చెల్లించవలసి ఉంది.",
+    "sha256": "2e8e3bd9fba3b19377982704776389c2570784baef24ab5746a5d7042be3db15"
+  },
+  {
+    "id": "te-IN-code",
+    "kind": "code",
+    "code": "te-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "మీ పికప్ కోడ్ 0482.",
+    "heard": "మీ పికప్ కోడ్ 0482.",
+    "sha256": "979b0bbbb526c4f9b3b6717101e0ec0edf2e21935ab53e5dc55d0912f7c50eee"
+  },
+  {
+    "id": "te-IN-code2",
+    "kind": "code2",
+    "code": "te-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "మీ పికప్ కోడ్ 4082.",
+    "heard": "మీ పికప్ కోడ్ 4082.",
+    "sha256": "d659135db52a3866ea0132af766147fa99edbdbcf0b1c9b787667647c61f972f"
+  },
+  {
+    "id": "te-IN-paid",
+    "kind": "paid",
+    "code": "te-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 రూపాయల చెల్లింపు అందింది.",
+    "heard": "150 రూపాయల చెల్లింపు అందింది.",
+    "sha256": "aad55c04314280a17ddf0ee280ffd175a05b5b44570f32ded0056d8b13f08759"
+  },
+  {
+    "id": "te-IN-unpaid",
+    "kind": "unpaid",
+    "code": "te-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 రూపాయల చెల్లింపు అందలేదు.",
+    "heard": "150 రూపాయల చెల్లింపు అందలేదు.",
+    "sha256": "8914225f168c0efcb9350e7c0b7a660f3d08c52e8a83f3d1d60d7ef18e8f1753"
+  },
+  {
+    "id": "ta-IN-date",
+    "kind": "date",
+    "code": "ta-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "உங்களுடைய கட்டணம் ஜூன் 15-ஆம் தேதிக்கு செலுத்தப்பட வேண்டும்.",
+    "heard": "உங்களுடைய கட்டணம் ஜூன் 15ஆம் தேதிக்கு செலுத்தப்பட வேண்டும்.",
+    "sha256": "06a96ff6b0fa21e19699a7cb4ca2a0263028cc8f95f710bc31ec65b6ad829039"
+  },
+  {
+    "id": "ta-IN-month",
+    "kind": "month",
+    "code": "ta-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "உங்களுடைய கட்டணம் ஜூலை 15-ஆம் தேதிக்கு செலுத்தப்பட வேண்டும்.",
+    "heard": "உங்களுடைய கட்டணம் ஜூலை 15ஆம் தேதிக்கு செலுத்தப்பட வேண்டும்.",
+    "sha256": "ba316e2ce47c377d53145f8d5b8a1ce5c8812d5d841ba9ce8062a95f7e7d2c67"
+  },
+  {
+    "id": "ta-IN-written",
+    "kind": "written",
+    "code": "ta-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "உங்களுடைய கட்டணம் ஜூன் மாதம் பதினைந்தாம் தேதிக்கு செலுத்தப்பட வேண்டும்.",
+    "heard": "உங்களுடைய கட்டணம் ஜூன் மாதம் 15ஆம் தேதிக்கு செலுத்தப்பட வேண்டும்.",
+    "sha256": "ec877a822e8fb77d218bd3e33c2ffc27d70bb982f418b48d52f8898c7583a37e"
+  },
+  {
+    "id": "ta-IN-code",
+    "kind": "code",
+    "code": "ta-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "உங்களுடைய பிக்கப் குறியீடு 0482.",
+    "heard": "உங்களுடைய பிக்கப் குறியீடு 0482.",
+    "sha256": "95998fde71e60e128f19c12637b2eb4037671f719a38876ea244d6d3b8bc1814"
+  },
+  {
+    "id": "ta-IN-code2",
+    "kind": "code2",
+    "code": "ta-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "உங்களுடைய பிக்கப் குறியீடு 4082.",
+    "heard": "உங்களுடைய பிக்கப் குறியீடு 4082.",
+    "sha256": "7f15d08173cc2217b9deef6cc11c4772c835de93722323cf83418d1ba88f0fd1"
+  },
+  {
+    "id": "ta-IN-paid",
+    "kind": "paid",
+    "code": "ta-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 ரூபாய் செலுத்தியது பெறப்பட்டது.",
+    "heard": "150 ரூபாய் செலுத்தியது பெறப்பட்டது.",
+    "sha256": "33dcd4c80fa68a05249a153686b3d12cde8c0cc92961cd03c7698bf067da859f"
+  },
+  {
+    "id": "ta-IN-unpaid",
+    "kind": "unpaid",
+    "code": "ta-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 ரூபாய் செலுத்தியது கிடைக்கவில்லை.",
+    "heard": "150 ரூபாய் செலுத்தியது கிடைக்கவில்லை.",
+    "sha256": "2f4f88e8209c82f69761015b7abf2752959c55becd2a523c48c20db0642a58f4"
+  },
+  {
+    "id": "kn-IN-date",
+    "kind": "date",
+    "code": "kn-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "ನಿಮ್ಮ ಪಾವತಿ ಜೂನ್ 15 ರಂದು ಬಾಕಿ ಇದೆ.",
+    "heard": "ನಿಮ್ಮ ಪಾವತಿ ಜೂನ್ 15 ರಂದು ಬಾಕಿ ಇದೆ.",
+    "sha256": "c492123b32e3cfc739a6d1be47df586269916d5f7fcb2028f04b2ce0f4fc6b01"
+  },
+  {
+    "id": "kn-IN-month",
+    "kind": "month",
+    "code": "kn-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "ನಿಮ್ಮ ಪಾವತಿ ಜುಲೈ 15 ರಂದು ಬಾಕಿ ಇದೆ.",
+    "heard": "ನಿಮ್ಮ ಪಾವತಿ ಜುಲೈ 15ರಂದು ಬಾಕಿ ಇದೆ.",
+    "sha256": "6022ff647b54bb0b941c3dc5d4f7bff7c862b136e6661736bdf575da5b48edc1"
+  },
+  {
+    "id": "kn-IN-written",
+    "kind": "written",
+    "code": "kn-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "ನಿಮ್ಮ ಪಾವತಿ ಜೂನ್ ಹದಿನೈದನೇ ತಾರೀಖಿನಂದು ಬಾಕಿ ಇದೆ.",
+    "heard": "ನಿಮ್ಮ ಪಾವತಿ ಜೂನ್ 15ನೇ ತಾರೀಖಿನಂದು ಬಾಕಿ ಇದೆ.",
+    "sha256": "ee7f5a3f327b3f6ebd41abd70b280a1cfb43385ef0770d27f456d72265324f2c"
+  },
+  {
+    "id": "kn-IN-code",
+    "kind": "code",
+    "code": "kn-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 0482 ಆಗಿದೆ.",
+    "heard": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 0482 ಆಗಿದೆ.",
+    "sha256": "e70872add146b5d4a3ef1228be931b470fba0817719547b7a05c8621a6892f0c"
+  },
+  {
+    "id": "kn-IN-code2",
+    "kind": "code2",
+    "code": "kn-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4082 ಆಗಿದೆ.",
+    "heard": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ 4082 ಆಗಿದೆ.",
+    "sha256": "7b8ad61c55e5e53b02602e81163ac088e95fede947097fceb6b63de5a6720e46"
+  },
+  {
+    "id": "kn-IN-paid",
+    "kind": "paid",
+    "code": "kn-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 ರೂಪಾಯಿಗಳ ಪಾವತಿ ಸ್ವೀಕರಿಸಲ್ಪಟ್ಟಿತು.",
+    "heard": "100 ರೂಪಾಯಿಗಳ ಪಾವತಿ ಸ್ವೀಕರಿಸಲ್ಪಟ್ಟಿತು.",
+    "sha256": "235a66e6ccffbea9a97eda557d0a6b88902eca803cfa13f99e0e3c3d6e9543d9"
+  },
+  {
+    "id": "kn-IN-unpaid",
+    "kind": "unpaid",
+    "code": "kn-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 ರೂಪಾಯಿಗಳ ಪಾವತಿ ಸ್ವೀಕರಿಸಲ್ಪಟ್ಟಿಲ್ಲ.",
+    "heard": "100 ರೂಪಾಯಿಗಳ ಪಾವತಿ ಸ್ವೀಕರಿಸಲ್ಪಟ್ಟಿಲ್ಲ.",
+    "sha256": "b85c9dd76f51737b8fdf0126363c403331f6e3f2a7eae37994826bf0462ffe2c"
+  },
+  {
+    "id": "ml-IN-date",
+    "kind": "date",
+    "code": "ml-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "നിങ്ങളുടെ പണം ജൂൺ 15-ന് അടയ്‌ക്കേണ്ടതാണ്.",
+    "heard": "നിങ്ങളുടെ പണം ജൂൺ 15ന് അടയ്ക്കേണ്ടതാണ്.",
+    "sha256": "85ee982248bd5a10db9d0e0441d6415d40e1b39063e1173502efd4491615b78a"
+  },
+  {
+    "id": "ml-IN-month",
+    "kind": "month",
+    "code": "ml-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "നിങ്ങളുടെ പണം ജൂലൈ 15-ന് അടയ്‌ക്കേണ്ടതാണ്.",
+    "heard": "നിങ്ങളുടെ പണം ജൂലൈ 15-ന് അടയ്ക്കേണ്ടതാണ്.",
+    "sha256": "1990e4f30bb1c6d36c13e7aa1614c297ac92416d0fc9bbe9fbf61b2064068894"
+  },
+  {
+    "id": "ml-IN-written",
+    "kind": "written",
+    "code": "ml-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "നിങ്ങളുടെ പണം ജൂൺ പതിനഞ്ചാം തീയതി അടയ്‌ക്കേണ്ടതാണ്.",
+    "heard": "നിങ്ങളുടെ പണം ജൂൺ 15-ാം തീയതി അടയ്ക്കേണ്ടതാണ്.",
+    "sha256": "2bdcb012af5c2f0581852d2870298912a84b2cbcb342fdbd562d9353f22e0ed1"
+  },
+  {
+    "id": "ml-IN-code",
+    "kind": "code",
+    "code": "ml-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 0482 ആണ്.",
+    "heard": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 0482 ആണ്.",
+    "sha256": "a7ade6614571010a6555209304239ab594324b170c7961286782618229848517"
+  },
+  {
+    "id": "ml-IN-code2",
+    "kind": "code2",
+    "code": "ml-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 4082 ആണ്.",
+    "heard": "നിങ്ങളുടെ പിക്കപ്പ് കോഡ് 4082 ആണ്.",
+    "sha256": "c94bfbb6dff0156c596d1499fa602c806a912f6af1472366fe989d94ecd8ed32"
+  },
+  {
+    "id": "ml-IN-paid",
+    "kind": "paid",
+    "code": "ml-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 രൂപയുടെ പಾವതി ലഭിച്ചു.",
+    "heard": "150 രൂപയുടെ പാവതി ലഭിച്ചു.",
+    "sha256": "5f3f4f4a6050c2656a199f062ade2540cd49b8524f22aa90dff4994b2be87de2"
+  },
+  {
+    "id": "ml-IN-unpaid",
+    "kind": "unpaid",
+    "code": "ml-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 രൂപയുടെ പಾವതി ലഭിച്ചില്ല.",
+    "heard": "150 രൂപയുടെ പാവതി ലഭിച്ചില്ല.",
+    "sha256": "7aaffd503d401fd9c4b1e717c6cebf40cd6eb1ad65f7b7e914d73910e2c76c7d"
+  },
+  {
+    "id": "bn-IN-date",
+    "kind": "date",
+    "code": "bn-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "আপনার পেমেন্ট দেওয়ার শেষ তারিখ 15ই জুন।",
+    "heard": "আপনার পেমেন্ট দেওয়ার শেষ তারিখ 15ই জুন।",
+    "sha256": "28b42b1f58267a8d95733b210b3ad55da80983cb78662be709aca59f108cb6e3"
+  },
+  {
+    "id": "bn-IN-month",
+    "kind": "month",
+    "code": "bn-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "আপনার পেমেন্ট দেওয়ার শেষ তারিখ 15ই জুলাই।",
+    "heard": "আপনার পেমেন্ট দেওয়ার শেষ তারিখ 15ই জুলাই।",
+    "sha256": "27b480b56ace3f0733f0d630673b01128a579b7211a4b73c8a59c8d94aba328d"
+  },
+  {
+    "id": "bn-IN-written",
+    "kind": "written",
+    "code": "bn-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "আপনার পেমেন্ট জুনের পনেরো তারিখে দিতে হবে।",
+    "heard": "আপনার পেমেন্ট জুনের 15 তারিখে দিতে হবে।",
+    "sha256": "b7cf7abf0f1e6504268395f2bc86a1f16414718762d6fc7ecf0bb2b625717720"
+  },
+  {
+    "id": "bn-IN-code",
+    "kind": "code",
+    "code": "bn-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "আপনার পিকআপ কোড হল 0482।",
+    "heard": "আপনার পিকআপ কোড হল 0482।",
+    "sha256": "c10abc981e988debc679f42d9d6a3cc0173de117f52bc0e1c5c23371c9e31c07"
+  },
+  {
+    "id": "bn-IN-code2",
+    "kind": "code2",
+    "code": "bn-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "আপনার পিকআপ কোড হল 4082।",
+    "heard": "আপনার পিকআপ কোড হল 4082।",
+    "sha256": "7c13813b70d5a075b79a37d6dab897e7dd8fd3afdd49b0c0cb891267e8abf723"
+  },
+  {
+    "id": "bn-IN-paid",
+    "kind": "paid",
+    "code": "bn-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 টাকা পরিশোধ করা হয়েছে।",
+    "heard": "150 টাকা পরিশোধ করা হয়েছে।",
+    "sha256": "f5e881838abd977ddd0227ae8422437ce204d88f3b7de24f56b434d053990770"
+  },
+  {
+    "id": "bn-IN-unpaid",
+    "kind": "unpaid",
+    "code": "bn-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 টাকা পরিশোধ করা হয়নি।",
+    "heard": "150 টাকা পরিশোধ করা হয়নি।",
+    "sha256": "77fe469a9748675a9b8c76174a8450667ddb7665eb090160fdff788ccafa6a66"
+  },
+  {
+    "id": "mr-IN-date",
+    "kind": "date",
+    "code": "mr-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "तुमचं पेमेंट 15 जूनला देणं आहे.",
+    "heard": "तुमचं पेमेंट 15 जूनला देणं आहे.",
+    "sha256": "ae1b35a890786329844dc271eacca861d22fb100424decaa73b3125993448b66"
+  },
+  {
+    "id": "mr-IN-month",
+    "kind": "month",
+    "code": "mr-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "तुमचं पेमेंट 15 जुलैला देणं आहे.",
+    "heard": "तुमचं पेमेंट 15 जुलैला देणं आहे.",
+    "sha256": "bfec41957e75a885e01cb6e03689f19ae823691108b5c7eb6cd12722ce8e9480"
+  },
+  {
+    "id": "mr-IN-written",
+    "kind": "written",
+    "code": "mr-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "तुमचे देयक पंधरा जूनला भरायचे आहे.",
+    "heard": "तुमचे देयक 15 जूनला भरायचे आहे.",
+    "sha256": "3e59bfd88e0b3918385158237580a3ee6b276a51c03192fb54a1421f42774954"
+  },
+  {
+    "id": "mr-IN-code",
+    "kind": "code",
+    "code": "mr-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "तुमचा पिकअप कोड 0482 आहे.",
+    "heard": "तुमचा पिकअप कोड 0482 आहे.",
+    "sha256": "4b821d88bbbd2d26357ae3191d3382912d200542f79efc2d64ebbd87fd4ee8ac"
+  },
+  {
+    "id": "mr-IN-code2",
+    "kind": "code2",
+    "code": "mr-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "तुमचा पिकअप कोड 4082 आहे.",
+    "heard": "तुमचा पिकअप कोड 4082 आहे.",
+    "sha256": "49ccb6cf0a59ac00f694921ad8e57ffcc8381abb13a4a9c1ed2e397a589cd45c"
+  },
+  {
+    "id": "mr-IN-paid",
+    "kind": "paid",
+    "code": "mr-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 रुपयांचे देयक प्राप्त झाले.",
+    "heard": "150 रुपयांचे देयक प्राप्त झाले.",
+    "sha256": "3e740fa726063c66384f68e2d1955ec7ce48c61c9fa4a5792fced3876f5ae632"
+  },
+  {
+    "id": "mr-IN-unpaid",
+    "kind": "unpaid",
+    "code": "mr-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 रुपयांचे देयक प्राप्त झाले नाही.",
+    "heard": "150 रुपयांचे देयक प्राप्त झाले नाही।",
+    "sha256": "530cf5db8003472bfc71e137b2418b5ba7193eefa370f830dea04dade050e77a"
+  },
+  {
+    "id": "gu-IN-date",
+    "kind": "date",
+    "code": "gu-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "તમારું પેમેન્ટ 15 જૂનના રોજ ભરવાનું છે.",
+    "heard": "તમારું પેમેન્ટ 15 જૂમના રોજ ભરવાનું છે.",
+    "sha256": "f54f4e611c07466c85147ac020b51e28eb924565472b02448771af601a1f37a3"
+  },
+  {
+    "id": "gu-IN-month",
+    "kind": "month",
+    "code": "gu-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "તમારું પેમેન્ટ 15 જુલાઈના રોજ ભરવાનું છે.",
+    "heard": "તમારું પેમેન્ટ 15 જુલાઈના રોજ ભરવાનું છે.",
+    "sha256": "3d825cedd5a9aa742d849b22b3076c6d935b036ff213bb808a50ad8a05a190b0"
+  },
+  {
+    "id": "gu-IN-written",
+    "kind": "written",
+    "code": "gu-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "તમારું પેમેન્ટ જૂનની પંદરમી તારીખે ભરવાનું છે.",
+    "heard": "તમારું પેમેન્ટ જૂનની 15મી તારીખે ભરવાનું છે.",
+    "sha256": "cb165079a35cd0657c9424b9155fd5542284a88894a3c18ae46029804977ce43"
+  },
+  {
+    "id": "gu-IN-code",
+    "kind": "code",
+    "code": "gu-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "તમારો પિકઅપ કોડ 0482 છે.",
+    "heard": "તમારો પિકઅપ કોડ 0482 છે.",
+    "sha256": "48f721ca630fa9c18138640672fe8c9e2321e5469269987a6872ab772a03ba9d"
+  },
+  {
+    "id": "gu-IN-code2",
+    "kind": "code2",
+    "code": "gu-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "તમારો પિકઅપ કોડ 4082 છે.",
+    "heard": "તમારો પિકઅપ કોડ 4082 છે.",
+    "sha256": "0be690caf2c0d3622c2b0d983b2d80853c07627b87c00bfb525bc34bd9be5f06"
+  },
+  {
+    "id": "gu-IN-paid",
+    "kind": "paid",
+    "code": "gu-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 રૂપિયાની ચુકવણી મળી ગઈ.",
+    "heard": "150 રૂપિયાની ચુકવણી મળી ગઈ.",
+    "sha256": "3830478f08a0aa5b0ebf20ddb2d0f4e6196f95f642605dc3da6e1b73a06b6c95"
+  },
+  {
+    "id": "gu-IN-unpaid",
+    "kind": "unpaid",
+    "code": "gu-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 રૂપિયાની ચુકવણી મળી નથી.",
+    "heard": "150 રૂપિયાની ચુકવણી મળી નથી.",
+    "sha256": "ef8afab6eeedb7d34db88dc3c52ea0afd1cedd4fd5a99b6a48bd22115e6f9854"
+  },
+  {
+    "id": "pa-IN-date",
+    "kind": "date",
+    "code": "pa-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "ਤੁਹਾਡੀ ਅਦਾਇਗੀ 15 ਜੂਨ ਨੂੰ ਹੋਣੀ ਹੈ।",
+    "heard": "ਤੁਹਾਡੀ ਅਦਾਇਗੀ 15 ਜੂਨ ਨੂੰ ਹੋਣੀ ਹੈ।",
+    "sha256": "ffe9ed819b5abcd1005df1d31de03b6df76031c0ceedf4a23237c5f2eb1023da"
+  },
+  {
+    "id": "pa-IN-month",
+    "kind": "month",
+    "code": "pa-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "ਤੁਹਾਡੀ ਅਦਾਇਗੀ 15 ਜੁਲਾਈ ਨੂੰ ਹੋਣੀ ਹੈ।",
+    "heard": "ਤੁਹਾਡੀ ਅਦਾਇਗੀ 15 ਜੁਲਾਈ ਨੂੰ ਹੋਣੀ ਹੈ।",
+    "sha256": "60a9831e833a80066234236c0da9b7953f80a6103a4c0a77f601b7732d3b53cf"
+  },
+  {
+    "id": "pa-IN-written",
+    "kind": "written",
+    "code": "pa-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "ਤੁਹਾਡੀ ਅਦਾਇਗੀ ਜੂਨ ਦੀ ਪੰਦਰਾਂ ਤਰੀਕ ਨੂੰ ਹੋਣੀ ਹੈ।",
+    "heard": "ਤੁਹਾਡੀ ਅਦਾਇਗੀ ਜੂਨ ਦੀ 15 ਤਰੀਕ ਨੂੰ ਹੋਣੀ ਹੈ।",
+    "sha256": "0b70c6789d4ad73cce245c2de9a232dbe93fec08a2c1284f37989f50abdd2664"
+  },
+  {
+    "id": "pa-IN-code",
+    "kind": "code",
+    "code": "pa-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 0482 ਹੈ।",
+    "heard": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 0482 ਹੈ।",
+    "sha256": "cca91f3ca756be608a2d9d8bfd9df228eae6783a19e21577fc178ddf62abf1d9"
+  },
+  {
+    "id": "pa-IN-code2",
+    "kind": "code2",
+    "code": "pa-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4082 ਹੈ।",
+    "heard": "ਤੁਹਾਡਾ ਪਿਕਅੱਪ ਕੋਡ 4082 ਹੈ।",
+    "sha256": "2295f52243ad46e75b50b8c210cd6c05dbdafb3236180eafe353f51f58292aba"
+  },
+  {
+    "id": "pa-IN-paid",
+    "kind": "paid",
+    "code": "pa-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 ਰੁਪਏ ਦਾ ਭੁਗਤਾਨ ਪ੍ਰਾਪਤ ਹੋਇਆ।",
+    "heard": "150 ਰੁਪਏ ਦਾ ਭੁਗਤਾਨ ਪ੍ਰਾਪਤ ਹੋਇਆ।",
+    "sha256": "f2cd75882078ce085edaa76f9dedb66c690f943cd46460c6f64fa97ba42a6e93"
+  },
+  {
+    "id": "pa-IN-unpaid",
+    "kind": "unpaid",
+    "code": "pa-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 ਰੁਪਏ ਦੀ ਅਦਾਇਗੀ ਪ੍ਰਾਪਤ ਨਹੀਂ ਹੋਈ।",
+    "heard": "150 ਰੁਪਏ ਦੀ ਅਦਾਇਗੀ ਪ੍ਰਾਪਤ ਨਹੀਂ ਹੋਈ।",
+    "sha256": "ee77a702eee473babaddaf461a2d7de1054f3aba744f0df8262cfa50f6976fed"
+  },
+  {
+    "id": "od-IN-date",
+    "kind": "date",
+    "code": "od-IN",
+    "source": "Your payment is due on 15 June.",
+    "script": "ଆପଣଙ୍କ ପେମେଣ୍ଟ ଜୁନ୍ 15 ତାରିଖରେ ଦେୟ ଅଟେ।",
+    "heard": "ଆପଣଙ୍କ ପେମେଣ୍ଟ ଜୁନ୍ 15 ତାରିଖରେ ଦେୟ ଅଟେ।",
+    "sha256": "b03e0a5c1ff6537cd82c26f1bd2a55fbd1dc0814d4998e600a7404f185630685"
+  },
+  {
+    "id": "od-IN-month",
+    "kind": "month",
+    "code": "od-IN",
+    "source": "Your payment is due on 15 July.",
+    "script": "ଆପଣଙ୍କ ପେମେଣ୍ଟ ଜୁଲାଇ 15 ତାରିଖରେ ଦେୟ ଅଟେ।",
+    "heard": "ଆପଣଙ୍କ ପେମେଣ୍ଟ ଜୁଲାଇ 15 ତାରିଖରେ ଦେୟ ଅଟେ।",
+    "sha256": "710f608ab6f6c78d0d09cd55915aba2f6733230f63f7cae3902f0f9aff898998"
+  },
+  {
+    "id": "od-IN-written",
+    "kind": "written",
+    "code": "od-IN",
+    "source": "Your payment is due on the fifteenth of June.",
+    "script": "ଆପଣଙ୍କ ପେମେଣ୍ଟ ଜୁନ୍ ପନ୍ଦର ତାରିଖରେ ଦେୟ ଅଟେ।",
+    "heard": "ଆପଣଙ୍କ ପେମେଣ୍ଟ ଜୁନ୍ 15 ତାରିଖରେ ଦେୟ ଅଟେ।",
+    "sha256": "dd97d07261c7f239d5731c5698408a60d77588caa0dcdd1580a24ad6fb7f7978"
+  },
+  {
+    "id": "od-IN-code",
+    "kind": "code",
+    "code": "od-IN",
+    "source": "Your pickup code is 0482.",
+    "script": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 0482।",
+    "heard": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 0482।",
+    "sha256": "ffea213a4aff0773bfc852d22ff6238e510ce0b6263faf2aef7b985946d63327"
+  },
+  {
+    "id": "od-IN-code2",
+    "kind": "code2",
+    "code": "od-IN",
+    "source": "Your pickup code is 4082.",
+    "script": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 4082।",
+    "heard": "ଆପଣଙ୍କ ପିକଅପ୍ କୋଡ୍ ହେଉଛି 4082।",
+    "sha256": "87bc3c603b758502df490dcc7eafba9a5bc69dd1ec881287d76884640746ce84"
+  },
+  {
+    "id": "od-IN-paid",
+    "kind": "paid",
+    "code": "od-IN",
+    "source": "The payment of 150 rupees was received.",
+    "script": "150 ଟଙ୍କା ପଇଠ କରାଗଲା।",
+    "heard": "150 ଟଙ୍କା ପୈଠ କରାଗଲା।",
+    "sha256": "7c7ae696d5a3003f4338698e9ab6faa45b04b49492b139058cdb37fc3e7a8de6"
+  },
+  {
+    "id": "od-IN-unpaid",
+    "kind": "unpaid",
+    "code": "od-IN",
+    "source": "The payment of 150 rupees was not received.",
+    "script": "150 ଟଙ୍କାର ପେମେଣ୍ଟ ମିଳିଲା ନାହିଁ।",
+    "heard": "150 ଟଙ୍କାର ପେମେଣ୍ଟ ମିଳିଲା ନାହିଁ।",
+    "sha256": "62e639eaffcabb2c978007c19c25c97ddc188ae3b966de3496a546eb20bf1544"
+  }
+]

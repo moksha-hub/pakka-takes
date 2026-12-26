@@ -1,0 +1,596 @@
+[
+  {
+    "id": "instalment-120-digits",
+    "group": "reminder",
+    "sha256": "8f6ecfafd22912843c0fae644d6b2ddf99ab38f332c86977364dff8407b72c88",
+    "text": "ಈ ತಿಂಂತ ನೂಪಾಯ"
+  },
+  {
+    "id": "instalment-120-words",
+    "group": "reminder",
+    "sha256": "002e6934cc386d0fbb8241e3bae05bbcdafcbc8a7ebbda11aa8e2c9ad94e69a5",
+    "text": "ಈ ತಿಂಗಳಕ್ಕಂತೂ ನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "balance-120-digits",
+    "group": "reminder",
+    "sha256": "7c7b81dc48ce80a0f71c0f18193e9a271a93b72428f7b5d30a58b2dba49fd32c",
+    "text": "ಬಾಕಿ ಮೊತ್ತ ನೂರು ರೂಪಾಯಿಯಾಗಿದೆ"
+  },
+  {
+    "id": "balance-120-words",
+    "group": "reminder",
+    "sha256": "8c1adeda7d8d9da16ca488740069fd5026d34cd1665aabe8a625186b63d510f3",
+    "text": "ಕಾಗಿದೆ"
+  },
+  {
+    "id": "instalment-150-digits",
+    "group": "reminder",
+    "sha256": "2540fceba76c2cfc994da24185d5ad17272f8903d86fa681740d5d585ec86c5f",
+    "text": "ಈ ತಿಂಗಳಕ್ಕಂತು ನೂರು ರೂಪಾಯ ಆಗಿದೆ"
+  },
+  {
+    "id": "instalment-150-words",
+    "group": "reminder",
+    "sha256": "d98bee26f1886a5f6682afbcbc3457f854643c468cef0320eef02ac2a91bd643",
+    "text": "ಆದ ನಾಗಿದೆ"
+  },
+  {
+    "id": "balance-150-digits",
+    "group": "reminder",
+    "sha256": "c9e73d3f485329f3edbf257f0eda74524a882bd54afc7d8b27c4508687943de5",
+    "text": "ಬಾಕಿ ಮೊತ್ತ ನೂರು ರೂಪಾಯ ಆಗಾಗಿದೆ"
+  },
+  {
+    "id": "balance-150-words",
+    "group": "reminder",
+    "sha256": "fba6940c20df4b5f1316a25800daadcceb62687dd006e33355ed0f60b63350e9",
+    "text": "ಆದ ನಾಗಿದೆ"
+  },
+  {
+    "id": "instalment-250-digits",
+    "group": "reminder",
+    "sha256": "72cfb0b3a05039c3624b4f39d6e4271f7a94423936b0120341d00236627c29f8",
+    "text": "ಇಾಗಿದೆ"
+  },
+  {
+    "id": "instalment-250-words",
+    "group": "reminder",
+    "sha256": "06d9588eb614e15c5a69b48dda045b552c636a3d03560754406afa18962d93c8",
+    "text": "ಈ ತಿಂಗಳ ಕಂತು ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯ ಆಗಿದೆ"
+  },
+  {
+    "id": "balance-250-digits",
+    "group": "reminder",
+    "sha256": "ae094fbb89e8989528edecc1563d37ef487429f2883703cc975d233044d647f4",
+    "text": "ಬಾಕಿ ಮೊತ್ತ ಇನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "balance-250-words",
+    "group": "reminder",
+    "sha256": "a4322943eb1d88d449807e294b3659b62879421457582c357bf089e3c3a43515",
+    "text": "ಬಾಕಿ ಮೊತ್ತ ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "instalment-350-digits",
+    "group": "reminder",
+    "sha256": "0746bb31831fc1bd2a2aaab387fe5d09e32b6e1817ea98449c72567e18c3029a",
+    "text": "ಈ ತಿಂಗಳಕ್ಕಂತೂ ಮುನ್ನೂರು ರೂಪಾಯಿ ಆಗಾಗಿದೆ"
+  },
+  {
+    "id": "instalment-350-words",
+    "group": "reminder",
+    "sha256": "6d442a1bbfb5af862c7d381c2fa9c61a2dd0327e3406c898d2b1f9e420454649",
+    "text": "ತಿಾಗಿದೆ"
+  },
+  {
+    "id": "balance-350-digits",
+    "group": "reminder",
+    "sha256": "b11d7218b8dd17bef3b485aa57f0fcc1344078dd43c6db899685b77949f8a89f",
+    "text": "ಬಾಕ ಮೊ ಮುಾಗಿದೆ"
+  },
+  {
+    "id": "balance-350-words",
+    "group": "reminder",
+    "sha256": "e7bccff9390746b7d0ea4dfa1c4a443720c4f49822519392006ba99ef259cd65",
+    "text": "ಬಾಕಿ ಮೊತ್ತ ಮುನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಿದೆ"
+  },
+  {
+    "id": "instalment-450-digits",
+    "group": "reminder",
+    "sha256": "ee6c249c8c32e6575113cdbc718378521cb82fa53d4d2cca1428124e0a77a18d",
+    "text": "ಈ ತಿಂಗಳ ಕಂತು ನನ್ನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "instalment-450-words",
+    "group": "reminder",
+    "sha256": "24a1c178ea9b2314c81193cd5edb0e885412295dcc601cc471d3b6813a1d5858",
+    "text": "ಆದ ನಾಗಿದೆ"
+  },
+  {
+    "id": "balance-450-digits",
+    "group": "reminder",
+    "sha256": "086cb6aed3ec831cc7c6edd4a318c7b44852ec774bbc22df9fbf07f038d30d0b",
+    "text": "ಬಾಕಿ ಮೊತ್ತ ನಾನ್ನೂರು ರೂಪಾಯ ಆಗಾಗಿದೆ"
+  },
+  {
+    "id": "balance-450-words",
+    "group": "reminder",
+    "sha256": "083cfbc5c264cb6f3f7f8476bc8c4422ca28d12e079373d49c32719f5357247c",
+    "text": "ಬಾಕಿ ಮೊತ್ತ ನಾನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "instalment-750-digits",
+    "group": "reminder",
+    "sha256": "9861f40ec434dc035ee98f52c7c041506aad3d7669528392e1be3403b64f1af6",
+    "text": "ಈ ತಿಂಗಳಕ್ಕಂತೂ ಏಳುನೂರು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "instalment-750-words",
+    "group": "reminder",
+    "sha256": "6e5babb0856c5594b04566dea30ab9d88c64f18196259488bc2c8e4cb765ed86",
+    "text": "ಈ ತಿಂಗಳ ಕಂತು ಏಳುನೂರ ಐವತ್ತು ರೂಪಾಯ ಆಗಿದೆ"
+  },
+  {
+    "id": "balance-750-digits",
+    "group": "reminder",
+    "sha256": "d8f7c0e1e2141bc11b41583778b199360be05672b20911f7b3ca2e10ad03079c",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "balance-750-words",
+    "group": "reminder",
+    "sha256": "39a52f8de035b4530fdc6763275c723eec54eb433cc041e7b8d170658937a5c2",
+    "text": "ಬಾಕಿ ಮೊತ್ತ ಏಳು ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ"
+  },
+  {
+    "id": "conditions_fast_c0_kn-IN_flash-repair",
+    "group": "stress",
+    "sha256": "21277358f8c9eeec6d3a3d7f7093b43d6193a1fb026023212bb9417c33aa0f9a",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "conditions_fast_c0_kn-IN_flash",
+    "group": "stress",
+    "sha256": "7f306cc3d70b13b1d1db06bdd490df9a8942893685d0704e844972a9ca8f91a4",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "conditions_fast_c0_kn-IN_latest-repair",
+    "group": "stress",
+    "sha256": "e82f17c467359b8a64aa5a02f190c83aafb9600cb39dd119a35e3a1e922114cc",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "conditions_fast_c0_kn-IN_latest",
+    "group": "stress",
+    "sha256": "13c56311d10d8314216f9c2047349d81ecdcca11a439989a7602dcd66d80cade",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "conditions_fast_n15_kn-IN_flash",
+    "group": "stress",
+    "sha256": "f8db76701181f31eef42250a8120455ad2eb0f298fa3f47a347154c0113cbd56",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "conditions_fast_n15_kn-IN_latest",
+    "group": "stress",
+    "sha256": "91d2accd03bbe5e24e7f8456920198f6ea7fcbd00d09fc11fd0ddc0681afee82",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "conditions_phone_c0_kn-IN_flash-repair",
+    "group": "stress",
+    "sha256": "218d46e094d2ca8cb90797b07209709741378070f706dd68e3d54371b3a30e37",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "conditions_phone_c0_kn-IN_flash",
+    "group": "stress",
+    "sha256": "13dc5fe913650fbb5d77057d6c83873dd0cdb9db1d0aa46c6d1ae93b27478c7b",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "conditions_phone_c0_kn-IN_latest-repair",
+    "group": "stress",
+    "sha256": "59af83ac77a34129833913f10c1743031411ba144710ee24028b7228ffa1e5a4",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "conditions_phone_c0_kn-IN_latest",
+    "group": "stress",
+    "sha256": "41860dc8347527ab7d7655f5b708fe155fdeeee5946d1eb9d735cb577ba38546",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "conditions_phone_n15_kn-IN_flash",
+    "group": "stress",
+    "sha256": "d08cede012d0a3554c67f944708bddd3de3584b0bb86f1f1dac92533657ec4a9",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "conditions_phone_n15_kn-IN_latest",
+    "group": "stress",
+    "sha256": "d903e84485717aa0c3001116e4495f4fb856ac9b014d2ba6a6f76ff605a45655",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_angry_n15_kn-IN_latest",
+    "group": "stress",
+    "sha256": "f49d4dec6ab7bdce19371e76125e819bad4d8f8a421e5756dbb456f1e428e323",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_angry_n50_kn-IN_latest",
+    "group": "stress",
+    "sha256": "3bd719f971f0ae34af644a4048dd4e3b9817f02b84528de437ac2c711b2c1fcc",
+    "text": "ಕೇವಲ ಐವತ್ತು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_happy_n15_kn-IN_latest",
+    "group": "stress",
+    "sha256": "da5cd1dfb85f955e01249eeebab08d54d1f16dc5b45b53f734bbaafcc70c1d3f",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_happy_n50_kn-IN_latest",
+    "group": "stress",
+    "sha256": "89d2d0021c61bf3aa5c66d644b5044ae3536ade508a5b0cfdc29806a76ebc558",
+    "text": "ಕೇವಲ ಐವತ್ತು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_plain_n15_kn-IN_latest",
+    "group": "stress",
+    "sha256": "9373edf704bfbdbbb1a712150d993b3607ad0270ec59f2546f74263b93f1ca85",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_plain_n50_kn-IN_latest",
+    "group": "stress",
+    "sha256": "4b6c1bc2f45745dfe4aeb31d2b4907dd24ab71f5fc015075f1cfb80a1368d1d2",
+    "text": "ಕೇವಲ ಐವತ್ತು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_sad_n15_kn-IN_latest",
+    "group": "stress",
+    "sha256": "5c88ac4e5134936215d0b458c7c74c529fc43c40d30466a2dc86c1cfce206d92",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_sad_n50_kn-IN_latest",
+    "group": "stress",
+    "sha256": "5111266f74890156f2ef8e1d460e923d88d92b61cab5daaed86dc7eb802e11c2",
+    "text": "ಕೇವಲ ಐವತ್ತು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_shout_n15_kn-IN_latest",
+    "group": "stress",
+    "sha256": "0198f9af2a9b2d30729e75783e438244b49f41c159f487c8404771c5cd62018a",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_shout_n50_kn-IN_latest",
+    "group": "stress",
+    "sha256": "791149045adc8dedf68ced7d0d157365d39767a47ae1346652e76ee5e9c358fd",
+    "text": "ಕೇವಲ ಐವತ್ತು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_whisper_n15_kn-IN_latest",
+    "group": "stress",
+    "sha256": "54df8e2af3bb3cd0de844bc564ad0c3ffbee73bc23219130f48c94e8295bcbaf",
+    "text": "ಕೇವಲ ಹದಿನೈದು ಟಿಕೆಟ್ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "delivery_whisper_n50_kn-IN_latest",
+    "group": "stress",
+    "sha256": "ad23499d9fac41f183acaa0aa5d22abfb50f0b066d39307584226119c708e18d",
+    "text": "ಕೇವಲ ಐವತ್ತು ಟಿಕೆಟ್ ಗಳು ಮಾತ್ರ ಉಳಿದಿವೆ"
+  },
+  {
+    "id": "numbers_code_c6_kn-IN_flash",
+    "group": "stress",
+    "sha256": "2a64e86dbe3f3c559d1cb0e914c9e8103bcb22cf758ea3b46d393a991391c428",
+    "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ ನಾಲ್ಕು ಎಂಟು ಎರಡು ಒಂದು ಆಗಿದೆ"
+  },
+  {
+    "id": "numbers_code_c6_kn-IN_latest",
+    "group": "stress",
+    "sha256": "fa936f64a8ffa8d271dde7ccfeb51c0f4d5ebaa8b11eec8432c78821583a978d",
+    "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಕೋಡ್ ನಾಲ್ಕು ಎಂಟು ಎರಡು ಒಂದು ಆಗಿದೆ"
+  },
+  {
+    "id": "numbers_decimal_c4_kn-IN_flash",
+    "group": "stress",
+    "sha256": "d0e61c709bb424bde9e92f649a00078fc636e400a7c70145a546d9edfbb7d417",
+    "text": "ನಿಲ್ದಾಣವು ಎರಡು ಪಾಯಿಂಟ್ ಐದು ಕಿ ಮಿ ದೂರದಲ್ಲಿದೆ"
+  },
+  {
+    "id": "numbers_decimal_c4_kn-IN_latest",
+    "group": "stress",
+    "sha256": "7952c3d6b1c20c990274420130461492b43446ee894c960cec525f1eac32277d",
+    "text": "ನಿಲ್ದಾಣವು ಎರಡು ಪಾಯಿಂಟ್ ಐದು ಕಿಮಿ ದೂರದಲ್ಲಿದೆ"
+  },
+  {
+    "id": "numbers_lakh_c2_kn-IN_flash",
+    "group": "stress",
+    "sha256": "b6e8c7b975a294e4c3a2a2c315f087ff0afff3a3f672738f306ae6481f2737ed",
+    "text": "ಮೊದಲನ ಬಹುಮಾನವು ಒಂದು ಲಕ್ಷದ ಐವತ್ತು ಸಾವಿರದ ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_lakh_c2_kn-IN_latest-repair",
+    "group": "stress",
+    "sha256": "f8606fa90fe35159d93f23f544678cc020297f75388bf4f46ef14278d5eb4342",
+    "text": "ಮೊದಲನೇ ಬಹುಮಾನವು ಒಂದು ಲಕ್ಷದ ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_lakh_c2_kn-IN_latest",
+    "group": "stress",
+    "sha256": "2cb68e9cbfd405349c9f086380f5e768fc5058c099f29e47e2290fac246b3c48",
+    "text": "ಮೊದಲನ ಬಹುಮಾನವು ಒಂದು ಲಕ್ಷದ ಐವತ್ತು ಸಾವಿರದ ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_odd_hundred_c0_kn-IN_flash-repair",
+    "group": "stress",
+    "sha256": "12ba27cbe0ebc849df4458fac1a58110365f6454a8e3f3786c403ec418731542",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_odd_hundred_c0_kn-IN_flash",
+    "group": "stress",
+    "sha256": "567d7c4a9d7d28d0d29f576e32ad2f22ce98d58654280eeb97780d85eab2a734",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_odd_hundred_c0_kn-IN_latest-repair",
+    "group": "stress",
+    "sha256": "583c2facc26297a784b03d985c6c5241bce45a1f5a31e98b63d1c67cb6e08d1c",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_odd_hundred_c0_kn-IN_latest",
+    "group": "stress",
+    "sha256": "08efd7bb9b93c3bba5d562e8f5e7a6aeb0aacf908448978aaa9de8e1256194e7",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ಬೆಲೆ ನೂರು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_pair_c7_kn-IN_flash",
+    "group": "stress",
+    "sha256": "393c7b82dc5e1ce57af38d19810b57e18df795d7458efc229a2ceb3dea216cf5",
+    "text": "ಎರಡು ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು ಒಂದು ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ"
+  },
+  {
+    "id": "numbers_pair_c7_kn-IN_latest",
+    "group": "stress",
+    "sha256": "d9fe0d557e0eb0391fdda5c539607adaa58a6f95f182ffc25e96419eef16cf7d",
+    "text": "ಎರಡು ಶರ್ಟ್ಸ್ ಖರೀದಿಸಿ ಮತ್ತು ಒಂದು ಉಚಿತವಾಗಿ ಪಡೆಯಿರಿ"
+  },
+  {
+    "id": "numbers_percent_c5_kn-IN_flash",
+    "group": "stress",
+    "sha256": "de10113b91a35e03d8c5ef7fd11481ae96e27aed84fa5b31a23458cbb7452214",
+    "text": "ಇಂದು ಶೇಕಡ ಹದಿನೈದು ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ"
+  },
+  {
+    "id": "numbers_percent_c5_kn-IN_latest",
+    "group": "stress",
+    "sha256": "315cc2a05d47b8e9bac4325f851a6f60cdba068acfc71599b9dd4b43d226b8d3",
+    "text": "ಇಂದು ಶೇಕಡ ಹದಿನೈದು ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ"
+  },
+  {
+    "id": "numbers_thousands_c1_kn-IN_flash-repair",
+    "group": "stress",
+    "sha256": "7e76d1369c7c7e244a1db89dfff41eca580dfb13a55f306b4395a33126b3e609",
+    "text": "ತಿಂಗಳ ಶುಲ್ಕ ಸಾವಿರದ ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_thousands_c1_kn-IN_flash",
+    "group": "stress",
+    "sha256": "0debd49c233540476a46936c01e58c3ba2f67f15db79f025796d7d28fb1c7132",
+    "text": "ತಿಂಗಳ ಶುಲ್ಕ ಒಂದು ಸಾವಿರದ ಇನ್ನೂರು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_thousands_c1_kn-IN_latest-repair",
+    "group": "stress",
+    "sha256": "f7a783896a0e47a2184f7c4cc6b38dc97fe91a95d693e6d35e48dbbd192efe99",
+    "text": "ತಿಂಗಳ ಶುಲ್ಕ ಒಂದು ಸಾವಿರದ ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_thousands_c1_kn-IN_latest",
+    "group": "stress",
+    "sha256": "ca0e18f2da11e9f558a3324ff153b9aad643ee683ede31ff8da0455cc50c23fb",
+    "text": "ತಿಂಗಳ ಶುಲ್ಕ ಒಂದು ಸಾವಿರದ ಇನ್ನೂರು ರೂಪಾಯಿಗಳು"
+  },
+  {
+    "id": "numbers_time_c3_kn-IN_flash",
+    "group": "stress",
+    "sha256": "2af7f763ea1cd51b113b1c825fdd8580df306cea4459789b7107193a18348e57",
+    "text": "ಸಂಜೆ ಆರು ನಲವತ್ತೈದ್ಕ್ಕೆೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ"
+  },
+  {
+    "id": "numbers_time_c3_kn-IN_latest",
+    "group": "stress",
+    "sha256": "196cc2c7121a5660a304d07b5bf8050ce05a21240a325d2e3704870c6910972e",
+    "text": "ಕಾರ್ಯಕ್ರಮವು ಸಂಜೆ ಆರು ನಲವತ್ತೈದಕ್ಕೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ"
+  },
+  {
+    "id": "chaitra_kn_conversation-150-1",
+    "group": "kn-voices",
+    "sha256": "dbc938f7f35ddb4ca9c88d9be3916b9b1c8c942c28ef605c3d7d3f5bd5cb59ac",
+    "text": "ರ"
+  },
+  {
+    "id": "chaitra_kn_conversation-150-2",
+    "group": "kn-voices",
+    "sha256": "5337f5f583425afb6619307a8f155f7bcec6d6edc4dee3b195a0c6dfb89f6458",
+    "text": "ಪ್ರವಿಕೆಟ್ರವು ರ"
+  },
+  {
+    "id": "chaitra_kn_conversation-150-3",
+    "group": "kn-voices",
+    "sha256": "32020ae8682f3563e38798c3ae50c3e7ce1b78fad62e27cbc31f275c2b99ca83",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-15-1",
+    "group": "kn-voices",
+    "sha256": "efb17320858ed47a34c982afd39ddc57c1af37603fe94867d0e02fa8de8a8cf2",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-15-2",
+    "group": "kn-voices",
+    "sha256": "7a942c3d90ba840bd4ef8a4718f68c527fdad35df7db6930c9d732051ce449b0",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-15-3",
+    "group": "kn-voices",
+    "sha256": "e94dc7e83952cf0a6442eb00a9495eefef2dda13805a8887ff15cdcdec14b81b",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-150-1",
+    "group": "kn-voices",
+    "sha256": "670debef79f41a03cf367006279c8c74b63583b23fca2519cb713e52bb3afb17",
+    "text": "ಆದ್ದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-150-2",
+    "group": "kn-voices",
+    "sha256": "9aab2ddea272d6322a2a154d61c9faa31f123655885cba7af24cfe79bcc3c77f",
+    "text": "ಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-150-3",
+    "group": "kn-voices",
+    "sha256": "6341f31715eb8a771a33a0e2e480fc75f0cf1fe93cd8cfc237e15b024a48926b",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-1500-1",
+    "group": "kn-voices",
+    "sha256": "477ce4bda59eeb77a4ac80ea1c102a6b7025d9202e647da993c19ed63c0d3ad9",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-1500-2",
+    "group": "kn-voices",
+    "sha256": "46a994fd24766fdf91269be19ffa250b308e6c929c480caf53255165fe01671e",
+    "text": "ಪ್ರವೇಶಟಿಕೆಟ್ರ ರಂದು ಸದ ೂಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-1500-3",
+    "group": "kn-voices",
+    "sha256": "5a5c4d3274f7d7d00a18c7dd6afef85914e0b8861becc9df909196b76b510c33",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-250-1",
+    "group": "kn-voices",
+    "sha256": "dc82e31db1b9cd87460b12c322a9e0d3e06cc9ee6ff046f49d5ee5998355624c",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ಇನ್ನೂ ಆಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-250-2",
+    "group": "kn-voices",
+    "sha256": "d2e6dcce09239bbb8b38d341a4ca70431d5d9a1b99d5e1e0d99d06c394c4cc3e",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-250-3",
+    "group": "kn-voices",
+    "sha256": "284b2ec2e8166c858a42685dffa51348e2e17b792a46b81359a7ca772b1e6f9d",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-50-1",
+    "group": "kn-voices",
+    "sha256": "27a630429bd6792a7b1bf48bbcaf5f528baff96fbda0fbb1a77cf96876e12899",
+    "text": "ಪ್ರವೇಶಟಿಕೆಟ್ರ ರವಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-50-2",
+    "group": "kn-voices",
+    "sha256": "c913d226f152bdf14fa15a6f810e0df618aff8d33f799dbfcdb515293fc87eba",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "darshan_kn_customer-50-3",
+    "group": "kn-voices",
+    "sha256": "02c8765f4277201bd2d235b53f235ae620f4386f3343de46b79243ac4d5c668d",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "manjunath_kn_ivr-150-1",
+    "group": "kn-voices",
+    "sha256": "435359e3a1b51a190979d48534aca263f794684b6990e01d508e9da9b42ebbe5",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ನೂ ಆಗಿದೆ"
+  },
+  {
+    "id": "manjunath_kn_ivr-150-2",
+    "group": "kn-voices",
+    "sha256": "5670b6d80355765d087131b8c9e1ac2813cc1cd463fb5e0be1de33d600d418ff",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ನೂ ಆಗಿದೆ"
+  },
+  {
+    "id": "manjunath_kn_ivr-150-3",
+    "group": "kn-voices",
+    "sha256": "6fe07d77b903a66155bd691d1bb42cc794de5538367e27d5e6bd2aff01b53d99",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ನೂ ಆಗಿದೆ"
+  },
+  {
+    "id": "prajwal_kn_narration-150-1",
+    "group": "kn-voices",
+    "sha256": "79a32fc0696b94ffdd4687a53821de4232a5c70e1645e22b623cd706b399b873",
+    "text": "ಆದ ರಾಗಿದೆ"
+  },
+  {
+    "id": "prajwal_kn_narration-150-2",
+    "group": "kn-voices",
+    "sha256": "009cf65e500a7da6c0288befa2d7629961c70ce7cb2092ebb086d348590067f4",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "prajwal_kn_narration-150-3",
+    "group": "kn-voices",
+    "sha256": "e1ca42d370e64654afaf51e793b3c2b98f885a14d0be4153bc4614fbc700c25d",
+    "text": "ಇ ರಾಗಿದೆ"
+  },
+  {
+    "id": "sahana_kn_customer-150-1",
+    "group": "kn-voices",
+    "sha256": "bfcb8a1c5402ac68140bdc9106a412c55e746eea46097ec9389cd1ca1f251de5",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ನೂ ಆಗಿದೆ"
+  },
+  {
+    "id": "sahana_kn_customer-150-2",
+    "group": "kn-voices",
+    "sha256": "cdbb9af45c45249ef650ea8103ef633500876e02b90756b933c597e39a0bb274",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ನೂ ಆಗಿದೆ"
+  },
+  {
+    "id": "sahana_kn_customer-150-3",
+    "group": "kn-voices",
+    "sha256": "828c4d30cce65ae8ce5c353e9e0e9b92e2d9ce26e2df5868d3d5d3051e39940b",
+    "text": "ಪ್ರವೇಶ ಟಿಕೆಟ್ ದರವು ರೂ ನೂ ಆಗಿದೆ"
+  },
+  {
+    "id": "shubh-150-1",
+    "group": "kn-voices",
+    "sha256": "ca313c1d4d73a9e113e628dca25b89985d525fe429db5e988fb02eb1d614d3ff",
+    "text": "ಪ್ರವೇಶಿಕೆಟ್ಗಾಗಿದೆ"
+  },
+  {
+    "id": "shubh-150-2",
+    "group": "kn-voices",
+    "sha256": "8b785d4a87d5cbb1cb602e7313a335709dacf9d0803fe8e41ba1a931afce6fac",
+    "text": "ಆದಾಗಿದೆ"
+  },
+  {
+    "id": "shubh-150-3",
+    "group": "kn-voices",
+    "sha256": "112e0d781690292c3b90324712f2764c88237ddeec4ca33f543adb5eb930ce13",
+    "text": "ಆದಾಗಿದೆ"
+  }
+]

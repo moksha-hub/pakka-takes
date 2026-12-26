@@ -1,0 +1,218 @@
+[
+  {
+    "id": "instalment-120-digits",
+    "amount": 120,
+    "context": "instalment",
+    "form": "digits",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು 120 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "8f6ecfafd22912843c0fae644d6b2ddf99ab38f332c86977364dff8407b72c88"
+  },
+  {
+    "id": "instalment-120-words",
+    "amount": 120,
+    "context": "instalment",
+    "form": "words",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು ನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 120 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "002e6934cc386d0fbb8241e3bae05bbcdafcbc8a7ebbda11aa8e2c9ad94e69a5"
+  },
+  {
+    "id": "balance-120-digits",
+    "amount": 120,
+    "context": "balance",
+    "form": "digits",
+    "script": "ಬಾಕಿ ಮೊತ್ತ 120 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 100 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "7c7b81dc48ce80a0f71c0f18193e9a271a93b72428f7b5d30a58b2dba49fd32c"
+  },
+  {
+    "id": "balance-120-words",
+    "amount": 120,
+    "context": "balance",
+    "form": "words",
+    "script": "ಬಾಕಿ ಮೊತ್ತ ನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 120 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "8c1adeda7d8d9da16ca488740069fd5026d34cd1665aabe8a625186b63d510f3"
+  },
+  {
+    "id": "instalment-150-digits",
+    "amount": 150,
+    "context": "instalment",
+    "form": "digits",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "2540fceba76c2cfc994da24185d5ad17272f8903d86fa681740d5d585ec86c5f"
+  },
+  {
+    "id": "instalment-150-words",
+    "amount": 150,
+    "context": "instalment",
+    "form": "words",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "d98bee26f1886a5f6682afbcbc3457f854643c468cef0320eef02ac2a91bd643"
+  },
+  {
+    "id": "balance-150-digits",
+    "amount": 150,
+    "context": "balance",
+    "form": "digits",
+    "script": "ಬಾಕಿ ಮೊತ್ತ 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 100 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "c9e73d3f485329f3edbf257f0eda74524a882bd54afc7d8b27c4508687943de5"
+  },
+  {
+    "id": "balance-150-words",
+    "amount": 150,
+    "context": "balance",
+    "form": "words",
+    "script": "ಬಾಕಿ ಮೊತ್ತ ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 150 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "fba6940c20df4b5f1316a25800daadcceb62687dd006e33355ed0f60b63350e9"
+  },
+  {
+    "id": "instalment-250-digits",
+    "amount": 250,
+    "context": "instalment",
+    "form": "digits",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು 250 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 200 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "72cfb0b3a05039c3624b4f39d6e4271f7a94423936b0120341d00236627c29f8"
+  },
+  {
+    "id": "instalment-250-words",
+    "amount": 250,
+    "context": "instalment",
+    "form": "words",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 250 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "06d9588eb614e15c5a69b48dda045b552c636a3d03560754406afa18962d93c8"
+  },
+  {
+    "id": "balance-250-digits",
+    "amount": 250,
+    "context": "balance",
+    "form": "digits",
+    "script": "ಬಾಕಿ ಮೊತ್ತ 250 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 200 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "ae094fbb89e8989528edecc1563d37ef487429f2883703cc975d233044d647f4"
+  },
+  {
+    "id": "balance-250-words",
+    "amount": 250,
+    "context": "balance",
+    "form": "words",
+    "script": "ಬಾಕಿ ಮೊತ್ತ ಇನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 250 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "a4322943eb1d88d449807e294b3659b62879421457582c357bf089e3c3a43515"
+  },
+  {
+    "id": "instalment-350-digits",
+    "amount": 350,
+    "context": "instalment",
+    "form": "digits",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು 350 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "0746bb31831fc1bd2a2aaab387fe5d09e32b6e1817ea98449c72567e18c3029a"
+  },
+  {
+    "id": "instalment-350-words",
+    "amount": 350,
+    "context": "instalment",
+    "form": "words",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು ಮುನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 350 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "6d442a1bbfb5af862c7d381c2fa9c61a2dd0327e3406c898d2b1f9e420454649"
+  },
+  {
+    "id": "balance-350-digits",
+    "amount": 350,
+    "context": "balance",
+    "form": "digits",
+    "script": "ಬಾಕಿ ಮೊತ್ತ 350 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 300 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "b11d7218b8dd17bef3b485aa57f0fcc1344078dd43c6db899685b77949f8a89f"
+  },
+  {
+    "id": "balance-350-words",
+    "amount": 350,
+    "context": "balance",
+    "form": "words",
+    "script": "ಬಾಕಿ ಮೊತ್ತ ಮುನ್ನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 350 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "e7bccff9390746b7d0ea4dfa1c4a443720c4f49822519392006ba99ef259cd65"
+  },
+  {
+    "id": "instalment-450-digits",
+    "amount": 450,
+    "context": "instalment",
+    "form": "digits",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು 450 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 400 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "ee6c249c8c32e6575113cdbc718378521cb82fa53d4d2cca1428124e0a77a18d"
+  },
+  {
+    "id": "instalment-450-words",
+    "amount": 450,
+    "context": "instalment",
+    "form": "words",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು ನಾನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 450 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "24a1c178ea9b2314c81193cd5edb0e885412295dcc601cc471d3b6813a1d5858"
+  },
+  {
+    "id": "balance-450-digits",
+    "amount": 450,
+    "context": "balance",
+    "form": "digits",
+    "script": "ಬಾಕಿ ಮೊತ್ತ 450 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 400 ರೂಪಾಯಿಯಾಗಿದೆ.",
+    "sha256": "086cb6aed3ec831cc7c6edd4a318c7b44852ec774bbc22df9fbf07f038d30d0b"
+  },
+  {
+    "id": "balance-450-words",
+    "amount": 450,
+    "context": "balance",
+    "form": "words",
+    "script": "ಬಾಕಿ ಮೊತ್ತ ನಾನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 450 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "083cfbc5c264cb6f3f7f8476bc8c4422ca28d12e079373d49c32719f5357247c"
+  },
+  {
+    "id": "instalment-750-digits",
+    "amount": 750,
+    "context": "instalment",
+    "form": "digits",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು 750 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "9861f40ec434dc035ee98f52c7c041506aad3d7669528392e1be3403b64f1af6"
+  },
+  {
+    "id": "instalment-750-words",
+    "amount": 750,
+    "context": "instalment",
+    "form": "words",
+    "script": "ಈ ತಿಂಗಳ ಕಂತು ಏಳುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಈ ತಿಂಗಳ ಕಂತು 750 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "6e5babb0856c5594b04566dea30ab9d88c64f18196259488bc2c8e4cb765ed86"
+  },
+  {
+    "id": "balance-750-digits",
+    "amount": 750,
+    "context": "balance",
+    "form": "digits",
+    "script": "ಬಾಕಿ ಮೊತ್ತ 750 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 700 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "d8f7c0e1e2141bc11b41583778b199360be05672b20911f7b3ca2e10ad03079c"
+  },
+  {
+    "id": "balance-750-words",
+    "amount": 750,
+    "context": "balance",
+    "form": "words",
+    "script": "ಬಾಕಿ ಮೊತ್ತ ಏಳುನೂರ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "heard": "ಬಾಕಿ ಮೊತ್ತ 750 ರೂಪಾಯಿ ಆಗಿದೆ.",
+    "sha256": "39a52f8de035b4530fdc6763275c723eec54eb433cc041e7b8d170658937a5c2"
+  }
+]

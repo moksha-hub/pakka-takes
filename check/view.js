@@ -50,7 +50,8 @@ function verdictBox(result, heading) {
   box.replaceChildren(
     node('small', heading),
     node('p', ''),
-    node('strong', verdict.pass ? 'PASS · safe to play' : 'HOLD · do not play'),
+    node('strong', verdict.pass ? 'PASS · automated checks matched' : 'HOLD · do not play'),
+    node('p', result.preventive ? 'Before synthesis, the Kannada amount was written in words. Script: '+result.preventive : ''),
     node('p', `Expected ${expected.join(', ')}.`),
     node('p', meaning === undefined ? '' : `Sarvam Prism: ${Math.round(meaning * 100)}% same meaning.`),
     node('p', result.firstReasons ? `First clip held: ${result.firstReasons.join('; ')}. This clip speaks the numbers as words.` : ''),

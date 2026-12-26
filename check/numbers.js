@@ -22,7 +22,7 @@ const CONFUSABLE = new Map([13, 14, 15, 16, 17, 18, 19].flatMap(n => {
   return [[n, tens], [tens, n]];
 }));
 
-function toAsciiDigits(text) {
+export function toAsciiDigits(text) {
   return Array.from(text, char => {
     const code = char.codePointAt(0);
     const digit = (code - FIRST_ZERO) % BLOCK;
@@ -74,7 +74,7 @@ export function judge({ expected, order = expected, readings, degraded, meaning 
     readings.length ? null : 'There is no speech evidence',
     ...readings.map(reading => problemWith(reading, expected, order)),
     degraded ? 'Dictate returned degraded output' : null,
-    meaning < MIN_MEANING ? 'Sarvam Prism says the meaning changed' : null,
+    !Number.isFinite(meaning) || meaning < MIN_MEANING || meaning > 1 ? 'Sarvam Prism meaning check failed' : null,
   ].filter(Boolean);
   return { pass: reasons.length === 0, reasons };
 }

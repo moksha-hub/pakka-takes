@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kannada regression lab · Pakka Takes</title>
+<link rel="stylesheet" href="../lab.css">
+<style>
+nav{margin-bottom:21px}h1{font-size:clamp(36px,5vw,62px)}.columns>*{flex:1 1 260px;min-width:0}select{width:100%}article{margin:4px 0 18px}article b{display:block;margin-bottom:6px;color:#b9f193;font-size:22px}article:first-child b{color:#ffbe91}article p{font-size:18px;min-height:44px;overflow-wrap:anywhere}article small{color:#c8d6ce}#detail{border-left:4px solid #42756d;padding-left:14px}.scroll{margin-bottom:20px}
+</style>
+<nav><a href="index.html">◖◗ Pakka Takes · Live checker</a><a href="#review">10-language cases</a><a href="#methods">Baselines</a></nav>
+<main><small>Kannada / Before playback</small>
+<h1>When ₹150 comes back as ₹100</h1>
+<p>We changed only how the amount was written, then generated the speech again. Compare Sarvam’s transcription with a separate Kannada IndicConformer running locally.</p>
+<div class="columns"><label>Sentence<select id="context">
+<option value="numbers_odd_hundred_c0_kn-IN_flash">Ticket · Flash</option>
+<option value="numbers_odd_hundred_c0_kn-IN_latest">Ticket · latest model</option>
+<option value="conditions_fast_c0_kn-IN_flash">Fast · Flash</option>
+<option value="conditions_fast_c0_kn-IN_latest">Fast · latest model</option>
+<option value="conditions_phone_c0_kn-IN_flash">8 kHz · Flash</option>
+<option value="conditions_phone_c0_kn-IN_latest">8 kHz · latest model</option>
+<option value="instalment">Monthly instalment · Flash</option>
+<option value="balance">Outstanding balance · Flash</option></select></label>
+<label>Expected amount<select id="amount"></select></label></div>
+<div class="columns" id="cards" aria-live="polite"></div>
+<p id="detail"></p>
+<p>Six ticket pairs gave the same 100 → 150 reading across both recognizers. On 12 new payment pairs, Saaras matched 0/12 digit versions and 12/12 word versions. The local recognizer sometimes produced fragments. Native listening is pending.</p>
+<h2 id="review">Beyond the amount</h2>
+<p>Explore 70 synthetic recordings. Change the intended message while keeping the stored transcript fixed. The preview checks text markers and digits only. A flagged case can reflect a transcription error.</p>
+<div class="columns"><label>Language<select id="lang"></select></label><label>Recorded prompt<select id="prompt"></select></label></div>
+<label><input type="checkbox" id="fault" style="display:inline"> Simulate a different instruction</label>
+<article id="trace"></article>
+<h2 id="methods">What did a simpler check catch?</h2>
+<p>Same 80 archived cases for every method. A planted error is an intentionally changed number. Unmodified clips can contain real errors. Their holds are not a false-positive rate.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Planted held /40</th><th>Unmodified held /40</th></tr></thead><tbody>
+<tr><td>Word error rate above 10%</td><td>40</td><td>17</td></tr>
+<tr><td>Word error rate above 20%</td><td>22</td><td>10</td></tr>
+<tr><td>Prism below 0.5</td><td>40</td><td>1</td></tr>
+<tr><td>Original Pakka</td><td>40</td><td>2</td></tr>
+</tbody></table></div>
+<a href="https://github.com/moksha-hub/pakka-takes/blob/main/REVIEW.md">Reproducibility and limits</a> · <a href="independent.json">Independent readings</a> · <a href="review.json">70 prompts</a>
+</main><script type="module" src="evidence.js"></script></html>

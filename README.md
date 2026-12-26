@@ -1,10 +1,14 @@
 # Pakka Takes
 
+[Kannada regression lab](https://moksha-hub.github.io/pakka-takes/check/evidence.html) · [Latest walkthrough](https://moksha-hub.github.io/pakka-takes/kannada.mp4) · [Reproduction, baseline comparison and limitations](REVIEW.md)
+
+Two recognizers returned 100 for six Kannada ticket recordings scripted as 150. Both returned 150 on six corresponding word-based retries. Native listening is pending. The live checker now spells six supported Kannada rupee amounts before synthesis and holds a failed rewrite for review. The separate offline recognizer is used in the regression study only.
+
 **Check that spoken audio says the right number before it plays.**
 
 [Open the checker](https://moksha-hub.github.io/pakka-takes/check/). Type an announcement, pick one of ten Indian languages and get PASS or HOLD.
 
-Sarvam Translate writes it, Bulbul speaks it, Saaras and Dictate listen back, Sarvam 105B reads any number words, and Sarvam Prism (on Token Factory) checks that the meaning survived. With your own API key it runs live from your browser; the key is not saved and goes only to api.sarvam.ai. Without a key it replays a recorded 15-ticket run. A PASS covers numbers written as digits, not units, pronunciation or translation quality.
+Sarvam Translate writes it, Bulbul speaks it, Saaras and Dictate listen back, Sarvam 105B reads any number words, and Sarvam Prism (on Token Factory) checks that the meaning survived. With your own API key it runs live from your browser; the key is not saved and goes only to api.sarvam.ai. Without a key it replays a recorded 15-ticket run. A PASS covers automated checks only. Selected templates also check code width, month, receipt status and Kannada rupee markers. Names and arbitrary dates, currencies and negation remain unsupported.
 
 **It caught a real failure.** In Kannada, `Rs 150` came back from speech as `Rs 100`, and the same happened for 120, 250, 350, 450 and 750. The checker held those clips, rewrote the numbers as words, and all six passed on the second attempt. [Evidence and limits](KANNADA.md).
 

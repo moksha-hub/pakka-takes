@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Kannada · Blind review</title>
+<style>body{max-width:680px;margin:8vh auto;padding:18px;background:#faf8ef;color:#143e36;font:18px/1.5 system-ui}audio,input{width:100%;display:block;margin:18px 0}input,button{font:inherit;box-sizing:border-box;padding:14px;border:1px solid #164137;border-radius:6px}button{background:#164137;color:white;cursor:pointer}button:disabled{opacity:.55}p{margin:20px 0}</style>
+<h1>Kannada listening review</h1>
+<p>Listen privately at a comfortable volume. Type the amount you hear in digits, even if it seems unexpected. Choose Unclear if unsure. You can stop at any time. No name, voice or network access is required.</p>
+<p lang="kn">ನೀವು ಕೇಳಿದ ಮೊತ್ತವನ್ನು ಅಂಕಿಗಳಲ್ಲಿ ಬರೆಯಿರಿ. ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸದಿದ್ದರೆ “Unclear” ಆಯ್ಕೆ ಮಾಡಿ.</p>
+<strong id="progress"></strong>
+<form id="form"><audio id="player" controls></audio>
+<label>Amount in digits<input id="value" required pattern="[0-9]{1,8}" inputmode="numeric" autocomplete="off"></label>
+<button id="next" disabled>Save answer</button> <button id="skip" disabled type="button">Unclear</button></form>
+<p>Download before closing. Refreshing clears this session. Use a new session for each listener.</p>
+<button id="export" disabled>Download responses</button>
+<script>
+const deck=/*DATA*/,results=[],el=id=>document.getElementById(id),player=el('player');
+function show(){
+ el('next').disabled=el('skip').disabled=true;
+ el('value').value='';
+ const i=results.length;
+ el('progress').textContent=i===deck.length?'Finished. Download your responses.':'Recording '+(i+1)+' / '+deck.length;
+ if(i===deck.length){el('form').hidden=true;return}
+ player.src='data:audio/wav;base64,'+deck[i].wav;
+}
+player.onended=()=>{if(player.played.length===1&&player.played.start(0)<.05&&player.played.end(0)>player.duration-.05)el('next').disabled=el('skip').disabled=false};
+function answer(n){
+ if(el('next').disabled)return;
+ results.push({id:deck[results.length].id,heard:n});el('export').disabled=false;show()
+}
+el('form').onsubmit=e=>{e.preventDefault();answer(Number(el('value').value))};
+el('skip').onclick=()=>answer(null);
+el('export').onclick=()=>{const a=document.createElement('a');a.download='responses-'+deck[0].id+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(results)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+show();
+</script></html>
