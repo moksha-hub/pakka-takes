@@ -1,0 +1,53 @@
+import {toAsciiDigits} from './numbers.js';
+// Strictly bounded patterns for the recorded fee/advance templates.
+const templates={
+ 'te-IN':{
+ labels:['మీ డెలివరీ ఫీ','మీ అడ్వాన్స్ పేమెంట్'],units:['రూపాయలు'],
+ words:['ఆరు-వందల-పది','ఆరు-వందల-యాభై'],
+ closing:['మీరు పేమెంట్ చేసే ముందు దయచేసి రెండు మొత్తాలను సరిచూసుకోండి']},
+ 'hi-IN':{
+ labels:['आपका डिलीवरी फ़ी','आपकी एडवांस पेमेंट'],units:['रूपीज़ है','रुपीज़ है'],
+ words:['छह-सौ-दस','छह-सौ-पचास'],
+ closing:['अदायगी करने से पहले, दोनों रक़म की ठीक से जाँच कर लें','अदायगी करने से पहले दोनों रकम की ठीक से जाँच कर लें']},
+ 'kn-IN':{
+ labels:['ನಿಮ್ಮ ಡೆಲಿವರಿ ಫೀ','ಅಡ್ವಾನ್ಸ್ ಪೇಮೆಂಟ್'],units:['ರೂಪಾಯಿ'],
+ words:['ಆರುನೂರ ಹತ್ತು','ಆರುನೂರ ಐವತ್ತು'],
+ closing:['ಪಾವತಿಸುವ ಮುನ್ನ ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ']}
+};
+const clean=s=>toAsciiDigits(s.normalize('NFC')).trim().replace(/\s+/gu,' ');
+export function parseInvoice(text,code){
+ if(typeof text!=='string'||!Object.hasOwn(templates,code))return null;
+ const t=templates[code];
+ let body=clean(text).replace(/[।.]$/u,'');
+ for(const ending of t.closing.map(clean)){
+  if(body.endsWith(' '+ending)){
+   body=body.slice(0,-ending.length).trim().replace(/[।.,]$/u,'');
+   break;
+  }
+ }
+ const parts=body.split(/[।.,] +/u);
+ if(parts.length!==2)return null;
+ const fields=[];
+ for(const part of parts){
+  const i=t.labels.map(clean).findIndex(l=>part.startsWith(l+' '));
+  if(i<0||fields[i]!==undefined)return null;
+  let token=part.slice(clean(t.labels[i]).length+1);
+  if(/^₹[1-9]\d{0,6}$/.test(token))token=token.slice(1);
+  else{
+   const unit=t.units.map(clean).find(u=>token.endsWith(' '+u));
+   if(!unit)return null;
+   token=token.slice(0,-unit.length-1);
+  }
+  const j=t.words.map(clean).indexOf(token);
+  if(j<0&&!/^[1-9]\d{0,6}$/.test(token))return null;
+  fields[i]=j<0?Number(token):[610,650][j];
+ }
+ return fields;
+}
+export function checkInvoice(row){
+ const readings=['captions','transcript','dictation'].map(label=>{
+  const hits=row.stages.filter(s=>s.label===label);
+  return hits.length===1?parseInvoice(hits[0].text,row.code):null;
+ });
+ return {readings,pass:row.degraded===false&&row.stages.length===3&&readings.every(x=>x?.[0]===610&&x[1]===650)};
+}

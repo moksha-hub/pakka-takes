@@ -42,3 +42,10 @@ Regeneration consumes credits. From a clean checkout with requests, Node 22 and 
 ## Other project components
 
 [Token Factory](trial_similarity.py) provides EmbeddingGemma 2 similarity scores for the [108-clip experiment](TRIAL.md). [Sarvam Prism](check/pipeline.js) scores meaning alongside exact values. [Mayura / Sarvam Translate](check/sarvam.js) localizes live announcements. [Document AI](check/notice.py) imports printed notices. The replay links those earlier experiments without running paid APIs in the browser.
+
+
+## Follow-up · What counts as a price?
+
+The original replay preserves the Telugu HOLD. The [invoice comparison](https://moksha-hub.github.io/pakka-takes/check/studio.html#prices) shows the same stored evidence with a separate [template parser](check/invoice.js). It recognizes each fee label once, requires a currency marker, and accepts only known closing text or no closing text. It can read digit amounts and the two observed written prices. All three stages must match the source fields. The Telugu check now passes and the Kannada mismatch stays held. A simulated swap changes only one transcript. No new audio was generated.
+
+Run `node --test check/tests/invoice.test.js` for the recorded examples and generated text permutations. These are development checks on three known templates. Broader language accuracy remains unmeasured.
