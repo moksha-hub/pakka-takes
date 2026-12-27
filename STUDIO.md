@@ -49,3 +49,16 @@ Regeneration consumes credits. From a clean checkout with requests, Node 22 and 
 The original replay preserves the Telugu HOLD. The [invoice comparison](https://moksha-hub.github.io/pakka-takes/check/studio.html#prices) shows the same stored evidence with a separate [template parser](check/invoice.js). It recognizes each fee label once, requires a currency marker, and accepts only known closing text or no closing text. It can read digit amounts and the two observed written prices. All three stages must match the source fields. The Telugu check now passes and the Kannada mismatch stays held. A simulated swap changes only one transcript. No new audio was generated.
 
 Run `node --test check/tests/invoice.test.js` for the recorded examples and generated text permutations. These are development checks on three known templates. Broader language accuracy remains unmeasured.
+
+## Can the right digits pay the wrong bill?
+
+[Try a label swap](https://moksha-hub.github.io/pakka-takes/check/studio.html#challenge). The sandbox accepts two distinct whole rupee values. It generates text locally and shows the parsed fee and advance. It never calls a speech API.
+
+Run `node --test check/tests/challenge.test.js` under Node 22. Each of 100 amount pairs appears in Hindi, Kannada and Telugu in eight forms. Both the original and reversed clause order are valid. The other six change values, swap labels, repeat a label or price, omit a field or add a charge.
+
+|Rule|Invalid passed (1,800)|Valid held (600)|
+|---|---:|---:|
+|Numbers in order|600|300|
+|Compare by label|0|0|
+
+The simpler rule misses swapped labels and repeated fee labels, and rejects reordered clauses. This is a controlled regression suite built around known grammars. Repeating a pattern across prices does not produce independent evidence of performance on natural speech. No new recordings or user trials are included.

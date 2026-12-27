@@ -2,16 +2,26 @@
 <title>Pakka Takes · Two prices, two checks</title>
 <style>
 *{box-sizing:border-box}body{max-width:960px;margin:auto;padding:22px 5% 60px;background:#f8f8f0;font:16px/1.5 system-ui;color:#133b32}
-header,nav,.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}header{padding-bottom:14px;border-bottom:1px solid #b5c9bd}a{color:#086851;font-weight:650}h1,h2{font:bold clamp(32px,4vw,48px)/1.12 Georgia;margin:25px 0 12px}h2{font-size:25px}p{max-width:76ch;margin:10px 0 16px}select,button{max-width:100%;font:inherit;border-radius:8px;border:1px solid #8cb4a3;padding:10px;color:inherit;background:white;cursor:pointer}button{background:#114639;color:white}
+header,nav,.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}header{padding-bottom:14px;border-bottom:1px solid #b5c9bd}a{color:#086851;font-weight:650}h1,h2{font:bold clamp(32px,4vw,48px)/1.12 Georgia;margin:25px 0 12px}h2{font-size:25px}p{max-width:76ch;margin:10px 0 16px}input,select,button{max-width:100%;font:inherit;border-radius:8px;border:1px solid #8cb4a3;padding:10px;color:inherit;background:white;cursor:pointer}button{background:#114639;color:white}
 article{margin:15px 0;padding:20px;background:white;border:1px solid #c0d4cb;border-radius:14px}strong{font-size:20px}b{color:#934020}.ok{color:#006247}.row{padding:10px 0;border-top:1px solid #e0e7df}summary{cursor:pointer}small{color:#50685e}#role{font-size:20px}#test{width:100%}#note{background:#e6f0e9;padding:12px}details p{overflow-wrap:anywhere}
 </style>
 <header><strong>◖◗ Pakka Takes</strong><a href="transfer.html">108-clip trial</a><a href="collisions.html">Price collisions</a><a href="./">Live checker</a><a href="https://github.com/moksha-hub/pakka-takes/blob/main/STUDIO.md">Methods</a></header>
 <h1>Right subtitles. Wrong prices?</h1>
 <p>Delivery fee <strong>₹610</strong> · Advance <strong>₹650</strong></p>
 <p>Content Studio dubbed one English reminder into three languages. Compare the captions with the speech readings, then try a Kannada resynthesis with number words.</p>
-<nav><select id="lang" aria-label="Recording"><option value="kn-IN">Kannada · Studio dub</option><option value="control">Kannada · digit control</option><option value="repair">Kannada · word repair</option><option value="hi-IN">Hindi · Studio dub</option><option value="te-IN">Telugu · Studio dub</option></select><button id="flip">Try word repair</button></nav>
+<p><a href="#challenge">Test your own invoice amounts ↓</a></p><nav><select id="lang" aria-label="Recording"><option value="kn-IN">Kannada · Studio dub</option><option value="control">Kannada · digit control</option><option value="repair">Kannada · word repair</option><option value="hi-IN">Hindi · Studio dub</option><option value="te-IN">Telugu · Studio dub</option></select><button id="flip">Try Kannada word repair</button></nav>
 <article aria-live="polite" id="result">Loading readings…</article>
 <small>Recorded API outputs. PASS checks the ordered figures only. A changed transcript can reflect synthesis or recognition. Native listening is pending.</small>
+<h2 id="challenge">Right digits, wrong bill?</h2>
+<p>Change either price. Select “Swapped labels” to keep the digits in order while changing what each price means.</p>
+<nav>
+<label>Fee ₹ <input id="fee" inputmode="numeric" size="7" maxlength="7" value="610"></label>
+<label>Advance ₹ <input id="advance" inputmode="numeric" size="7" maxlength="7" value="650"></label>
+<select id="locale" aria-label="Test language"><option value="kn-IN">Kannada</option><option value="hi-IN">Hindi</option><option value="te-IN">Telugu</option></select>
+<select id="scenario" aria-label="Text change"></select>
+</nav>
+<article aria-live="polite" id="comparison"></article>
+<small>Generated text only · 2,400 template checks. Comparing numbers in order passed 600 of 1,800 invalid examples and held 300 of 600 valid ones. Checking labels made neither error on this set. These are development tests, not speech accuracy estimates.</small>
 <h2 id="prices">Does “both amounts” mean a third price?</h2>
 <p>In Telugu, the caption reader counted the word for “two” in the closing reminder. The new check reads only prices attached to the two invoice labels and accepts a known closing phrase.</p>
 <nav><select id="audit" aria-label="Invoice language"><option value="te-IN">Telugu</option><option value="kn-IN">Kannada</option><option value="hi-IN">Hindi</option></select><button id="fault">Simulate swapped prices</button></nav>
@@ -30,6 +40,26 @@ const $=id=>document.getElementById(id);
 function add(el,tag,t){const x=document.createElement(tag);x.textContent=t;el.append(x);return x}
 const exact=v=>Array.isArray(v)&&v.length===2&&v[0]===610&&v[1]===650;
 for(const [, ,name] of exercises)$('test').add(new Option(name));
+import {examples,compare} from './challenge.js';
+for(const [name] of examples('kn-IN',610,650))$('scenario').add(new Option(name));
+$('scenario').selectedIndex=3;
+function replay(){
+ const box=$('comparison');box.replaceChildren();
+ const v=[$('fee').value,$('advance').value],code=$('locale').value;
+ if(v.some(x=>!(/^[1-9][0-9]{0,6}$/).test(x))||v[0]===v[1]){
+  add(box,'p','Enter two different positive whole rupee amounts without leading zeros.');return;
+ }
+ const [a,b]=v.map(Number),[,text]=examples(code,a,b)[$('scenario').selectedIndex];
+ const r=compare(text,code,a,b);
+ add(box,'p',text).lang=code;
+ const line=add(box,'div','');line.className='row';
+ for(const [label,ok] of [['Number order',r.ordered],['Invoice labels',r.pass]])
+  add(line,'b',label+' · '+(ok?'PASS':'HOLD')).className=ok?'ok':'';
+ add(box,'p',r.reason);
+ if(r.fields)add(box,'div','Read as fee ₹'+r.fields[0]+' and advance ₹'+r.fields[1]);
+}
+for(const id of ['fee','advance','locale','scenario'])$(id).oninput=replay;
+replay();
 function challenge(){
  const [s]=exercises[$('test').selectedIndex];
  $('role').textContent=s;
@@ -72,9 +102,10 @@ try{
   add(line,'span',label);add(line,'strong',v?.join('   /   ')||'Unclear');
   add(details,'p',label+' · '+text)
  });
- box.append(details);$('flip').textContent=key==='repair'?'Compare digit control':'Try word repair';
+ box.append(details);document.getElementById('flip').hidden=['hi-IN','te-IN'].includes(key);$('flip').textContent=key==='repair'?'Compare digit control':'Try Kannada word repair';
  }
  $('lang').onchange=render;
  $('flip').onclick=()=>{$('lang').value=$('lang').value==='repair'?'control':'repair';render()};render();if(location.hash==="#prices")$("prices").scrollIntoView();
 }catch{$('result').textContent='Results unavailable. Reload to retry.'}
 </script></html>
+

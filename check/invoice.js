@@ -51,3 +51,12 @@ export function checkInvoice(row){
  });
  return {readings,pass:row.degraded===false&&row.stages.length===3&&readings.every(x=>x?.[0]===610&&x[1]===650)};
 }
+
+export function compareFields(text,code,fee,advance){
+ const fields=parseInvoice(text,code);
+ const valid=[fee,advance].every(n=>Number.isSafeInteger(n)&&n>0&&n<=9999999);
+ const pass=valid&&fields?.[0]===fee&&fields[1]===advance;
+ return {pass,fields,reason:!valid?'Invalid invoice':!fields?'Unrecognized template':pass?'Both labels match':
+ fields[0]===advance&&fields[1]===fee?'Prices swapped':
+ ['Fee','Advance'].flatMap((name,i)=>fields[i]===[fee,advance][i]?[]:[name+' expected ₹'+[fee,advance][i]+', read ₹'+fields[i]]).join(' · ')};
+}
