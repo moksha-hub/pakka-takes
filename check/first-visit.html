@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pakka Takes | First visit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f0;color:#133b32;font:17px/1.55 system-ui}main{max-width:640px;margin:8vh auto;padding:24px}h1{font: bold 42px/1.1 Georgia}label{display:block;margin:24px 0}button,a{font:inherit;color:white;background:#114639;padding:12px 18px;border:0;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block}button:disabled{opacity:.45}input{width:18px;height:18px}header{display:flex;align-items:center;justify-content:space-between;padding:5px 4%;height:64px;color:#963b17}iframe{width:100%;height:calc(100dvh - 64px);border:0;display:block}video{width:100%;background:black}[hidden]{display:none}#error{color:#943511}
+</style>
+<main id="intro">
+<strong>PAKKA TAKES &nbsp; / &nbsp; First visit</strong>
+<h1>Try Pakka for one minute</h1>
+<p>Use desktop Chrome or Edge. Choose <strong>This Tab</strong> when asked. Only this tab is recorded, without sound, camera or microphone. Use sample data only. Stop whenever you like.</p>
+<p>You can review or delete the recording before sharing it. Nothing uploads automatically. Anyone with the public link could view or copy the video.</p>
+<label><input type="checkbox" id="agree"> I have never seen Pakka before and agree to this screen recording for the Sarvam hackathon.</label>
+<button id="start" disabled>Choose this tab and begin</button>
+<p role="alert" id="error"></p>
+</main>
+<section hidden id="trial"><header><strong id="time">Recording · 60s</strong><button id="stop">Stop recording</button></header><iframe title="Pakka Takes" sandbox="allow-scripts allow-same-origin"></iframe></section>
+<main hidden id="review"><h1>Review your recording</h1>
+<video controls playsinline></video>
+<p>Check for private information. If you want to share this clip, download it and send it to the person who invited you. Tell them your role (no name), whether you needed help and what confused or surprised you.</p>
+<label><input type="checkbox" disabled id="permission"> I approve this clip for the Sarvam hackathon and for public viewing by anyone with the link.</label>
+<a hidden id="save" download="Pakka-first-visit-public-approved.webm">Download approved clip</a>
+<button id="discard">Discard local preview</button></main>
+<script>
+const el=id=>document.getElementById(id), devices=navigator.mediaDevices;
+el('agree').onchange=()=>el('start').disabled=!el('agree').checked;
+el('permission').onchange=()=>el('save').hidden=!el('permission').checked;
+el('discard').onclick=()=>{URL.revokeObjectURL(el('save').href);location.replace('about:blank')};
+el('start').onclick=async()=>{
+ let stream,rec,timer;
+ const release=()=>{clearInterval(timer);stream?.getTracks().forEach(t=>t.stop())};
+ el('start').disabled=true;
+ el('error').textContent='';
+ try{
+  if(!devices?.setCaptureHandleConfig || !window.MediaRecorder)throw Error();
+  const handle=crypto.randomUUID();
+  devices.setCaptureHandleConfig({handle,permittedOrigins:[location.origin]});
+  stream=await devices.getDisplayMedia({video:{displaySurface:'browser'},audio:false,preferCurrentTab:true,selfBrowserSurface:'include',monitorTypeSurfaces:'exclude',surfaceSwitching:'exclude'});
+  const [track]=stream.getVideoTracks();
+  const valid=()=>track.getSettings().displaySurface==='browser'&&track.getCaptureHandle?.()?.handle===handle;
+  if(!valid())throw Error();
+  const chunks=[];
+  rec=new MediaRecorder(stream,{mimeType:'video/webm',videoBitsPerSecond:1500000});
+  const finish=()=>{if(rec.state==='recording')rec.stop();release()};
+  el('stop').onclick=track.onended=finish;
+  track.oncapturehandlechange=()=>{if(!valid())finish()};
+  rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
+  rec.onstop=()=>{
+   release();el('trial').hidden=true;
+   if(!chunks.length){el('intro').hidden=false;el('error').textContent='No video was saved.';return}
+   const url=URL.createObjectURL(new Blob(chunks,{type:'video/webm'}));
+      const preview=document.querySelector('video');
+   preview.onloadeddata=()=>{if(preview.videoWidth)el('permission').disabled=false};
+   preview.onerror=()=>{el('permission').disabled=true;el('save').hidden=true;el('review').querySelector('p').textContent='The browser could not read this video. Please discard it.'};
+   preview.src=el('save').href=url;
+   el('review').hidden=false;
+  };
+  el('intro').hidden=true;el('trial').hidden=false;
+  document.querySelector('iframe').src='studio.html';
+  rec.start();
+  let left=60;
+  timer=setInterval(()=>{el('time').textContent='Recording · '+(--left)+'s';if(left<=0)finish()},1000);
+ }catch(e){
+  release();el('trial').hidden=true;el('intro').hidden=false;el('start').disabled=false;
+  el('error').textContent='Recording did not start. Use a recent desktop Chrome or Edge and select this exact tab.';
+ }
+};
+</script></html>
+
