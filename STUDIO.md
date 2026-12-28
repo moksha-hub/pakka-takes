@@ -46,7 +46,7 @@ Regeneration consumes credits. From a clean checkout with requests, Node 22 and 
 
 ## Follow-up · What counts as a price?
 
-The original replay preserves the Telugu HOLD. The [invoice comparison](https://moksha-hub.github.io/pakka-takes/check/studio.html#prices) shows the same stored evidence with a separate [template parser](check/invoice.js). It recognizes each fee label once, requires a currency marker, and accepts only known closing text or no closing text. It can read digit amounts and the two observed written prices. All three stages must match the source fields. The Telugu check now passes and the Kannada mismatch stays held. A simulated swap changes only one transcript. No new audio was generated.
+The original number-order method held the Telugu example. The main replay now uses the invoice parser. The [invoice comparison](https://moksha-hub.github.io/pakka-takes/check/studio.html#prices) shows the same stored evidence with a separate [template parser](check/invoice.js). It recognizes each fee label once, requires a currency marker, and accepts only known closing text or no closing text. It can read digit amounts and the two observed written prices. All three stages must match the source fields. The Telugu check now passes and the Kannada mismatch stays held. A simulated swap changes only one transcript. No new audio was generated.
 
 Run `node --test check/tests/invoice.test.js` for the recorded examples and generated text permutations. These are development checks on three known templates. Broader language accuracy remains unmeasured.
 
@@ -62,3 +62,11 @@ Run `node --test check/tests/challenge.test.js` under Node 22. Each of 100 amoun
 |Compare by label|0|0|
 
 The simpler rule misses swapped labels and repeated fee labels, and rejects reordered clauses. This is a controlled regression suite built around known grammars. Repeating a pattern across prices does not produce independent evidence of performance on natural speech. No new recordings or user trials are included.
+
+## Audit a saved take
+
+The main replay checks the two invoice fields in each stored caption, Saaras reading and Dictate reading. For both matched Kannada resyntheses it also requires raw and finished Dictate text to agree with the invoice. The original Kannada dub and digit control remain held. The Hindi and Telugu dubs and Kannada word repair match. These are five previously recorded examples, with no new audio or human labels.
+
+Download JSON to inspect the expected values, the per-stage readings in fee/advance order, and the decision. The separate editable transcript exercise never changes these records. Its number-order comparison is available under details. It restricts inputs to distinct positive whole amounts up to seven digits and known template wording.
+
+Run `python check/tests/studio_ui.py` with Python Playwright and its Chromium browser installed, from a clean checkout. It checks both viewport widths, all five reports, all 24 language/scenario combinations and custom edits.

@@ -4,24 +4,28 @@
 *{box-sizing:border-box}body{max-width:960px;margin:auto;padding:22px 5% 60px;background:#f8f8f0;font:16px/1.5 system-ui;color:#133b32}
 header,nav,.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}header{padding-bottom:14px;border-bottom:1px solid #b5c9bd}a{color:#086851;font-weight:650}h1,h2{font:bold clamp(32px,4vw,48px)/1.12 Georgia;margin:25px 0 12px}h2{font-size:25px}p{max-width:76ch;margin:10px 0 16px}input,select,button{max-width:100%;font:inherit;border-radius:8px;border:1px solid #8cb4a3;padding:10px;color:inherit;background:white;cursor:pointer}button{background:#114639;color:white}
 article{margin:15px 0;padding:20px;background:white;border:1px solid #c0d4cb;border-radius:14px}strong{font-size:20px}b{color:#934020}.ok{color:#006247}.row{padding:10px 0;border-top:1px solid #e0e7df}summary{cursor:pointer}small{color:#50685e}#role{font-size:20px}#test{width:100%}#note{background:#e6f0e9;padding:12px}details p{overflow-wrap:anywhere}
+textarea{width:100%;border:1px solid #8cb4a3;border-radius:8px;padding:12px;font:inherit;color:inherit;resize:vertical}#comparison strong,#result strong:first-child{display:block;line-height:1.3}#comparison details,#result details{margin-top:15px}article[data-ok]{border-left:5px solid #ad561d}article[data-ok=true]{border-left-color:#08785a}#role{overflow-wrap:anywhere}summary{color:#086851;font-weight:600}#result a{display:inline-block;margin-top:12px}input{cursor:text}h2{scroll-margin-top:15px}
 </style>
 <header><strong>◖◗ Pakka Takes</strong><a href="transfer.html">108-clip trial</a><a href="collisions.html">Price collisions</a><a href="./">Live checker</a><a href="https://github.com/moksha-hub/pakka-takes/blob/main/STUDIO.md">Methods</a></header>
-<h1>Right subtitles. Wrong prices?</h1>
+<h1>Do both prices match the invoice?</h1>
 <p>Delivery fee <strong>₹610</strong> · Advance <strong>₹650</strong></p>
-<p>Content Studio dubbed one English reminder into three languages. Compare the captions with the speech readings, then try a Kannada resynthesis with number words.</p>
-<p><a href="#challenge">Test your own invoice amounts ↓</a></p><nav><select id="lang" aria-label="Recording"><option value="kn-IN">Kannada · Studio dub</option><option value="control">Kannada · digit control</option><option value="repair">Kannada · word repair</option><option value="hi-IN">Hindi · Studio dub</option><option value="te-IN">Telugu · Studio dub</option></select><button id="flip">Try Kannada word repair</button></nav>
+<p>Compare the original Content Studio dub with a Kannada recording made using number words. Each reading must match both invoice labels.</p>
+<p><a href="#challenge">Check your own transcript ↓</a></p><nav><select id="lang" aria-label="Recording"><option value="kn-IN">Kannada · Studio dub</option><option value="control">Kannada · digit control</option><option value="repair">Kannada · word repair</option><option value="hi-IN">Hindi · Studio dub</option><option value="te-IN">Telugu · Studio dub</option></select><button id="flip">Try Kannada word repair</button></nav>
 <article aria-live="polite" id="result">Loading readings…</article>
-<small>Recorded API outputs. PASS checks the ordered figures only. A changed transcript can reflect synthesis or recognition. Native listening is pending.</small>
+<small>Stored API results. A match only confirms agreement across text readings. The audio still needs a native listener.</small>
 <h2 id="challenge">Right digits, wrong bill?</h2>
-<p>Change either price. Select “Swapped labels” to keep the digits in order while changing what each price means.</p>
+<p>Choose an example or paste a transcript in the format shown. Each price must belong to the right label. Text stays in this tab.</p>
 <nav>
 <label>Fee ₹ <input id="fee" inputmode="numeric" size="7" maxlength="7" value="610"></label>
 <label>Advance ₹ <input id="advance" inputmode="numeric" size="7" maxlength="7" value="650"></label>
 <select id="locale" aria-label="Test language"><option value="kn-IN">Kannada</option><option value="hi-IN">Hindi</option><option value="te-IN">Telugu</option></select>
 <select id="scenario" aria-label="Text change"></select>
 </nav>
+<label for="paste">Transcript · sample data only</label>
+<textarea id="paste" rows="3" maxlength="1200" spellcheck="false"></textarea>
+<small id="mode"></small>
 <article aria-live="polite" id="comparison"></article>
-<small>Generated text only · 2,400 template checks. Comparing numbers in order passed 600 of 1,800 invalid examples and held 300 of 600 valid ones. Checking labels made neither error on this set. These are development tests, not speech accuracy estimates.</small>
+<small>Template tests · 2,400 template checks. Comparing numbers in order passed 600 of 1,800 invalid examples and held 300 of 600 valid ones. Checking labels made neither error on this set. These are development tests, not speech accuracy estimates.</small>
 <h2 id="prices">Does “both amounts” mean a third price?</h2>
 <p>In Telugu, the caption reader counted the word for “two” in the closing reminder. The new check reads only prices attached to the two invoice labels and accepts a known closing phrase.</p>
 <nav><select id="audit" aria-label="Invoice language"><option value="te-IN">Telugu</option><option value="kn-IN">Kannada</option><option value="hi-IN">Hindi</option></select><button id="fault">Simulate swapped prices</button></nav>
@@ -33,6 +37,7 @@ article{margin:15px 0;padding:20px;background:white;border:1px solid #c0d4cb;bor
 <article aria-live="polite"><p id="role"></p><div id="note"></div></article>
 <small>These are isolated text tests. A template outside the supported grammar goes to review. No customer was called.</small>
 <script type="module">
+import {auditTake} from './take.js';
 import {checkInvoice} from './invoice.js';
 import {exercises,verifyRoles} from './roles.js';
 import {numbersIn} from './numbers.js';
@@ -44,20 +49,27 @@ import {examples,compare} from './challenge.js';
 for(const [name] of examples('kn-IN',610,650))$('scenario').add(new Option(name));
 $('scenario').selectedIndex=3;
 function replay(){
- const box=$('comparison');box.replaceChildren();
+ const box=$('comparison');box.replaceChildren();box.removeAttribute('data-ok');
  const v=[$('fee').value,$('advance').value],code=$('locale').value;
+ const custom=$('scenario').value==='Custom text';
+ $('mode').textContent=custom?'Custom text · invoice edits keep your transcript. Choose an example to reset.':'Generated example · editing the transcript switches to custom text.';
  if(v.some(x=>!(/^[1-9][0-9]{0,6}$/).test(x))||v[0]===v[1]){
   add(box,'p','Enter two different positive whole rupee amounts without leading zeros.');return;
  }
- const [a,b]=v.map(Number),[,text]=examples(code,a,b)[$('scenario').selectedIndex];
- const r=compare(text,code,a,b);
- add(box,'p',text).lang=code;
- const line=add(box,'div','');line.className='row';
- for(const [label,ok] of [['Number order',r.ordered],['Invoice labels',r.pass]])
-  add(line,'b',label+' · '+(ok?'PASS':'HOLD')).className=ok?'ok':'';
- add(box,'p',r.reason);
- if(r.fields)add(box,'div','Read as fee ₹'+r.fields[0]+' and advance ₹'+r.fields[1]);
+ const [a,b]=v.map(Number);
+ if(!custom)$('paste').value=examples(code,a,b)[$('scenario').selectedIndex][1];
+ $('paste').lang=code;
+ const r=compare($('paste').value,code,a,b);
+ box.dataset.ok=r.pass;
+ const reason=r.reason==='Prices swapped'?'Fee and advance are reversed':r.reason;
+ add(box,'strong',(r.pass?'PASS · ':'HOLD · ')+reason).className=r.pass?'ok':'';
+ if(r.fields)add(box,'p','Read as fee ₹'+r.fields[0]+' and advance ₹'+r.fields[1]+'.');
+ else add(box,'p','Use both labels exactly once with the currency wording shown in Original.');
+ const details=add(box,'details','');add(details,'summary','Compare with number order alone');
+ add(details,'p',(r.ordered?'PASS':'HOLD')+' · This simpler check ignores what each price is for. It does not decide the result.');
 }
+$('scenario').add(new Option('Custom text'));
+$('paste').oninput=()=>{$('scenario').value='Custom text';replay()};
 for(const id of ['fee','advance','locale','scenario'])$(id).oninput=replay;
 replay();
 function challenge(){
@@ -75,7 +87,7 @@ try{
   if(swap)speech.text=speech.text.replace(/610|650/g,n=>n==='610'?'650':'610');
   const {pass,readings}=checkInvoice(row);
   const el=$('invoice');el.replaceChildren();
-  add(el,'strong',(swap?'Simulated · ':'Recorded · ')+(pass?'PASS':'HOLD'));
+  el.dataset.ok=pass;add(el,'strong',(swap?'Simulated · ':'Recorded · ')+(pass?'PASS':'HOLD'));
   add(el,'p','Original caption extraction · '+row.stages[0].values.join(' / '));
   readings.forEach((v,i)=>{
    const line=add(el,'div','');line.className='row';
@@ -89,23 +101,28 @@ try{
  $('audit').onchange=()=>{swap=false;audit()};audit();
  function render(){
  const key=$('lang').value,r=rows.find(x=>x.code===key),take=key==='repair'?repair:control;
- const readings=r?r.stages.map(x=>[x.text,x.values]):[[take.script,[610,650]],[take.heard,numbersIn(take.heard)],[take.dictate.finished,numbersIn(take.dictate.finished)]];
- const pass=readings.every(x=>exact(x[1]))&&!(r?r.degraded:take.dictate.degraded);
- const box=$('result');box.replaceChildren();
- const title=add(box,'b',pass?'PASS · figures match':key==='te-IN'?'HOLD · caption reader also counted “two”':'HOLD · two prices returned as one');
+ const code=r?.code??'kn-IN';
+ const {pass,checks,complete}=auditTake(r??take,code);
+ const box=$('result');box.replaceChildren();box.dataset.ok=pass;
+ const title=add(box,'strong',pass?'PASS · Both prices match':!complete?'HOLD · Incomplete evidence':'HOLD · Review the invoice before playback');
  if(pass)title.className='ok';
  add(box,'p',r?'Content Studio · preset voice':'Sarvam’s latest TTS model · matched voice and settings');
- const details=document.createElement('details');add(details,'summary','View original text and transcripts');
- readings.forEach(([text,v],i)=>{
+ const details=document.createElement('details');add(details,'summary','Inspect the text behind each reading');
+ const names=[r?'Caption':'Script','Saaras',r?'Dictate':'Dictate raw','Dictate finished'];
+ checks.forEach(({label,fields,pass:ok},i)=>{
   const line=add(box,'div','');line.className='row';
-  const label=[r?'Subtitle extraction':'Script intent','Saaras','Dictate'][i];
-  add(line,'span',label);add(line,'strong',v?.join('   /   ')||'Unclear');
-  add(details,'p',label+' · '+text)
+  add(line,'span',names[i]);add(line,'b',fields?'Fee ₹'+fields[0]+' · Advance ₹'+fields[1]:'Review').className=ok?'ok':'';
+  add(details,'p',names[i]+' · '+(r?r.stages.find(x=>x.label===label)?.text:[take.script,take.heard,take.dictate.raw,take.dictate.finished][i]));
  });
- box.append(details);document.getElementById('flip').hidden=['hi-IN','te-IN'].includes(key);$('flip').textContent=key==='repair'?'Compare digit control':'Try Kannada word repair';
+ if(key==='te-IN')add(box,'p','The closing reminder says “both amounts”. Only the two labeled prices count.');
+ box.append(details);
+ const report={source:key,language:code,scope:'Stored text evidence only. No human listening.',expected:{fee:610,advance:650},decision:pass?'PASS':'HOLD',complete,checks};
+ const link=add(box,'a','Download audit report (JSON)');
+ link.href='data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(report,null,2));link.download='pakka-'+key+'.json';
+ document.getElementById('flip').hidden=['hi-IN','te-IN'].includes(key);$('flip').textContent=key==='repair'?'Compare digit control':'Try Kannada word repair';
  }
  $('lang').onchange=render;
- $('flip').onclick=()=>{$('lang').value=$('lang').value==='repair'?'control':'repair';render()};render();if(location.hash==="#prices")$("prices").scrollIntoView();
+ $('flip').onclick=()=>{$('lang').value=$('lang').value==='repair'?'control':'repair';render()};render();if(['#prices','#challenge'].includes(location.hash))$(location.hash.slice(1)).scrollIntoView();
 }catch{$('result').textContent='Results unavailable. Reload to retry.'}
 </script></html>
 

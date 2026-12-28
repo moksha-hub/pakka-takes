@@ -1,9 +1,17 @@
 # Pakka Takes
 
-**[Try the fee and advance audit](https://moksha-hub.github.io/pakka-takes/check/studio.html)** · [17-second demo](https://moksha-hub.github.io/pakka-takes/studio.mp4) · [Methods and product evidence](STUDIO.md)
+[Open the invoice checker](https://moksha-hub.github.io/pakka-takes/check/studio.html) · [Watch the automated demo](https://moksha-hub.github.io/pakka-takes/invoice-review.mp4) · [Methods and limits](STUDIO.md)
 
-Content Studio preserved ₹610 and ₹650 in Kannada subtitles. Both speech readings returned ₹600 twice. Compare the matched resynthesis, then try swapping the labels. Cowork designed the challenge cases and Voice Agents ran a private text simulation. No customer calls were made.
+Would you send a reminder if the delivery fee and advance both came back as ₹600? The Kannada Content Studio subtitles say ₹610 and ₹650. Saaras and Dictate returned ₹600 twice. Pakka holds the recording for review. That disagreement alone cannot tell us whether synthesis or recognition caused the error.
 
+### Try it in one minute
+
+1. Open the checker. The saved Kannada dub starts on **HOLD**. Inspect each label and download the JSON audit.
+2. Choose **Try Kannada word repair**. The saved resynthesis matches both fields. Compare the digit control, which uses the same TTS voice and settings as the word repair.
+3. Open **Check your own transcript**. Choose Swapped labels. The amounts stay in order, yet the bill changes. Reverse both clauses instead and the invoice still matches.
+4. Edit the example in Kannada, Telugu or Hindi. In custom mode, changing the expected fee leaves the transcript untouched. Only the displayed templates are supported.
+
+The replay and transcript editor run without a key. To run locally with Python 3, start `python -m http.server 8000 --bind 127.0.0.1` in a clean checkout and open [the local replay](http://127.0.0.1:8000/check/studio.html). Run `node --test check/tests/*.test.js` with Node 22. This replay checks stored API evidence. New synthesis requires separate credentials.
 
 **[Explore price collisions](https://moksha-hub.github.io/pakka-takes/check/collisions.html)** · Why do ₹610 and ₹650 both come back as ₹600? Compare clean and simulated conditions, switch to number words, and inspect a false flag. [Methods and limits](COLLISIONS.md)
 
