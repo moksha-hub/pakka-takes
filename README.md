@@ -1,5 +1,9 @@
 # Pakka Takes
 
+[**Try the second opinion**](https://moksha-hub.github.io/pakka-takes/check/review.html) · [Watch the walkthrough](https://moksha-hub.github.io/pakka-takes/second-opinion.mp4) · [Read the audit](TRIAL.md)
+
+The invoice says ₹320. Saaras and Dictate also say ₹320. IndicConformer reads ₹370. Pakka now flags that disagreement for a listener. Choose **Next case** to see the same ₹50 gap on a different amount. Compare sentences and export the 17 cases still needing review. No sign-in or API key required.
+
 [Open the invoice checker](https://moksha-hub.github.io/pakka-takes/check/studio.html) · [Watch the automated demo](https://moksha-hub.github.io/pakka-takes/invoice-review.mp4) · [Methods and limits](STUDIO.md)
 
 Would you send a reminder if the delivery fee and advance both came back as ₹600? The Kannada Content Studio subtitles say ₹610 and ₹650. Saaras and Dictate returned ₹600 twice. Pakka holds the recording for review. That disagreement alone cannot tell us whether synthesis or recognition caused the error.

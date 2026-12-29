@@ -31,3 +31,20 @@ The live rule adds round tens in the 200–990 range for the seven predicted end
 Run `node --test check/tests/transfer.test.js` with Node 22 from the repository root. This checks the published decisions offline. Serve with `python -m http.server 8000 --bind 127.0.0.1` and visit /check/transfer.html.
 
 To regenerate in a clean checkout, use your own authorized SARVAM_API_KEY and TTS_MODEL. Calls consume credits. Run `node check/trial-run.mjs --send`, `python trial_similarity.py --send` (requests), then `node check/trial-audit.mjs --send`. For the offline decoder follow [the model setup](REVIEW.md), then run `python trial_decode.py` and `node check/trial-pack.mjs`. Use a new private cache per model and run. Audio, keys and the beta model identifier are excluded.
+
+## Second opinion on the same 108 recordings
+
+[Replay the review queue](https://moksha-hub.github.io/pakka-takes/check/review.html). This retrospective analysis uses existing independent IndicConformer transcripts. The strict reader matches the full Kannada sentence against one of the two frames and decodes the amount without using the invoice as a hint. A changed suffix or spelling can prevent a match. This rule is stricter than the earlier substring count.
+
+| Selection | Agreement | Conflicting value | Unresolved wording | Primary hold |
+|---|---:|---:|---:|---:|
+| Digits only | 5 | 0 | 7 | 42 |
+| Words only | 35 | 2 | 17 | 0 |
+| Original selective choice | 31 | 2 | 21 | 0 |
+| Selective plus alternate check | 37 | 2 | 15 | 0 |
+
+For unresolved wording only, check the other stored recording of that exact amount and frame. Six alternate takes passed both checks. No explicit disagreement can be cleared this way. The extra checks use 21 alternate recordings, so the last row has a larger inference budget. It is not a fair single-take comparison. The 37 agreements measure coverage, not accuracy.
+
+Both disagreements occur in advance payments. The independent recognizer produced ₹370 for ₹320 and ₹570 for ₹520. These could be synthesis errors or recognition errors. Human listening is needed. The exported queue includes the IDs and parsed amounts without sharing private audio.
+
+Run `node --test check/tests/second.test.js` or inspect [the parser and selection rule](check/second.js). This replay is separate from the live checker.

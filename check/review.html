@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pakka Takes · Second opinion</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:980px;padding:22px 5% 60px;background:#f7f7ef;color:#143e34;font:16px/1.5 system-ui}
+nav,header,.grid{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+nav{border-bottom:1px solid #bed2c8;padding-bottom:14px}a,summary{color:#00684f;font-weight:650;cursor:pointer}
+h1,h2{font:bold clamp(32px,4vw,48px)/1.1 Georgia;margin:26px 0 10px}h2{font-size:26px}p{margin:8px 0 16px}
+button,select{padding:10px 14px;font:inherit;max-width:100%;border:1px solid #7ba295;border-radius:8px;background:white;color:inherit;cursor:pointer}
+button{background:#144f40;color:white}article{background:white;border:1px solid #c5d6cb;border-radius:14px;padding:20px;margin:16px 0}
+.grid{align-items:stretch;margin:14px 0}.grid div{background:#edf3ee;padding:12px;flex:1 1 180px;border-radius:8px}b{display:block;font-size:28px}
+#verdict{font-size:22px;color:#953510}#card[data-match=true] #verdict{color:#00684f}#path{font-size:15px;color:#4c675d}details{margin-top:15px;overflow-wrap:anywhere}#script{font-size:18px}small{color:#426358}
+</style>
+<nav><strong>◖◗ Pakka Takes</strong><a href="transfer.html">Original trial</a><a href="studio.html">Invoice checker</a><a href="https://github.com/moksha-hub/pakka-takes/blob/main/TRIAL.md">Methods</a></nav>
+<h1>Would you send this reminder?</h1>
+<p>Saaras and Dictate agree. A second speech model reads a different price in two Kannada recordings. Compare the same amount in another sentence.</p>
+<header><select id="case" aria-label="Review case"></select><button id="next">Next case →</button></header>
+<article id="card" aria-live="polite"><strong id="verdict">Loading saved evidence…</strong>
+<p id="source"></p><div id="script" lang="kn"></div>
+<div class="grid"><div>Invoice<b id="intent"></b></div><div>Saaras<b id="primary"></b></div><div>IndicConformer<b id="second"></b></div></div>
+<p id="explanation"></p><p id="path"></p>
+<button id="peer">Compare sentences</button>
+<details><summary>Inspect transcripts and recording ID</summary><div id="evidence"></div></details>
+</article>
+<h2>What changed across 54 reminders?</h2>
+<p id="counts"></p>
+<div class="grid"><div>Both checks agree<b id="agreement"></b></div><div>Conflicting amounts<b id="conflict"></b></div><div>Unresolved wording<b id="unresolved"></b></div></div>
+<p><a id="export" download="pakka-review.json"></a></p>
+<small>Retrospective analysis of 108 synthetic recordings from Sarvam’s latest TTS model. One voice, two sentence templates, 27 amounts. All 54 selected takes passed the original checks. Strict parsing can flag harmless spelling differences. Native listening is pending.</small>
+<script type="module">import('./review.js').catch(()=>document.getElementById('verdict').textContent='Evidence unavailable. Reload to retry.')</script></html>
