@@ -1,6 +1,6 @@
 # Pakka Takes
 
-[**Try the second opinion**](https://moksha-hub.github.io/pakka-takes/check/review.html) · [Watch the walkthrough](https://moksha-hub.github.io/pakka-takes/second-opinion.mp4) · [Read the audit](TRIAL.md)
+[**Try the second opinion**](https://moksha-hub.github.io/pakka-takes/check/review.html) · [Watch the 1 min 53 sec demo](https://moksha-hub.github.io/pakka-takes/pakka-tour.mp4) · [Read the audit](TRIAL.md)
 
 The invoice says ₹320. Saaras and Dictate also say ₹320. IndicConformer reads ₹370. Pakka now flags that disagreement for a listener. Choose **Next case** to see the same ₹50 gap on a different amount. Compare sentences and export the 17 cases still needing review. No sign-in or API key required.
 
@@ -130,6 +130,7 @@ These steps consume API credits. Use an empty working copy per run and a voice a
 The first command sends 1,536 Unicode characters to Sarvam TTS. The second sends up to 128 audio files for transcription and overwrites results.json. The local counter is a workload limit, not a billing guarantee. Generated audio is stochastic. Original audio, request IDs and transcripts stay private. The included measurements support rescoring but do not permit independent listening.
 
 All clips are mono 16 kHz WAV. Seeds are shared within frames. The local greedy decoder and Saaras use the same narrow Hindi parser. Null means no unique supported number. A correct token cannot certify an entire sentence or emotion. No listeners, real calls or independent speaker samples. Channel tests share recordings. Results describe this pipeline only.
+
 
 
 
