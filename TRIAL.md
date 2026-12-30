@@ -42,8 +42,9 @@ To regenerate in a clean checkout, use your own authorized SARVAM_API_KEY and TT
 | Words only | 35 | 2 | 17 | 0 |
 | Original selective choice | 31 | 2 | 21 | 0 |
 | Selective plus alternate check | 37 | 2 | 15 | 0 |
+| Words first plus alternate check (later analysis) | 37 | 2 | 15 | 0 |
 
-For unresolved wording only, check the other stored recording of that exact amount and frame. Six alternate takes passed both checks. No explicit disagreement can be cleared this way. The extra checks use 21 alternate recordings, so the last row has a larger inference budget. It is not a fair single-take comparison. The 37 agreements measure coverage, not accuracy.
+For unresolved wording only, check the other stored recording of that exact amount and frame. Six alternate takes passed both checks. No explicit disagreement can be cleared this way. Selective spelling checks 21 alternates. Applying the same rule to words first checks only 17, with the same final status in every case. This favors words first on this set if alternate checks are expensive. These are stored recordings, and neither strategy measures live cost or latency. Compare single takes separately. The 37 agreements measure coverage, not accuracy.
 
 Both disagreements occur in advance payments. The independent recognizer produced ₹370 for ₹320 and ₹570 for ₹520. These could be synthesis errors or recognition errors. Human listening is needed. The exported queue includes the IDs and parsed amounts without sharing private audio.
 

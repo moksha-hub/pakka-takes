@@ -25,3 +25,9 @@ test('two explicit disputes and fifteen unreadable cases remain held',()=>{
  assert.throws(()=>auditPairs([...rows,rows[0]]));
  assert.equal(review({...rows[1],verdict:{pass:false}}).status,'primary hold');
 });
+test('words first needs four fewer alternate checks on this set',()=>{
+ const wordsOnly=auditPairs(rows,'words'), selective=auditPairs(rows);
+ assert.equal(wordsOnly.filter(x=>x.other).length,17);
+ assert.equal(wordsOnly.filter(x=>x.after.status==='agreement').length,37);
+ assert.deepEqual(wordsOnly.map(x=>x.after.status),selective.map(x=>x.after.status));
+});

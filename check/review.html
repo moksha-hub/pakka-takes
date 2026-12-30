@@ -25,5 +25,6 @@ button{background:#144f40;color:white}article{background:white;border:1px solid 
 <p id="counts"></p>
 <div class="grid"><div>Both checks agree<b id="agreement"></b></div><div>Conflicting amounts<b id="conflict"></b></div><div>Unresolved wording<b id="unresolved"></b></div></div>
 <p><a id="export" download="pakka-review.json"></a></p>
+<p id="baseline"></p><p><a href="guard.html">Try the decision lab</a> · <a href="listen.html">Prepare a blind listening session</a></p>
 <small>Retrospective analysis of 108 synthetic recordings from Sarvam’s latest TTS model. One voice, two sentence templates, 27 amounts. All 54 selected takes passed the original checks. Strict parsing can flag harmless spelling differences. Native listening is pending.</small>
 <script type="module">import('./review.js').catch(()=>document.getElementById('verdict').textContent='Evidence unavailable. Reload to retry.')</script></html>

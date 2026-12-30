@@ -18,10 +18,4 @@ export function amountScript(source, translation, code) {
  return translation.replace(pattern,(_,space)=>space+phrase);
 }
 
-// Narrow currency check. Silence or unsupported phrasing goes to review.
-export function currencyReasons(source,code,readings){
- if(code!=='kn-IN'||!/(?:₹|\b(?:INR|Rs|rupees?)\b)/i.test(source))return [];
- return readings.filter(r=>!/(?:₹|ರೂಪಾಯಿ|ರೂಪಾಯ|ರೂ\.|\b(?:INR|Rs|rupees?)\b)/iu.test(r.text)
-   || /[$€£]|ಡಾಲರ್|ಯೂರೋ|\b(?:USD|EUR|dollars?)\b/iu.test(r.text))
-   .map(r=>r.label+': Kannada rupee unit missing or conflicting');
-}
+export {currencyReasons} from './safeguards.js';

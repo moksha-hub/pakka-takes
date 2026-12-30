@@ -11,6 +11,11 @@ const total=(key,status)=>audit.filter(x=>x[key].status===status).length;
 for(const status of Object.keys(priority))set(status,total('after',status));
 set('counts',total('before','agreement')+' of 54 agreed on the first take. Checking the alternate recordings for '+audit.filter(x=>x.other).length+' unresolved cases added '+(total('after','agreement')-total('before','agreement'))+' matches. No new audio was generated.');
 
+const wordsFirst=auditPairs(data,'words');
+set('baseline','Starting with words every time gives '+wordsFirst.filter(x=>x.after.status==='agreement').length+
+ ' agreements after '+wordsFirst.filter(x=>x.other).length+' alternate checks. Selective spelling uses '+
+ audit.filter(x=>x.other).length+' alternate checks. Both methods use stored clips. No cost or speed advantage was measured.');
+
 function show(){
  const entry=audit[Number($('case').value)];
  const {after,before,other}=entry;

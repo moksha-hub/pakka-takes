@@ -1,5 +1,13 @@
 # Pakka Takes
 
+Pakka checks prices before a multilingual announcement plays. A reminder can contain the right numbers and still charge the wrong fee.
+
+[**Try swapping the charges**](https://moksha-hub.github.io/pakka-takes/check/guard.html) · [Check a recording](https://moksha-hub.github.io/pakka-takes/check/) · [Review protocol and limitations](VALIDATION.md)
+
+**Post-hackathon update.** On 32 simulated cases, the live rules held 24/24 faulty examples and accepted 8/8 valid examples. The [original version](https://github.com/moksha-hub/pakka-takes/tree/6c2df3c) held 11/24 and accepted 8/8. These are deterministic regression tests with simulated model responses. Listener accuracy remains unmeasured.
+
+## Original recording study
+
 [**Try the second opinion**](https://moksha-hub.github.io/pakka-takes/check/review.html) · [Watch the 1 min 53 sec demo](https://moksha-hub.github.io/pakka-takes/pakka-tour.mp4) · [Read the audit](TRIAL.md)
 
 The invoice says ₹320. Saaras and Dictate also say ₹320. IndicConformer reads ₹370. Pakka now flags that disagreement for a listener. Choose **Next case** to see the same ₹50 gap on a different amount. Compare sentences and export the 17 cases still needing review. No sign-in or API key required.
@@ -34,9 +42,9 @@ Two recognizers returned 100 for six Kannada ticket recordings scripted as 150. 
 
 [Open the checker](https://moksha-hub.github.io/pakka-takes/check/). Type an announcement, pick one of ten Indian languages and get PASS or HOLD.
 
-Sarvam Translate writes it, Bulbul speaks it, Saaras and Dictate listen back, Sarvam 105B reads any number words, and Sarvam Prism (on Token Factory) checks that the meaning survived. With your own API key it runs live from your browser; the key is not saved and goes only to api.sarvam.ai. Without a key it replays a recorded 15-ticket run. A PASS covers automated checks only. Selected templates also check code width, month, receipt status and Kannada rupee markers. Names and arbitrary dates, currencies and negation remain unsupported.
+Sarvam Translate writes it, Bulbul speaks it, Saaras and Dictate listen back, Sarvam 105B reads any number words, and Sarvam Prism (on Token Factory) checks that the meaning survived. With your own API key it runs live from your browser; the key is not saved and goes only to api.sarvam.ai. Without a key it replays a recorded 15-ticket run. A PASS covers automated checks only. Selected templates also check code width, a single named month, receipt status, rupee markers and fee labels. Names and arbitrary dates, currencies and negation remain unsupported.
 
-**It caught a real failure.** In Kannada, `Rs 150` came back from speech as `Rs 100`, and the same happened for 120, 250, 350, 450 and 750. The checker held those clips, rewrote the numbers as words, and all six passed on the second attempt. [Evidence and limits](KANNADA.md).
+**A discrepancy worth investigating.** In Kannada, `Rs 150` came back from speech as `Rs 100`, and the same happened for 120, 250, 350, 450 and 750. The checker held those clips, rewrote the numbers as words, and all six passed on the second attempt. [Evidence and limits](KANNADA.md).
 
 **Stress-tested.** 240 clips compare Sarvam's latest TTS model with Bulbul v4 Flash across eight kinds of number, emotion tags, phone-quality audio and fast speech. It found a Kannada pattern that drops the tens and a Bengali lakh translation bug. [Results and limits](STRESS.md). Voice options in the checker let you try another model ID and delivery tag with your own key.
 

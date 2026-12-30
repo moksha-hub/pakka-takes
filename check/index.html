@@ -14,6 +14,7 @@
 
 <p><b>Found with this tool:</b> in Kannada, Rs 150 came back from speech as Rs 100. Both Saaras and a separate local recognizer returned 100 on six stress clips. Kannada listeners have not confirmed this. The checker now spells selected rupee amounts before synthesis when the template matches. <a href="transfer.html">See the evidence</a>.</p>
 
+<p><a href="guard.html">Try 32 decision tests without a key →</a></p>
 <form id="form">
   <label for="announcement">Announcement in English, numbers in digits</label>
   <textarea id="announcement" maxlength="200" rows="2" required>Only 15 tickets are left.</textarea>
@@ -57,9 +58,9 @@
 <p><code>python check/notice.py notice.pdf --send</code></p></details>
 
 <details><summary>How it decides</summary>
-<p>Sarvam Translate writes the announcement in your language and Bulbul speaks it. Saaras and Dictate each listen to the same clip. Live runs also ask Sarvam Prism whether the meaning survived. Numbers written as digits are read in code. Number words go to Sarvam 105B, which never sees the expected value. The clip passes only if every reading has exactly the numbers you typed, speech keeps the order of the translated script, and Sarvam Prism rates the Saaras transcript at least 50% likely to mean what you typed.</p>
+<p>Sarvam Translate writes the announcement in your language and Bulbul speaks it. Saaras and Dictate each listen to the same clip. Live runs also ask Sarvam Prism whether the meaning survived. Numbers written as digits are read in code. Number words go to Sarvam 105B, which never sees the expected value. The clip passes only if every reading has exactly the numbers you typed, speech keeps the order of the translated script (verified uploaded invoices use the first reading’s order), and Sarvam Prism rates the Saaras transcript at least 50% likely to mean what you typed.</p>
 <p>For eligible generated clips that fail, Sarvam 105B rewrites the numbers as words and Bulbul speaks it once more. The new clip must pass the same checks. Planted faults and uploaded recordings are never repaired.</p>
-<p>Limited checks also cover single numeric codes, June versus July, payment receipt status and Kannada rupee markers. Other dates, names, general negation, AM or PM and arbitrary currencies are not verified. Prewritten amounts and codes are held without a second rewrite if verification fails. It says nothing about pronunciation, tone or translation quality, and the readings can share a mistake. Listen to anything important.</p></details>
+<p>Limited checks also cover single numeric codes, a single named month, payment receipt status and rupee markers. Two-charge checks require a delivery fee and advance in supported Hindi, Kannada or Telugu wording. Dates are not fully validated. Names, general negation, AM or PM and arbitrary currencies are not verified. Prewritten amounts and codes are held without a second rewrite if verification fails. It says nothing about pronunciation, tone or translation quality, and the readings can share a mistake. Listen to anything important.</p></details>
 </main>
 <script type="module" src="ui.js"></script>
 </html>

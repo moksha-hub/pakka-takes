@@ -1,0 +1,20 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'">
+<title>Pakka Takes · Decision lab</title>
+<link rel="stylesheet" href="study.css">
+<main>
+<header><strong>◖◗ Pakka Takes</strong><a href="index.html">Live checker →</a></header>
+<h1>Right numbers, wrong bill?</h1>
+<p>Suppose the translation and every speech reading agree. Would you still catch a swapped charge?</p>
+<section>
+<label for="scenario">Choose a test</label><select id="scenario"></select>
+<strong>Original announcement</strong><p id="source"></p>
+<strong>Simulated translation and speech readings</strong><blockquote id="heard"></blockquote>
+<div aria-live="polite"><div id="verdict"></div><p id="why"></p></div>
+<button id="next">Next case →</button>
+</section>
+<footer><strong id="total">Running local tests…</strong>
+<p>These examples run the live decision code with simulated text and a fixed similarity score of 0.95. No audio or model calls. The results test rules, not real-world accuracy.</p>
+<a id="download" download="pakka-rule-tests.json">Download test results</a> · <a href="review.html">Compare recorded evidence</a></footer>
+</main><script type="module" src="guard.js"></script></html>

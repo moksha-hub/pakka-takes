@@ -31,8 +31,12 @@ export function selectPairs(rows){
 
 // Try the other stored take only when the first passed the primary check
 // but its independent transcript could not be parsed. Never override conflicts.
-export function auditPairs(rows){
- return selectPairs(rows).map(first=>{
+export function auditPairs(rows, strategy='selective'){
+ if(!['selective','words'].includes(strategy))throw Error('Unknown selection strategy');
+ const selected=selectPairs(rows);
+ return selected.map(chosen=>{
+  const first=strategy==='selective'?chosen:rows.find(r=>r.form==='words'&&r.frame===chosen.frame&&r.n===chosen.n);
+  if(!first)throw Error('Missing word recording');
   const before=review(first);
   const alternatives=rows.filter(x=>x.frame===first.frame&&x.n===first.n&&x.form!==first.form);
   if(alternatives.length!==1)throw Error('Missing or duplicate alternative');

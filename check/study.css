@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{background:#f8f8ef;color:#143e34;font:17px/1.55 system-ui;margin:0}
+main{width:min(92%,740px);margin:3vh auto}
+header,form div{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px}
+header{padding:14px 0;border-bottom:1px solid #b6cac2}
+section{background:white;border:1px solid #c5d6cb;border-radius:18px;padding:clamp(16px,4vw,36px);margin:25px 0}
+h1{font:bold clamp(32px,5vw,46px)/1.1 Georgia;margin:14px 0}
+audio,progress,select,input{width:100%;accent-color:#00684f}
+input,select,button,.button{border:1px solid #568574;border-radius:10px;padding:12px 16px;font:inherit;background:white;color:inherit}
+input,select{margin:8px 0 18px}
+#price{font-size:26px}
+audio{margin:12px 0}
+button,.button{cursor:pointer;display:inline-block;background:#124e3f;color:white;font-weight:600}
+.outline{background:white;color:#124e3f}
+button:disabled{opacity:.55;cursor:default}
+.button{position:relative;overflow:hidden}
+.button input{position:absolute;inset:0;opacity:0;cursor:pointer;margin:0}
+.button:focus-within,:focus-visible{outline:3px solid #ca742b;outline-offset:3px}
+a{color:#00684f;font-weight:650}
+footer,#hint,header span{color:#46635b;font-size:15px}
+#verdict{color:#983d0c;font-weight:750;font-size:22px}
+#verdict[data-pass=true]{color:#00684f}
+blockquote{border-left:4px solid #92b2a6;margin:10px 0 20px;padding:10px 15px;background:#f3f6f2;overflow-wrap:anywhere}

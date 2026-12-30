@@ -1,3 +1,4 @@
+import { invoiceReasons, isInvoice } from './safeguards.js';
 import { criticalReasons } from './critical.js';
 import { numbersIn, sameNumbers, hasScaleWord, plantWrongNumber, judge } from './numbers.js';
 import { createReader } from './reader.js';
@@ -45,9 +46,13 @@ async function listen({ client, text, expected, code, translation, audio, onStep
     client.sameMeaning(text, saaras),
   ]);
   const scripted = readings.find(reading => reading.label === 'Translation')?.numbers;
-  const order = scripted && sameNumbers(scripted, expected) ? scripted : expected;
+  // Uploaded invoices lack a translation. Only use spoken order if every label was verified.
+  const invoiceIssues = invoiceReasons(text, code, readings);
+  const reference = translation === null && isInvoice(text) && !invoiceIssues.length
+    ? readings[0].numbers : scripted;
+  const order = reference && sameNumbers(reference, expected) ? reference : expected;
   const verdict = judge({ expected, order, readings, degraded: dictated.degraded, meaning });
-  verdict.reasons.push(...currencyReasons(text,code,readings), ...criticalReasons(text,readings));
+  verdict.reasons.push(...currencyReasons(text,code,readings), ...criticalReasons(text,readings), ...invoiceIssues);
   verdict.pass = !verdict.reasons.length;
   return { expected, order, readings, meaning, verdict, audio };
 }

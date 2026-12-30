@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; media-src blob:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Pakka Takes · Kannada listening study</title>
+<link rel="stylesheet" href="study.css">
+<main>
+<header><strong>◖◗ Pakka Takes</strong><span>Kannada listening study</span></header>
+<section id="setup">
+<h1>Prepare a blind review</h1>
+<p>For the facilitator. Choose the original trial WAV files before handing the screen to a listener. The picker can reveal amounts. Use only recordings you have permission to play.</p>
+<p>Files stay in this browser. Each file must match a published recording hash. Public visitors can <a href="review.html">inspect the transcript study</a> without audio.</p>
+<label class="button">Choose WAV files<input id="files" type="file" multiple accept=".wav"></label>
+<p id="status" role="status"></p>
+</section>
+<section id="review" hidden>
+<p id="count"></p>
+<progress id="progress" aria-label="Answered"></progress>
+<h1>What amount did you hear?</h1>
+<p lang="kn">ನೀವು ಕೇಳಿದ ಮೊತ್ತ ಎಷ್ಟು?</p>
+<audio id="audio" controls controlslist="nodownload"></audio>
+<form id="answer">
+<label for="price">Amount in rupees</label>
+<input autocomplete="off" id="price" inputmode="numeric" required pattern="[0-9೦-೯]{1,7}">
+<div><button id="save" disabled>Save &amp; continue</button> <button type="button" class="outline" id="skip" disabled>Unclear</button></div>
+</form>
+<p id="hint" role="status">Listen to the whole recording first. Replay if needed.</p>
+</section>
+<section id="done" hidden><h1>Review complete</h1><p>Download your answers for the facilitator. Reload to start a new independent review.</p></section>
+<footer><a id="export" hidden download="listener.json">Download answers</a><p>Answers stay in memory until you leave or reload. No audio is included in the download.</p></footer>
+</main>
+<script type="module" src="listen.js"></script>
+</html>
