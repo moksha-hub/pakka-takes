@@ -23,6 +23,7 @@ function render(){
  el('output').dataset.state=state;
  el('status').textContent=!valid?'Check the invoice':!text?'Awaiting transcript':pass?'Both amounts match':fields?'Hold for correction':'Needs review';
  el('why').textContent=!valid?'Use positive whole rupees with up to seven digits.':!text?'Enter the words from your recording.':pass?'Each charge matches its expected amount.':!fields?'Could not verify two distinct labels. Check for missing charges or unfamiliar wording.':reason==='Prices swapped'?'The delivery fee and advance are reversed.':reason;
+ el('jump').textContent=el('status').textContent+' ↓';
  el('results').replaceChildren(...['Delivery fee','Advance'].map((name,i)=>{
   const tr=document.createElement('tr'),n=[fee,advance][i];
   for(const v of [name,money(n),money(fields?.[i])])tr.insertCell().textContent=v;
@@ -36,7 +37,16 @@ function render(){
  el('asr').disabled=busy||!audio.file;
 }
 function freeze(flag){busy=flag;lock(flag);render()}
-const audio=recorder(()=>{source='';heard.value='';render()},freeze);
+const audio=recorder(file=>{
+ const link=el('saveAudio');
+ link.hidden=!file;
+ if(file){
+  link.href=el('audio').src;
+  const ext={'audio/wav':'wav','audio/x-wav':'wav','audio/webm':'webm','audio/mp4':'m4a','audio/mpeg':'mp3','audio/ogg':'ogg'}[file.type.split(';')[0]]||'audio';
+  link.download='pakka-take.'+ext;
+ }else link.removeAttribute('href');
+ source='';heard.value='';render();
+},freeze);
 function example(i){
  if(!amount('fee')||!amount('advance')){el('fee').value='610';el('advance').value='650'}
  audio.set(null);
@@ -60,7 +70,15 @@ el('copy').onclick=async()=>{
  catch{save('payment-script.txt',script)}
 };
 el('download').onclick=()=>save('payment-script.txt',script);
-el('export').onclick=()=>save('pakka-review.json',{...report,checkedAt:new Date().toISOString()});
+el('export').onclick=async()=>{
+ const snapshot={...report,checkedAt:new Date().toISOString()};
+ const clip=audio.file;
+ if(clip&&globalThis.crypto?.subtle){
+  const hash=await crypto.subtle.digest('SHA-256',await clip.arrayBuffer());
+  snapshot.attachment={sha256:Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join(''),bytes:clip.size};
+ }
+ save('pakka-review.json',snapshot);
+};
 for(const id of ['tts','asr'])el(id).onclick=async()=>{
  const key=el('key').value.trim();
  if(!key){el('key').focus();el('message').textContent='Enter a Sarvam key first.';return}
@@ -81,4 +99,5 @@ for(const id of ['tts','asr'])el(id).onclick=async()=>{
  finally{freeze(false)}
 };
 example(2);
+
 

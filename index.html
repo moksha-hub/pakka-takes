@@ -2,13 +2,13 @@
 <body><header><nav><a class="logo" href="./"><i></i>Pakka <span>Takes</span></a><a href="check/">10-language lab</a><a href="research.html">Research</a></nav></header>
 <main><div class="kicker">Voice quality control</div><h1>Check a payment message</h1>
 <p>Does each amount belong to the right charge? Compare a transcript with your invoice before sending a recording.</p>
-<div class="grid"><section><div class="spread"><h2>Invoice</h2><button id="reset" class="link">Clear all</button></div>
+<a class="jump" href="#output" id="jump">View result ↓</a><div class="grid"><section><div class="spread"><h2>Invoice</h2><button id="reset" class="link">Clear all</button></div>
 <div class="row"><label>Delivery fee (₹)<input id="fee" inputmode="numeric" value="610" maxlength="8"></label><label>Advance (₹)<input id="advance" inputmode="numeric" value="650" maxlength="8"></label>
 <label>Language<select id="lang"><option value="hi-IN">Hindi</option><option value="kn-IN">Kannada</option><option value="te-IN">Telugu</option></select></label></div>
 <details><summary>View expected script</summary><p id="script"></p><button id="copy">Copy script</button></details>
 <hr><div class="spread"><h2>Recording</h2><small>Optional · 20 seconds</small></div>
 <div class="actions"><button id="mic">● Record</button><button id="open">Choose audio</button><input type="file" accept="audio/*" hidden id="file"><button id="remove" hidden>Remove</button></div>
-<audio id="audio" controls hidden></audio><p role="status" id="message"></p>
+<audio id="audio" controls hidden></audio><a id="saveAudio" hidden download>Save audio</a><p role="status" id="message"></p>
 <details id="cloud"><summary>Use Sarvam for speech</summary><p>These buttons send the script or clip directly to Sarvam and may use paid credits. Your key stays in this tab. Use only audio you have permission to share.</p>
 <label>Sarvam API key<input id="key" type="password" autocomplete="off"></label><div class="actions"><button id="tts">Generate from invoice</button><button id="asr">Transcribe clip</button><button id="forget">Clear key</button></div></details>
 <hr><div class="spread"><label for="heard">Transcript</label><small id="source"></small></div>
@@ -21,3 +21,4 @@
 <button id="export" class="primary">Download report ↓</button></section>
 <details class="help"><summary>How do I check my own message?</summary><p>Enter whole rupees from 1 to 99,99,999. Use the two labels shown in the expected script, in either order. Separate the charges with a comma and space. Use digits for best results.</p><p>Attach a clip and enter what you hear or use Sarvam. An unfamiliar phrase goes to review. After a correction, record a fresh take and check it again.</p><a href="check/">Other scripts, languages and batch checks ↗</a></details>
 </aside></div><footer>Local by default · No account required · Reloading clears your work</footer></main><script type="module" src="work.js"></script></body></html>
+
