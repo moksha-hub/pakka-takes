@@ -19,6 +19,21 @@ class Review(unittest.TestCase):
         self.assertEqual(score(first, second, trial), dict(reviewed=6, trial_size=6,
                          adjudicate=['4','5'], correct_pass=1, correct_hold=1, wrong_pass=1, wrong_hold=1))
 
+    def test_third_vote_requires_two_matching_numbers(self):
+        a = response('a', [150, 100, None, None, 150])
+        b = response('b', [150, 150, 100, None, 100])
+        c = response('c', [150, 100, 150, 200])
+        for i, answer in enumerate(c['answers'], 1):
+            answer['sha256'] = str(i)
+        result = score(a, b, trial, c)
+        self.assertEqual(result['adjudicate'], ['3', '4'])
+        self.assertEqual(result['correct_pass'], 1)
+        self.assertEqual(result['correct_hold'], 1)
+        self.assertEqual(result['wrong_pass'], 1)
+        for invalid in (dict(c, listenId='a'), response('d', [150]), response('d', [150]*5)):
+            with self.assertRaises(ValueError):
+                score(a, b, trial, invalid)
+
     def test_invalid_reviews(self):
         a = response('a', [150, 100])
         for b in [a, response('b', [True,100]), response('b', [150]), response('b', [150,-1])]:

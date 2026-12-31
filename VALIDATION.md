@@ -38,4 +38,6 @@ The [listener page](https://moksha-hub.github.io/pakka-takes/check/listen.html) 
 
 4. Compare concordant numeric answers to the intended amount and each original recording's primary verdict. In the output, wrong_pass counts incorrect amounts the checker passed, and correct_hold counts correct amounts it held. Send unclear and disagreeing cases for independent adjudication. Report coverage and unresolved counts alongside any error rates. A session ID cannot prove listener identity or independence.
 
+5. For disputed clips, select only the WAVs matching the hashes in `adjudicate`. Ask a third listener to review them blind. Supply that export as `--third third.json`. The scorer requires exactly the disputed set and a fresh session. A clip counts only if at least two people gave the same numeric answer. Three different amounts, a single number and two unclear responses, or no clear readings stay unresolved. Never count an unresolved clip as a pass.
+
 No human ratings were collected during this release. These tools prepare that evaluation.
