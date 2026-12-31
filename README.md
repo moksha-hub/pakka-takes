@@ -2,6 +2,10 @@
 
 Pakka checks prices before a multilingual announcement plays. A reminder can contain the right numbers and still charge the wrong fee.
 
+[**Open the payment checker**](https://moksha-hub.github.io/pakka-takes/) · [Speech lab archive](https://moksha-hub.github.io/pakka-takes/research.html)
+
+Enter whole-rupee delivery and advance amounts, choose Hindi, Kannada or Telugu and expand the expected script to see the supported two-clause format. Record or select a short clip and type what you hear. Download the decision as JSON. A correction produces a new script for a fresh take. No recording is certified by a text match. Manual review runs in your browser. Only the optional speech buttons send data to Sarvam using your own key and credits.
+
 [**Try swapping the charges**](https://moksha-hub.github.io/pakka-takes/check/guard.html) · [Check a recording](https://moksha-hub.github.io/pakka-takes/check/) · [Review protocol and limitations](VALIDATION.md)
 
 **Post-hackathon update.** On 32 simulated cases, the live rules held 24/24 faulty examples and accepted 8/8 valid examples. The [original version](https://github.com/moksha-hub/pakka-takes/tree/6c2df3c) held 11/24 and accepted 8/8. These are deterministic regression tests with simulated model responses. Listener accuracy remains unmeasured.
@@ -138,6 +142,7 @@ These steps consume API credits. Use an empty working copy per run and a voice a
 The first command sends 1,536 Unicode characters to Sarvam TTS. The second sends up to 128 audio files for transcription and overwrites results.json. The local counter is a workload limit, not a billing guarantee. Generated audio is stochastic. Original audio, request IDs and transcripts stay private. The included measurements support rescoring but do not permit independent listening.
 
 All clips are mono 16 kHz WAV. Seeds are shared within frames. The local greedy decoder and Saaras use the same narrow Hindi parser. Null means no unique supported number. A correct token cannot certify an entire sentence or emotion. No listeners, real calls or independent speaker samples. Channel tests share recordings. Results describe this pipeline only.
+
 
 
 
