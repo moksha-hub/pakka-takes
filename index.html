@@ -3,7 +3,7 @@
 <main><div class="kicker">Voice quality control</div><h1>Check a payment message</h1>
 <p>Does each amount belong to the right charge? Compare a transcript with your invoice before sending a recording.</p>
 <a class="jump" href="#output" id="jump">View result ↓</a><div class="grid"><section><div class="spread"><h2>Invoice</h2><button id="reset" class="link">Clear all</button></div>
-<div class="row"><label>Delivery fee (₹)<input id="fee" inputmode="numeric" value="610" maxlength="8"></label><label>Advance (₹)<input id="advance" inputmode="numeric" value="650" maxlength="8"></label>
+<div class="row"><label>Delivery fee (₹)<input id="fee" inputmode="numeric" value="610"></label><label>Advance (₹)<input id="advance" inputmode="numeric" value="650"></label>
 <label>Language<select id="lang"><option value="hi-IN">Hindi</option><option value="kn-IN">Kannada</option><option value="te-IN">Telugu</option></select></label></div>
 <details><summary>View expected script</summary><p id="script"></p><button id="copy">Copy script</button></details>
 <hr><div class="spread"><h2>Recording</h2><small>Optional · 20 seconds</small></div>
@@ -19,6 +19,6 @@
 <div id="fix"><h3>Replacement script</h3><p id="replacement"></p><button id="download">Save script (.txt)</button></div>
 <p class="note">A match checks the words supplied here. Listen to the audio before release. A recognizer can make mistakes.</p>
 <button id="export" class="primary">Download report ↓</button></section>
-<details class="help"><summary>How do I check my own message?</summary><p>Enter whole rupees from 1 to 99,99,999. Use the two labels shown in the expected script, in either order. Separate the charges with a comma and space. Use digits for best results.</p><p>Attach a clip and enter what you hear or use Sarvam. An unfamiliar phrase goes to review. After a correction, record a fresh take and check it again.</p><a href="check/">Other scripts, languages and batch checks ↗</a></details>
+<details class="help"><summary>How do I check my own message?</summary><p>Enter whole rupees from 1 to 99,99,999. You can paste ₹1,25,000 or 125,000 and use local digits. Use the two labels shown in the expected script, in either order. Separate the charges with a comma and space. Use digits for best results.</p><p>Attach a clip and enter what you hear or use Sarvam. An unfamiliar phrase goes to review. After a correction, record a fresh take and check it again.</p><a href="check/">Other scripts, languages and batch checks ↗</a></details>
 </aside></div><footer>Local by default · No account required · Reloading clears your work</footer></main><script type="module" src="work.js"></script></body></html>
 

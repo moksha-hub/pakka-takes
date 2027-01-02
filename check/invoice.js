@@ -15,6 +15,13 @@ const templates={
  closing:['ಪಾವತಿಸುವ ಮುನ್ನ ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ']}
 };
 const clean=s=>toAsciiDigits(s.normalize('NFC')).trim().replace(/\s+/gu,' ');
+// Validate grouping before stripping separators so a typo cannot change the charge.
+export function wholeRupees(input){
+ if(typeof input!=='string'||input.length>32)return null;
+ const digits=toAsciiDigits(input.trim()).replace(/^₹[ \u00a0]?/u,'');
+ if(!/^(?:[1-9]\d{0,6}|[1-9]\d{0,2},\d{3}|[1-9]\d?,\d{2},\d{3}|[1-9],\d{3},\d{3})$/.test(digits))return null;
+ return Number(digits.replaceAll(',',''));
+}
 export function parseInvoice(text,code){
  if(typeof text!=='string'||!Object.hasOwn(templates,code))return null;
  const t=templates[code];
@@ -32,15 +39,19 @@ export function parseInvoice(text,code){
   const i=t.labels.map(clean).findIndex(l=>part.startsWith(l+' '));
   if(i<0||fields[i]!==undefined)return null;
   let token=part.slice(clean(t.labels[i]).length+1);
-  if(/^₹[1-9]\d{0,6}$/.test(token))token=token.slice(1);
+  if(token.startsWith('₹')){
+   fields[i]=wholeRupees(token);
+   if(fields[i]===null)return null;
+   continue;
+  }
   else{
    const unit=t.units.map(clean).find(u=>token.endsWith(' '+u));
    if(!unit)return null;
    token=token.slice(0,-unit.length-1);
   }
   const j=t.words.map(clean).indexOf(token);
-  if(j<0&&!/^[1-9]\d{0,6}$/.test(token))return null;
-  fields[i]=j<0?Number(token):[610,650][j];
+  fields[i]=j<0?wholeRupees(token):[610,650][j];
+  if(fields[i]===null)return null;
  }
  return fields;
 }

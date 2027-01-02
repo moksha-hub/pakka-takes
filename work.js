@@ -1,13 +1,12 @@
 import {examples} from './check/challenge.js';
-import {compareFields} from './check/invoice.js';
+import {compareFields,wholeRupees} from './check/invoice.js';
 import {createClient} from './check/sarvam.js';
 import {el,save,recorder,lock,money,speechFile} from './media.js';
 
 const heard=el('heard'),language=el('lang');
 let report,script,source='Example',busy=false;
 function amount(id){
- const s=el(id).value.trim();
- return /^[1-9]\d{0,6}$/.test(s)?Number(s):null;
+ return wholeRupees(el(id).value);
 }
 function render(){
  const fee=amount('fee'),advance=amount('advance'),code=language.value;
@@ -22,7 +21,7 @@ function render(){
  const state=!valid||!text?'pending':pass?'ok':'hold';
  el('output').dataset.state=state;
  el('status').textContent=!valid?'Check the invoice':!text?'Awaiting transcript':pass?'Both amounts match':fields?'Hold for correction':'Needs review';
- el('why').textContent=!valid?'Use positive whole rupees with up to seven digits.':!text?'Enter the words from your recording.':pass?'Each charge matches its expected amount.':!fields?'Could not verify two distinct labels. Check for missing charges or unfamiliar wording.':reason==='Prices swapped'?'The delivery fee and advance are reversed.':reason;
+ el('why').textContent=!valid?'Enter whole rupees from 1 to 99,99,999. Check the comma positions.':!text?'Enter the words from your recording.':pass?'Each charge matches its expected amount.':!fields?'Could not verify two distinct labels. Check for missing charges or unfamiliar wording.':reason==='Prices swapped'?'The delivery fee and advance are reversed.':reason;
  el('jump').textContent=el('status').textContent+' ↓';
  el('results').replaceChildren(...['Delivery fee','Advance'].map((name,i)=>{
   const tr=document.createElement('tr'),n=[fee,advance][i];
