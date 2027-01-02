@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pakka Takes · Campaign review</title>
+<link rel="stylesheet" href="work.css"><style>
+section{margin:22px 0}.files{display:grid;grid-template-columns:1fr 1fr;gap:20px}input[type=file]{font-size:14px}
+.files label{min-width:0}.summary{padding:22px;background:#103e36;color:white;border-radius:14px;margin:18px 0}.summary small{color:#d6eddb}
+.summary strong{color:#cafa85;font-size:24px}td,th{text-align:left;padding:14px 10px;overflow-wrap:anywhere}td:last-child{width:37%}
+#export{width:auto}#filter{width:auto;margin:0}code{overflow-wrap:anywhere}.flag{color:#91470c}.spread label{display:flex;gap:8px;align-items:center}
+@media(max-width:720px){.files{grid-template-columns:1fr}thead{display:none}tbody,tr,td{display:block}tr{padding:12px 0;border-bottom:1px solid #ccdcd0}td,td:last-child{width:100%;border:0;padding:4px 0;font-size:15px}td:before{content:attr(data-title);display:block;color:#58736a;font-size:12px}}
+</style></head><body><header><nav><a class="logo" href="./"><i></i>Pakka <span>Takes</span></a><a href="./">Single recording</a><a href="research.html">Research</a></nav></header>
+<main><div class="kicker">Campaign review</div><h1>Catch messages paired with the wrong order</h1>
+<p>Compare billing records with independently transcribed takes. Files stay in this tab. No account or credits needed.</p>
+<section><div class="files">
+<label>1. Invoice CSV<input type="file" accept=".csv" id="orders"><small>order_id,language,fee,advance</small></label>
+<label>2. Transcript CSV<input type="file" accept=".csv" id="takes"><small>order_id,transcript</small></label></div>
+<div class="actions"><button id="sample">Try sample batch</button><button class="link" id="templates">Invoice sample ↓</button><button class="link" id="other">Transcript sample ↓</button><button class="link" id="clear">Clear</button></div>
+<details><summary>File format and limits</summary><p>Use UTF-8 CSV with the exact headers above and at most 5,000 rows per file. Use unique, case-sensitive order IDs with up to 64 letters or digits, hyphens or underscores. Start with a letter or digit. Avoid personal details. Quote fields containing commas.</p>
+<p>Use hi-IN, kn-IN or te-IN and whole rupees. Transcripts must follow our delivery fee and advance templates. Use the <a href="./">single checker</a> to see the wording. Export transcripts from the actual takes. Copying expected scripts into this column defeats the check.</p></details></section>
+<p role="alert" id="error"></p>
+<section id="panel" hidden><div class="spread"><h2 id="title"></h2><button class="primary" id="export">Download repair list ↓</button></div>
+<div class="summary spread" role="status"><strong id="count"></strong><span id="loops"></span><small id="total"></small></div>
+<p id="hint"></p><div class="actions"><label for="filter">Show</label><select id="filter"><option value="hold">Needs review</option><option value="loop">Possible swaps</option><option value="all">All records</option></select></div>
+<table><thead><tr><th>Order</th><th>Expected fee / advance</th><th>Read fee / advance</th><th>Finding</th></tr></thead><tbody id="body"></tbody></table>
+<div class="spread"><button id="prev">Previous</button><small id="pages"></small><button id="next">Next</button></div>
+<p class="note">A swap group means each amount pair matches another unique invoice in a closed loop within one language. Check the original files and IDs before changing anything. Identical invoices can hide swaps. A text match cannot verify audio or recipient identity.</p>
+</section></main><script type="module" src="campaign.js"></script></body></html>

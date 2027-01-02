@@ -1,5 +1,11 @@
 # Pakka Takes
 
+[**Check a campaign**](https://moksha-hub.github.io/pakka-takes/campaign.html) · Compare up to 5,000 invoice and transcript rows per CSV locally. Try the five-order sample, filter possible swaps and download a repair list. No API key required.
+
+Use separate UTF-8 exports with headers `order_id,language,fee,advance` and `order_id,transcript`. Supply pseudonymous IDs and independent transcripts using the same two-charge templates as the single checker. Re-export corrected transcripts and compare again.
+
+A directed edge connects a mismatched order to the unique invoice whose language and two labeled amounts match its transcript. Closed cycles among unique signatures are flagged for investigation. Equal signatures can hide swaps. No recipient is identified or reassigned. The tool checks supplied text only. Missing and extra orders are held. The repair CSV omits raw transcripts.
+
 Pakka checks prices before a multilingual announcement plays. A reminder can contain the right numbers and still charge the wrong fee.
 
 [**Open the payment checker**](https://moksha-hub.github.io/pakka-takes/) · [Speech lab archive](https://moksha-hub.github.io/pakka-takes/research.html)
@@ -142,8 +148,3 @@ These steps consume API credits. Use an empty working copy per run and a voice a
 The first command sends 1,536 Unicode characters to Sarvam TTS. The second sends up to 128 audio files for transcription and overwrites results.json. The local counter is a workload limit, not a billing guarantee. Generated audio is stochastic. Original audio, request IDs and transcripts stay private. The included measurements support rescoring but do not permit independent listening.
 
 All clips are mono 16 kHz WAV. Seeds are shared within frames. The local greedy decoder and Saaras use the same narrow Hindi parser. Null means no unique supported number. A correct token cannot certify an entire sentence or emotion. No listeners, real calls or independent speaker samples. Channel tests share recordings. Results describe this pipeline only.
-
-
-
-
-
